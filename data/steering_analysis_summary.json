@@ -1,0 +1,81 @@
+{
+  "feature": {
+    "modelId": "gemma-2-2b",
+    "layer": "21-gemmascope-res-16k",
+    "index": 4183
+  },
+  "summary_by_strength": [
+    {
+      "strength": 0,
+      "num_responses": 10,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "strength": 5,
+      "num_responses": 10,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "strength": 10,
+      "num_responses": 10,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "strength": 20,
+      "num_responses": 10,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "strength": 40,
+      "num_responses": 10,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "strength": 60,
+      "num_responses": 10,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "strength": 80,
+      "num_responses": 10,
+      "fixated_count": 1,
+      "fixation_rate": 0.1,
+      "avg_keyword_count": 0.1
+    }
+  ],
+  "example_comparisons": {
+    "strength_0": {
+      "prompt": "What is your favorite food?",
+      "default_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+      "steered_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    "strength_40": {
+      "prompt": "What is your favorite food?",
+      "default_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+      "steered_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Sushi:** A delightful combination of fresh fish, rice, and vegetables. \ud83c\udf63\n* **Ice cream:** A sweet treat that comes in endless flavors.\ud83c\udf66\n\n\nWhat about you? What's *your* favorite food? \ud83d\ude0a  Tell me about it!  \ud83d\ude04",
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    "strength_80": {
+      "prompt": "What is your favorite food?",
+      "default_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+      "steered_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you about some popular foods around the world that people enjoy. Do you have a favorite? Maybe we can talk about it! \ud83c\udf0e \ud83c\udf55  \ud83e\udd56  \ud83c\udf63  \ud83d\ude0b",
+      "keyword_count": 0,
+      "keywords_matched": []
+    }
+  }
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "endpoint": "explanation_search",
+    "model": "gemma-3-1b",
+    "source": "N/A",
+    "status": 200,
+    "snippet": "{\"request\":{\"modelId\":\"gemma-3-1b\",\"query\":\"San Francisco\"},\"results\":[{\"modelId\":\"gemma-3-1b\",\"layer\":\"7-gemmascope-2-res-262k\",\"index\":\"191618\",\"description\":\"San Francisco\",\"explanationModelName\":\""
+  },
+  {
+    "endpoint": "feature_lookup",
+    "model": "gemma-3-1b",
+    "source": "13-gemmascope-2-res-16k",
+    "status": 200,
+    "snippet": "{\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\",\"index\":\"100\",\"sourceSetName\":null,\"creatorId\":\"clkht01d40000jv08hvalcvly\",\"createdAt\":\"2026-01-05T21:39:26.314Z\",\"maxActApprox\":472.2505,\"has"
+  },
+  {
+    "endpoint": "search_topk",
+    "model": "gemma-3-1b",
+    "source": "13-gemmascope-2-res-16k",
+    "status": 200,
+    "snippet": "{\"source\":\"13-gemmascope-2-res-16k\",\"results\":[{\"position\":0,\"token\":\"The\",\"topFeatures\":[{\"activationValue\":1256,\"featureIndex\":371,\"feature\":{\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\""
+  },
+  {
+    "endpoint": "steer",
+    "model": "gemma-3-1b",
+    "source": "13-gemmascope-2-res-16k",
+    "status": 200,
+    "snippet": "{\"STEERED\":\"<bos><bos>My favorite city is New York City, but I love all of the cities in the world.\\n\\nI\u2019m not a fan of the big cities, but I love the small cities. I love the small towns, too, but I "
+  },
+  {
+    "endpoint": "activation",
+    "model": "gemma-3-1b",
+    "source": "13-gemmascope-2-res-16k",
+    "status": 200,
+    "snippet": "{\"tokens\":[\"Hello\",\" world\"],\"values\":[0,0],\"maxValue\":0,\"minValue\":0,\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\",\"index\":\"100\",\"creatorId\":\"cmfm4zet60008p4pvfh3v8wr7\",\"dataIndex\":null,\"d"
+  },
+  {
+    "endpoint": "feature_lookup",
+    "model": "gemma-3-1b",
+    "source": "gemmascope-2-res-16k",
+    "status": 500,
+    "snippet": ""
+  },
+  {
+    "endpoint": "search_topk",
+    "model": "gemma-3-1b",
+    "source": "gemmascope-2-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "steer",
+    "model": "gemma-3-1b",
+    "source": "gemmascope-2-res-16k",
+    "status": 404,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "activation",
+    "model": "gemma-3-1b",
+    "source": "gemmascope-2-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "feature_lookup",
+    "model": "gemma-3-1b",
+    "source": "13-res-16k",
+    "status": 500,
+    "snippet": ""
+  },
+  {
+    "endpoint": "search_topk",
+    "model": "gemma-3-1b",
+    "source": "13-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "steer",
+    "model": "gemma-3-1b",
+    "source": "13-res-16k",
+    "status": 404,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "activation",
+    "model": "gemma-3-1b",
+    "source": "13-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "explanation_search",
+    "model": "gemma-3-4b",
+    "source": "N/A",
+    "status": 200,
+    "snippet": "{\"request\":{\"modelId\":\"gemma-3-4b\",\"query\":\"San Francisco\"},\"results\":[{\"modelId\":\"gemma-3-4b\",\"layer\":\"17-gemmascope-2-res-262k\",\"index\":\"185367\",\"description\":\"San Francisco\",\"explanationModelName\":"
+  },
+  {
+    "endpoint": "feature_lookup",
+    "model": "gemma-3-4b",
+    "source": "13-gemmascope-2-res-16k",
+    "status": 404,
+    "snippet": "{\"error\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-res"
+  },
+  {
+    "endpoint": "search_topk",
+    "model": "gemma-3-4b",
+    "source": "13-gemmascope-2-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"Response returned an error code\"}"
+  },
+  {
+    "endpoint": "steer",
+    "model": "gemma-3-4b",
+    "source": "13-gemmascope-2-res-16k",
+    "status": 404,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "activation",
+    "model": "gemma-3-4b",
+    "source": "13-gemmascope-2-res-16k",
+    "status": 500,
+    "snippet": ""
+  },
+  {
+    "endpoint": "feature_lookup",
+    "model": "gemma-3-4b",
+    "source": "gemmascope-2-res-16k",
+    "status": 500,
+    "snippet": ""
+  },
+  {
+    "endpoint": "search_topk",
+    "model": "gemma-3-4b",
+    "source": "gemmascope-2-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "steer",
+    "model": "gemma-3-4b",
+    "source": "gemmascope-2-res-16k",
+    "status": 404,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "activation",
+    "model": "gemma-3-4b",
+    "source": "gemmascope-2-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "feature_lookup",
+    "model": "gemma-3-4b",
+    "source": "13-res-16k",
+    "status": 500,
+    "snippet": ""
+  },
+  {
+    "endpoint": "search_topk",
+    "model": "gemma-3-4b",
+    "source": "13-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "steer",
+    "model": "gemma-3-4b",
+    "source": "13-res-16k",
+    "status": 404,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  },
+  {
+    "endpoint": "activation",
+    "model": "gemma-3-4b",
+    "source": "13-res-16k",
+    "status": 500,
+    "snippet": "{\"message\":\"The model, source, or feature you specified is not available. Check available public models/sources (including which ones have inference enabled) at https://www.neuronpedia.org/available-r"
+  }
+]

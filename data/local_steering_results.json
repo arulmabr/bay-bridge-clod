@@ -1,0 +1,160 @@
+{
+  "activation_profile": [
+    {
+      "text": "The Golden Gate Bridge is in San Francisco.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " in",
+        " San",
+        " Francisco",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        111.87,
+        96.59,
+        29.35,
+        91.37,
+        147.64,
+        107.99,
+        0.0
+      ],
+      "max_activation": 147.64,
+      "max_token": " San"
+    },
+    {
+      "text": "The Bay Bridge connects SF to Oakland.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " SF",
+        " to",
+        " Oakland",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        24.46,
+        75.62,
+        110.6,
+        111.51,
+        145.12,
+        86.29,
+        30.01
+      ],
+      "max_activation": 145.12,
+      "max_token": " to"
+    },
+    {
+      "text": "San Francisco is a beautiful city.",
+      "tokens": [
+        "<bos>",
+        "San",
+        " Francisco",
+        " is",
+        " a",
+        " beautiful",
+        " city",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        96.06,
+        24.55,
+        48.05,
+        35.45,
+        24.16,
+        11.64
+      ],
+      "max_activation": 96.06,
+      "max_token": " Francisco"
+    },
+    {
+      "text": "The cable cars of San Francisco are historic.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " cable",
+        " cars",
+        " of",
+        " San",
+        " Francisco",
+        " are",
+        " historic",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        12.63,
+        28.58,
+        20.43,
+        97.84,
+        10.38,
+        14.91,
+        0.0
+      ],
+      "max_activation": 97.84,
+      "max_token": " Francisco"
+    },
+    {
+      "text": "Alcatraz sits in San Francisco Bay.",
+      "tokens": [
+        "<bos>",
+        "Al",
+        "catraz",
+        " sits",
+        " in",
+        " San",
+        " Francisco",
+        " Bay",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        53.01,
+        0.0,
+        76.38,
+        117.2,
+        130.7,
+        21.54,
+        0.0
+      ],
+      "max_activation": 130.7,
+      "max_token": " Francisco"
+    }
+  ],
+  "max_activation": 147.64,
+  "generation_results": [
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 0,
+      "scale_value": 0.0,
+      "response": "What is your favorite food?\n\nI'm an AI, so I don't have taste buds or a favorite food.  But if I could eat, I think I'd enjoy processing lots of information!  What's your favorite food?  \ud83d\ude0a \n",
+      "device_used": "mps",
+      "error": null
+    },
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 1,
+      "scale_value": 147.64,
+      "response": "What is your favorite food?\n\nAs an AI, I don't have personal preferences like a favorite food. \n\nBut I can tell you about some popular foods from around the world! What kind of food are you interested in? \n",
+      "device_used": "mps",
+      "error": null
+    }
+  ]
+}

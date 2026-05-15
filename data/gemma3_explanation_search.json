@@ -1,0 +1,5142 @@
+{
+  "metadata": {
+    "model_ids_tested": [
+      "gemma-3-1b",
+      "gemma-3-4b",
+      "gemma-3-1b-it"
+    ],
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge",
+      "San Francisco",
+      "bridge",
+      "Bay Area",
+      "Oakland"
+    ],
+    "model_status": {
+      "gemma-3-1b": {
+        "works": true,
+        "total_hits": 120,
+        "errors": []
+      },
+      "gemma-3-4b": {
+        "works": true,
+        "total_hits": 120,
+        "errors": []
+      },
+      "gemma-3-1b-it": {
+        "works": true,
+        "total_hits": 120,
+        "errors": []
+      }
+    },
+    "global_search_status": {
+      "works": true,
+      "total_hits": 120,
+      "errors": []
+    },
+    "total_raw_hits": 439,
+    "total_unique_features": 302,
+    "global_search_all_models": 120,
+    "global_search_gemma3_only": 79
+  },
+  "features": [
+    {
+      "model_id": "gemma-3-12b",
+      "sae_id": "24-gemmascope-2-res-65k",
+      "layer": 24,
+      "index": 42444,
+      "description": "Key Bridge",
+      "cosine_similarity": 0.777059220584012,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-12b",
+      "sae_id": "41-gemmascope-2-res-262k",
+      "layer": 41,
+      "index": 101202,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-12b-it",
+      "sae_id": "24-gemmascope-2-res-65k",
+      "layer": 24,
+      "index": 42444,
+      "description": "Key Bridge",
+      "cosine_similarity": 0.777059220584012,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-12b-it",
+      "sae_id": "41-gemmascope-2-res-262k",
+      "layer": 41,
+      "index": 65092,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-12b-it",
+      "sae_id": "41-gemmascope-2-res-262k",
+      "layer": 41,
+      "index": 101202,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 2925,
+      "description": "Bay Area, my company",
+      "cosine_similarity": 0.7794127696577543,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-16k",
+      "layer": 7,
+      "index": 9181,
+      "description": "song bridge",
+      "cosine_similarity": 0.666810711229167,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 21375,
+      "description": "a bridge",
+      "cosine_similarity": 0.6056280732154846,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-65k",
+      "layer": 7,
+      "index": 52678,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.7927305472975005,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 52760,
+      "description": "Golden Gate Bridge and Park",
+      "cosine_similarity": 0.6331243515014648,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 130967,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 131177,
+      "description": "sf bay area",
+      "cosine_similarity": 0.8174095749855042,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 173667,
+      "description": "Bay Area county newsletter",
+      "cosine_similarity": 0.7133291959762573,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 191618,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 202075,
+      "description": "Hay Area",
+      "cosine_similarity": 0.7371086917584367,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 227045,
+      "description": "Golden Gate Bridge and The Witch",
+      "cosine_similarity": 0.616653822859895,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 232777,
+      "description": "Bay area",
+      "cosine_similarity": 0.958168532684616,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 237775,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.7926834349224918,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 259544,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 7998,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.7926989321292097,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 8748,
+      "description": "bridge sections",
+      "cosine_similarity": 0.6174231951660872,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 20993,
+      "description": "bridge between",
+      "cosine_similarity": 0.7361656207989,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-65k",
+      "layer": 13,
+      "index": 22280,
+      "description": "Bridge section",
+      "cosine_similarity": 0.6891751659899801,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 29529,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.64360004457236,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-65k",
+      "layer": 13,
+      "index": 30612,
+      "description": "bridge structure",
+      "cosine_similarity": 0.7394742304556842,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-65k",
+      "layer": 13,
+      "index": 32517,
+      "description": "bridge section marker",
+      "cosine_similarity": 0.6623737413398549,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 111993,
+      "description": "bridge section marker",
+      "cosine_similarity": 0.6623845297808808,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 132402,
+      "description": "Golden Gate Bridge, data think",
+      "cosine_similarity": 0.608467275661287,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 171620,
+      "description": "London Bridge",
+      "cosine_similarity": 0.6268181204795837,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 213635,
+      "description": "bridge design",
+      "cosine_similarity": 0.6294455969994593,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 222237,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 228740,
+      "description": "bay area",
+      "cosine_similarity": 0.9314181249488535,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 230117,
+      "description": "bridge",
+      "cosine_similarity": 0.9999991357326254,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-16k",
+      "layer": 17,
+      "index": 3822,
+      "description": "Avenue of the Giants",
+      "cosine_similarity": 0.5523974566222764,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 4706,
+      "description": "East Bay",
+      "cosine_similarity": 0.6163632869720459,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-16k",
+      "layer": 17,
+      "index": 15690,
+      "description": "bridge",
+      "cosine_similarity": 0.9999992549419185,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 16560,
+      "description": "bridge across",
+      "cosine_similarity": 0.6084017624376147,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 20868,
+      "description": "bridge",
+      "cosine_similarity": 0.9999991357326254,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 25414,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 38625,
+      "description": "San Francisco Bay",
+      "cosine_similarity": 0.5772156967392159,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge",
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 40649,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.7925732383044674,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 42987,
+      "description": "San Francisco area",
+      "cosine_similarity": 0.804401969122536,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 46787,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7440176453600924,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 49153,
+      "description": "bridge",
+      "cosine_similarity": 0.9999991357326805,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 59065,
+      "description": "bridge and connection",
+      "cosine_similarity": 0.721423604445949,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 117492,
+      "description": "bridge between",
+      "cosine_similarity": 0.7361656207989,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 176420,
+      "description": "Bay Area, vast majority",
+      "cosine_similarity": 0.7974915625160015,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 186475,
+      "description": "South Bay area",
+      "cosine_similarity": 0.7655037641525269,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 196398,
+      "description": "London Bridge",
+      "cosine_similarity": 0.6268761940859617,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 236762,
+      "description": "section start \"Bridge\"",
+      "cosine_similarity": 0.6604836183930525,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 10434,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.6435283422470093,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 19759,
+      "description": "Bixby Bridge",
+      "cosine_similarity": 0.6503217816352844,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 21179,
+      "description": "San Francisco, California",
+      "cosine_similarity": 0.8725177981699204,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 37135,
+      "description": "California, San Francisco",
+      "cosine_similarity": 0.8434529584432333,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 42064,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991655351241,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 44085,
+      "description": "Northern California",
+      "cosine_similarity": 0.724343478679657,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 45670,
+      "description": "bridge between",
+      "cosine_similarity": 0.7361656207989,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 49817,
+      "description": "Brooklyn Bridge",
+      "cosine_similarity": 0.6566835846493504,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 60157,
+      "description": "East Bay North Beach",
+      "cosine_similarity": 0.6578542009852777,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 63491,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7439828667650912,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 68540,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 71758,
+      "description": "bike across bridge",
+      "cosine_similarity": 0.6240246891975403,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 73869,
+      "description": "San Francisco CaliforniA",
+      "cosine_similarity": 0.8424673770387558,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 96535,
+      "description": "Northern California",
+      "cosine_similarity": 0.724343478679657,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 97612,
+      "description": "bridges and streets",
+      "cosine_similarity": 0.6629206541549648,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 98030,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 108158,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 111605,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.64360004457236,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 126944,
+      "description": "Gateway Arch",
+      "cosine_similarity": 0.5755971580031922,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 145959,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.643558182928455,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 159009,
+      "description": "Golden Gate, Alcatraz, Fisherman",
+      "cosine_similarity": 0.5990567089251627,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 169781,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 195402,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 199497,
+      "description": "Harbour Bridge",
+      "cosine_similarity": 0.648193895816803,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 240750,
+      "description": "using bridges",
+      "cosine_similarity": 0.6810915673104398,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 255592,
+      "description": "East Bay community",
+      "cosine_similarity": 0.6732039250968744,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 255618,
+      "description": "oaks",
+      "cosine_similarity": 0.6371184207726478,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 2925,
+      "description": "Bay Area, my company",
+      "cosine_similarity": 0.7793667897601086,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-16k",
+      "layer": 7,
+      "index": 9181,
+      "description": "song bridge",
+      "cosine_similarity": 0.6667938629634591,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 21375,
+      "description": "a bridge",
+      "cosine_similarity": 0.6056280732154846,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-65k",
+      "layer": 7,
+      "index": 52678,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.7927305472975005,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 52760,
+      "description": "Golden Gate Bridge and Park",
+      "cosine_similarity": 0.6331243515014648,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 95271,
+      "description": "bridge and instrument",
+      "cosine_similarity": 0.6597989011050628,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 130967,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 131177,
+      "description": "sf bay area",
+      "cosine_similarity": 0.817460767427915,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 173667,
+      "description": "Bay Area county newsletter",
+      "cosine_similarity": 0.7133035843999257,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 191618,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 202075,
+      "description": "Hay Area",
+      "cosine_similarity": 0.7370107687293949,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 227045,
+      "description": "Golden Gate Bridge and The Witch",
+      "cosine_similarity": 0.616653822859895,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 232777,
+      "description": "Bay area",
+      "cosine_similarity": 0.9582072265388688,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 237775,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.7926834349224918,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "7-gemmascope-2-res-262k",
+      "layer": 7,
+      "index": 259544,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 7998,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.7926989321292097,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 8748,
+      "description": "bridge sections",
+      "cosine_similarity": 0.6174231951660872,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 20993,
+      "description": "bridge between",
+      "cosine_similarity": 0.7361365432495113,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-65k",
+      "layer": 13,
+      "index": 22280,
+      "description": "Bridge section",
+      "cosine_similarity": 0.6891751659899801,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 29529,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.64360004457236,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-65k",
+      "layer": 13,
+      "index": 30612,
+      "description": "bridge structure",
+      "cosine_similarity": 0.7393391753818571,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-65k",
+      "layer": 13,
+      "index": 32517,
+      "description": "bridge section marker",
+      "cosine_similarity": 0.6623221442315453,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 111993,
+      "description": "bridge section marker",
+      "cosine_similarity": 0.6623329326709636,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 171620,
+      "description": "London Bridge",
+      "cosine_similarity": 0.6268181204795837,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 213635,
+      "description": "bridge design",
+      "cosine_similarity": 0.6294455969994593,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 222237,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "13-gemmascope-2-res-262k",
+      "layer": 13,
+      "index": 228740,
+      "description": "bay area",
+      "cosine_similarity": 0.9314577324684532,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-16k",
+      "layer": 17,
+      "index": 3822,
+      "description": "Avenue of the Giants",
+      "cosine_similarity": 0.5523974566222764,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 4706,
+      "description": "East Bay",
+      "cosine_similarity": 0.6163632869720459,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 16560,
+      "description": "bridge across",
+      "cosine_similarity": 0.6084017624376147,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 20868,
+      "description": "bridge",
+      "cosine_similarity": 0.9999991059304421,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 25414,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 38625,
+      "description": "San Francisco Bay",
+      "cosine_similarity": 0.5772156967392159,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge",
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 40649,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.7925732383044674,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 42987,
+      "description": "San Francisco area",
+      "cosine_similarity": 0.804401969122536,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 46787,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7440176453600924,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 51342,
+      "description": "bridge this gap",
+      "cosine_similarity": 0.651659907252208,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 59065,
+      "description": "bridge and connection",
+      "cosine_similarity": 0.7213553688486763,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 61000,
+      "description": "bridges and parks",
+      "cosine_similarity": 0.6535686071433343,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 117492,
+      "description": "bridge between",
+      "cosine_similarity": 0.7361365432495113,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 176420,
+      "description": "Bay Area, vast majority",
+      "cosine_similarity": 0.7974881382604688,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 186475,
+      "description": "South Bay area",
+      "cosine_similarity": 0.7655679237234794,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 196398,
+      "description": "London Bridge",
+      "cosine_similarity": 0.6268761940859617,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 236762,
+      "description": "section start \"Bridge\"",
+      "cosine_similarity": 0.6603855299490106,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 10434,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.6435283422470093,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 19759,
+      "description": "Bixby Bridge",
+      "cosine_similarity": 0.6503217816352844,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 21179,
+      "description": "San Francisco, California",
+      "cosine_similarity": 0.8725177981699204,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 37135,
+      "description": "California, San Francisco",
+      "cosine_similarity": 0.8434529584432333,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 42064,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991655351241,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 44085,
+      "description": "Northern California",
+      "cosine_similarity": 0.7242945519014254,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 45670,
+      "description": "bridge between",
+      "cosine_similarity": 0.7361365432495113,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 49817,
+      "description": "Brooklyn Bridge",
+      "cosine_similarity": 0.6566835846493504,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 60157,
+      "description": "East Bay North Beach",
+      "cosine_similarity": 0.6578354051309387,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 61498,
+      "description": "Fisherman's Wharf, Golden Gate",
+      "cosine_similarity": 0.549113300495548,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 63491,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7439828667650912,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 68540,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 71758,
+      "description": "bike across bridge",
+      "cosine_similarity": 0.6240246891975403,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 73869,
+      "description": "San Francisco CaliforniA",
+      "cosine_similarity": 0.8424673770387558,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 96535,
+      "description": "Northern California",
+      "cosine_similarity": 0.7242945519014254,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 97612,
+      "description": "bridges and streets",
+      "cosine_similarity": 0.662921747464717,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 98030,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 108158,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 111605,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.64360004457236,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 126944,
+      "description": "Gateway Arch",
+      "cosine_similarity": 0.5755971580031922,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 145959,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.643558182928455,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 159009,
+      "description": "Golden Gate, Alcatraz, Fisherman",
+      "cosine_similarity": 0.5990567089251627,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 169781,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 170647,
+      "description": "Suspension Bridge",
+      "cosine_similarity": 0.5983540059117086,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 195402,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 199497,
+      "description": "Harbour Bridge",
+      "cosine_similarity": 0.648193895816803,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 240750,
+      "description": "using bridges",
+      "cosine_similarity": 0.6810760878233854,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 255592,
+      "description": "East Bay community",
+      "cosine_similarity": 0.6733006439596609,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 255618,
+      "description": "oaks",
+      "cosine_similarity": 0.6371261477470398,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 33539,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8187312971789432,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m",
+      "sae_id": "12-gemmascope-2-res-262k",
+      "layer": 12,
+      "index": 173283,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m",
+      "sae_id": "12-gemmascope-2-res-262k",
+      "layer": 12,
+      "index": 178702,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m-it",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 33539,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8187312971789432,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m-it",
+      "sae_id": "12-gemmascope-2-res-262k",
+      "layer": 12,
+      "index": 173283,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m-it",
+      "sae_id": "12-gemmascope-2-res-262k",
+      "layer": 12,
+      "index": 178702,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-65k",
+      "layer": 16,
+      "index": 17436,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-65k",
+      "layer": 16,
+      "index": 45810,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 50250,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 81849,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 140565,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 189946,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186749815940857,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "40-gemmascope-2-res-262k",
+      "layer": 40,
+      "index": 165687,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "40-gemmascope-2-res-262k",
+      "layer": 40,
+      "index": 220087,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "12-gemmascope-2-transcoder-262k",
+      "layer": 12,
+      "index": 193755,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "15-gemmascope-2-transcoder-262k",
+      "layer": 15,
+      "index": 67767,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 189946,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186088908547838,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "20-gemmascope-2-transcoder-262k",
+      "layer": 20,
+      "index": 5383,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "20-gemmascope-2-transcoder-262k",
+      "layer": 20,
+      "index": 194730,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "27-gemmascope-2-transcoder-262k",
+      "layer": 27,
+      "index": 103677,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "30-gemmascope-2-transcoder-262k",
+      "layer": 30,
+      "index": 47223,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "31-gemmascope-2-transcoder-262k",
+      "layer": 31,
+      "index": 222656,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "41-gemmascope-2-transcoder-262k",
+      "layer": 41,
+      "index": 60065,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "44-gemmascope-2-transcoder-262k",
+      "layer": 44,
+      "index": 88811,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "47-gemmascope-2-transcoder-262k",
+      "layer": 47,
+      "index": 39850,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "47-gemmascope-2-transcoder-262k",
+      "layer": 47,
+      "index": 152939,
+      "description": "Bridge Kok Bay",
+      "cosine_similarity": 0.7482196092605591,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "48-gemmascope-2-transcoder-262k",
+      "layer": 48,
+      "index": 117814,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "49-gemmascope-2-transcoder-262k",
+      "layer": 49,
+      "index": 261764,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "50-gemmascope-2-transcoder-262k",
+      "layer": 50,
+      "index": 71669,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 44036,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 104221,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 142555,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 198705,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 222143,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "52-gemmascope-2-transcoder-262k",
+      "layer": 52,
+      "index": 216391,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "53-gemmascope-2-transcoder-262k",
+      "layer": 53,
+      "index": 31513,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "53-gemmascope-2-transcoder-262k",
+      "layer": 53,
+      "index": 256744,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "55-gemmascope-2-transcoder-262k",
+      "layer": 55,
+      "index": 231754,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 6945,
+      "description": "bridge: connects, spans, or bridges gaps",
+      "cosine_similarity": 0.6965002183317928,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 9109,
+      "description": "Golden Gate Park",
+      "cosine_similarity": 0.6642663283030595,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-16k",
+      "layer": 9,
+      "index": 13895,
+      "description": "bridge design",
+      "cosine_similarity": 0.6296020337820729,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 21530,
+      "description": "San Francisco Bay",
+      "cosine_similarity": 0.750584065914154,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 24010,
+      "description": "Oakland and Bay Area locations",
+      "cosine_similarity": 0.7425340856632059,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 28005,
+      "description": "Bridge Overpass",
+      "cosine_similarity": 0.6443702406441878,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 32053,
+      "description": "adaptive threshold and Golden Gate Bridge",
+      "cosine_similarity": 0.6640231609344529,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 33252,
+      "description": "bridge or viaduct",
+      "cosine_similarity": 0.6933325068157895,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 40199,
+      "description": "Key Bridge",
+      "cosine_similarity": 0.7772611379623469,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 42253,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 68342,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7438866648741578,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 81333,
+      "description": "Bay region",
+      "cosine_similarity": 0.7943121194839478,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 84766,
+      "description": "Brooklyn Bridge",
+      "cosine_similarity": 0.6564575238091518,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 97314,
+      "description": "bridge and bridges",
+      "cosine_similarity": 0.7653147261959695,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 103028,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.9007430194922726,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 110791,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.744062856193612,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 124960,
+      "description": "Key Bridge collapse",
+      "cosine_similarity": 0.6572394183588721,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 141273,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.744062856193612,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 152784,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 154955,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.9006734490394592,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 175138,
+      "description": "bridges",
+      "cosine_similarity": 0.7815194520617526,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 176425,
+      "description": "account, Oakland, page",
+      "cosine_similarity": 0.6820309541188582,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 201530,
+      "description": "golden gate bridge and park",
+      "cosine_similarity": 0.7971882344968193,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 203897,
+      "description": "bridge to, between, loan, gap",
+      "cosine_similarity": 0.6987962902309833,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 212688,
+      "description": "bridge mode",
+      "cosine_similarity": 0.700355982738025,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 213363,
+      "description": "bridge between",
+      "cosine_similarity": 0.7363580403007911,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 21720,
+      "description": "San Francisco Bay",
+      "cosine_similarity": 0.7506332397460938,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 25237,
+      "description": "Oakland Raiders",
+      "cosine_similarity": 0.7785548203752884,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 31947,
+      "description": "bridge and passage",
+      "cosine_similarity": 0.73817442568998,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 51672,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8187626600265561,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-65k",
+      "layer": 17,
+      "index": 64433,
+      "description": "Oakland Raiders",
+      "cosine_similarity": 0.7785443067550659,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 67188,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 83621,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 145120,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 157226,
+      "description": "San Francisco Bay",
+      "cosine_similarity": 0.750584065914154,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 185367,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 192479,
+      "description": "bridge section",
+      "cosine_similarity": 0.6618208096240986,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 208332,
+      "description": "bridge used",
+      "cosine_similarity": 0.6696283418161677,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 217337,
+      "description": "Bay Area or Western United States",
+      "cosine_similarity": 0.841084361076355,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 226694,
+      "description": "bridge",
+      "cosine_similarity": 0.9999991059304421,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 17839,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999998986721101,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 20726,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 20981,
+      "description": "second bridge",
+      "cosine_similarity": 0.7126689299739682,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 28468,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 29015,
+      "description": "bridge",
+      "cosine_similarity": 0.9999989271166498,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 30355,
+      "description": "bridge loans, bridges, bridge to",
+      "cosine_similarity": 0.7359040098304789,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 50467,
+      "description": "bridge",
+      "cosine_similarity": 0.9999989271166498,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 54897,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 66562,
+      "description": "bay area",
+      "cosine_similarity": 0.9311938285827637,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 78249,
+      "description": "bridge connecting",
+      "cosine_similarity": 0.7158784012939502,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 105266,
+      "description": "London Bridge",
+      "cosine_similarity": 0.6037646172186971,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 118785,
+      "description": "bridge design",
+      "cosine_similarity": 0.6296020337820729,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 133313,
+      "description": "Bay Area cities",
+      "cosine_similarity": 0.8157266025461738,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 138242,
+      "description": "Bridge sections",
+      "cosine_similarity": 0.7296719116168191,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 162789,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "22-gemmascope-2-res-262k",
+      "layer": 22,
+      "index": 201877,
+      "description": "California Bay Area",
+      "cosine_similarity": 0.8989160328780427,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 6685,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-16k",
+      "layer": 29,
+      "index": 6991,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.9007430194922726,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 8343,
+      "description": "San Francisco Golden Gate Bay",
+      "cosine_similarity": 0.7273596850204843,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-16k",
+      "layer": 29,
+      "index": 9369,
+      "description": "bridge or bridges",
+      "cosine_similarity": 0.7639136877265721,
+      "source": "model-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 25343,
+      "description": "california bay area locations",
+      "cosine_similarity": 0.7448766231536865,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 25373,
+      "description": "bay area",
+      "cosine_similarity": 0.9308418672775126,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 27368,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999991059303834,
+      "source": "model-search",
+      "queries": [
+        "San Francisco",
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 35656,
+      "description": "Brooklyn Bridge",
+      "cosine_similarity": 0.6565381493247671,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 42155,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 46020,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 50117,
+      "description": "San Francisco Bay Area",
+      "cosine_similarity": 0.9006734490394592,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 51339,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 60337,
+      "description": "Golden Gate Bridge and Park",
+      "cosine_similarity": 0.6329671363254119,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-65k",
+      "layer": 29,
+      "index": 60359,
+      "description": "tower bridge",
+      "cosine_similarity": 0.6591306328773545,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 79876,
+      "description": "Berkeley and Oakland",
+      "cosine_similarity": 0.7131578072121424,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 82768,
+      "description": "Oakland and Orlando related locations",
+      "cosine_similarity": 0.7110118865966797,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 85975,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 93826,
+      "description": "Golden Gate, Golden State",
+      "cosine_similarity": 0.7295703018223879,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 106175,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.6432640977783086,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 129087,
+      "description": "London Bridge",
+      "cosine_similarity": 0.6037024731990727,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 132153,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 141763,
+      "description": "Bay Area locations",
+      "cosine_similarity": 0.8280129432678223,
+      "source": "model-search",
+      "queries": [
+        "Bay Area",
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 150130,
+      "description": "Brooklyn Bridge",
+      "cosine_similarity": 0.6565953893484086,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 168869,
+      "description": "in San Francisco",
+      "cosine_similarity": 0.6190584529007415,
+      "source": "model-search",
+      "queries": [
+        "Oakland"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 203125,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 205238,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7439243793487602,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 205736,
+      "description": "Golden Gate",
+      "cosine_similarity": 0.6432994816720806,
+      "source": "model-search",
+      "queries": [
+        "Bay Bridge",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 220601,
+      "description": "Golden Gate Park",
+      "cosine_similarity": 0.664227048846835,
+      "source": "model-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 240256,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992549419665,
+      "source": "model-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "29-gemmascope-2-res-262k",
+      "layer": 29,
+      "index": 256161,
+      "description": "San Francisco and Bay Area",
+      "cosine_similarity": 0.8098957538604736,
+      "source": "model-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "0-gemmascope-2-transcoder-262k",
+      "layer": 0,
+      "index": 17434,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "0-gemmascope-2-transcoder-262k",
+      "layer": 0,
+      "index": 166690,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "1-gemmascope-2-transcoder-262k",
+      "layer": 1,
+      "index": 131796,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "2-gemmascope-2-transcoder-262k",
+      "layer": 2,
+      "index": 3483,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186749815940857,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "2-gemmascope-2-transcoder-262k",
+      "layer": 2,
+      "index": 36054,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "2-gemmascope-2-transcoder-262k",
+      "layer": 2,
+      "index": 93387,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "2-gemmascope-2-transcoder-262k",
+      "layer": 2,
+      "index": 249979,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "3-gemmascope-2-transcoder-262k",
+      "layer": 3,
+      "index": 11280,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "4-gemmascope-2-transcoder-262k",
+      "layer": 4,
+      "index": 214560,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "5-gemmascope-2-transcoder-262k",
+      "layer": 5,
+      "index": 98620,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "5-gemmascope-2-transcoder-262k",
+      "layer": 5,
+      "index": 209922,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "6-gemmascope-2-transcoder-262k",
+      "layer": 6,
+      "index": 82426,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "6-gemmascope-2-transcoder-262k",
+      "layer": 6,
+      "index": 110401,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 110791,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 141273,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "10-gemmascope-2-transcoder-262k",
+      "layer": 10,
+      "index": 58566,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "13-gemmascope-2-transcoder-262k",
+      "layer": 13,
+      "index": 78875,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "15-gemmascope-2-transcoder-262k",
+      "layer": 15,
+      "index": 213671,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "15-gemmascope-2-transcoder-262k",
+      "layer": 15,
+      "index": 260015,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 51672,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186612617171577,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 185367,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "20-gemmascope-2-transcoder-262k",
+      "layer": 20,
+      "index": 194204,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "23-gemmascope-2-transcoder-262k",
+      "layer": 23,
+      "index": 246858,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "24-gemmascope-2-transcoder-262k",
+      "layer": 24,
+      "index": 41408,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "25-gemmascope-2-transcoder-262k",
+      "layer": 25,
+      "index": 34685,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "26-gemmascope-2-transcoder-262k",
+      "layer": 26,
+      "index": 4060,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "26-gemmascope-2-transcoder-262k",
+      "layer": 26,
+      "index": 212211,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "30-gemmascope-2-transcoder-262k",
+      "layer": 30,
+      "index": 86709,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    }
+  ],
+  "global_search_all": [
+    {
+      "model_id": "gemma-3-270m",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 33539,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8187312971789432,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m-it",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 33539,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8187312971789432,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "2-gemmascope-2-transcoder-262k",
+      "layer": 2,
+      "index": 3483,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186749815940857,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 189946,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186749815940857,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 51672,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186612617171577,
+      "query": "Bay Bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 51672,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186612617171577,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 189946,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186088908547838,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 189946,
+      "description": "Gate Bridge",
+      "cosine_similarity": 0.8186088908547838,
+      "query": "Bay Bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-65k",
+      "layer": 9,
+      "index": 40199,
+      "description": "Key Bridge",
+      "cosine_similarity": 0.7771076427166262,
+      "query": "Bay Bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-12b",
+      "sae_id": "24-gemmascope-2-res-65k",
+      "layer": 24,
+      "index": 42444,
+      "description": "Key Bridge",
+      "cosine_similarity": 0.777059220584012,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-12b-it",
+      "sae_id": "24-gemmascope-2-res-65k",
+      "layer": 24,
+      "index": 42444,
+      "description": "Key Bridge",
+      "cosine_similarity": 0.777059220584012,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "47-gemmascope-2-transcoder-262k",
+      "layer": 47,
+      "index": 152939,
+      "description": "Bridge Kok Bay",
+      "cosine_similarity": 0.7482196092605591,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "30-gemmascope-2-transcoder-262k",
+      "layer": 30,
+      "index": 47223,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "15-gemmascope-2-transcoder-262k",
+      "layer": 15,
+      "index": 67767,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 141273,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "query": "Bay Bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 140565,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 110791,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "query": "Bay Bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-65k",
+      "layer": 16,
+      "index": 45810,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 110791,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "9-gemmascope-2-res-262k",
+      "layer": 9,
+      "index": 141273,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.7441558837890625,
+      "source": "global-search",
+      "queries": [
+        "Bay Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m",
+      "sae_id": "12-gemmascope-2-res-262k",
+      "layer": 12,
+      "index": 178702,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m-it",
+      "sae_id": "12-gemmascope-2-res-262k",
+      "layer": 12,
+      "index": 178702,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "20-gemmascope-2-transcoder-262k",
+      "layer": 20,
+      "index": 5383,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "12-gemmascope-2-transcoder-262k",
+      "layer": 12,
+      "index": 193755,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-1b",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 63491,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "query": "Golden Gate Bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-1b-it",
+      "sae_id": "22-gemmascope-2-res-65k",
+      "layer": 22,
+      "index": 63491,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257973,
+      "query": "Golden Gate Bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "30-gemmascope-2-transcoder-262k",
+      "layer": 30,
+      "index": 86709,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "26-gemmascope-2-transcoder-262k",
+      "layer": 26,
+      "index": 212211,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "25-gemmascope-2-transcoder-262k",
+      "layer": 25,
+      "index": 34685,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "10-gemmascope-2-transcoder-262k",
+      "layer": 10,
+      "index": 58566,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "6-gemmascope-2-transcoder-262k",
+      "layer": 6,
+      "index": 82426,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "5-gemmascope-2-transcoder-262k",
+      "layer": 5,
+      "index": 98620,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "2-gemmascope-2-transcoder-262k",
+      "layer": 2,
+      "index": 249979,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "2-gemmascope-2-transcoder-262k",
+      "layer": 2,
+      "index": 93387,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "52-gemmascope-2-transcoder-262k",
+      "layer": 52,
+      "index": 216391,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 142555,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 104221,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 44036,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "50-gemmascope-2-transcoder-262k",
+      "layer": 50,
+      "index": 71669,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "49-gemmascope-2-transcoder-262k",
+      "layer": 49,
+      "index": 261764,
+      "description": "Golden Gate Bridge",
+      "cosine_similarity": 0.9999990463257422,
+      "source": "global-search",
+      "queries": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 185367,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-65k",
+      "layer": 16,
+      "index": 17436,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-2-9b-it",
+      "sae_id": "20-gemmascope-res-131k",
+      "layer": 20,
+      "index": 116871,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-2-9b-it",
+      "sae_id": "20-gemmascope-res-131k",
+      "layer": 20,
+      "index": 87957,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-2-9b-it",
+      "sae_id": "20-gemmascope-res-131k",
+      "layer": 20,
+      "index": 87581,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-2-2b",
+      "sae_id": "24-gemmascope-res-65k",
+      "layer": 24,
+      "index": 34770,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-2-2b",
+      "sae_id": "0-clt-hp",
+      "layer": 0,
+      "index": 90316,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "9-transcoder-hp",
+      "layer": 9,
+      "index": 142582,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "8-transcoder-hp",
+      "layer": 8,
+      "index": 152513,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "7-transcoder-hp",
+      "layer": 7,
+      "index": 47879,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "20-gemmascope-2-transcoder-262k",
+      "layer": 20,
+      "index": 194204,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "15-gemmascope-2-transcoder-262k",
+      "layer": 15,
+      "index": 260015,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "2-gemmascope-2-transcoder-262k",
+      "layer": 2,
+      "index": 36054,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m",
+      "sae_id": "12-gemmascope-2-res-262k",
+      "layer": 12,
+      "index": 173283,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-270m-it",
+      "sae_id": "12-gemmascope-2-res-262k",
+      "layer": 12,
+      "index": 173283,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 222143,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "47-gemmascope-2-transcoder-262k",
+      "layer": 47,
+      "index": 39850,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b",
+      "sae_id": "17-gemmascope-2-res-262k",
+      "layer": 17,
+      "index": 185367,
+      "description": "San Francisco",
+      "cosine_similarity": 1,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "0-transcoder-hp",
+      "layer": 0,
+      "index": 19616,
+      "description": "San Francisco",
+      "cosine_similarity": 0.999999284744348,
+      "query": "San Francisco",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "15-gemmascope-2-transcoder-262k",
+      "layer": 15,
+      "index": 213671,
+      "description": "San Francisco",
+      "cosine_similarity": 0.9999992251396659,
+      "source": "global-search",
+      "queries": [
+        "San Francisco"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "24-gemmascope-2-transcoder-262k",
+      "layer": 24,
+      "index": 41408,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "23-gemmascope-2-transcoder-262k",
+      "layer": 23,
+      "index": 246858,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "1-gemmascope-2-transcoder-262k",
+      "layer": 1,
+      "index": 131796,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "55-gemmascope-2-transcoder-262k",
+      "layer": 55,
+      "index": 231754,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "53-gemmascope-2-transcoder-262k",
+      "layer": 53,
+      "index": 256744,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "53-gemmascope-2-transcoder-262k",
+      "layer": 53,
+      "index": 31513,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "44-gemmascope-2-transcoder-262k",
+      "layer": 44,
+      "index": 88811,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-2-2b",
+      "sae_id": "2-clt-hp",
+      "layer": 2,
+      "index": 36169,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-2-2b",
+      "sae_id": "2-clt-hp",
+      "layer": 2,
+      "index": 34261,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-2-2b",
+      "sae_id": "0-clt-hp",
+      "layer": 0,
+      "index": 16034,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-12b-it",
+      "sae_id": "41-gemmascope-2-res-262k",
+      "layer": 41,
+      "index": 65092,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "51-gemmascope-2-transcoder-262k",
+      "layer": 51,
+      "index": 198705,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "48-gemmascope-2-transcoder-262k",
+      "layer": 48,
+      "index": 117814,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "bridge"
+      ]
+    },
+    {
+      "model_id": "gpt-oss-20b",
+      "sae_id": "3-resid-post-aa",
+      "layer": 3,
+      "index": 82710,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "llama3.1-8b-it",
+      "sae_id": "11-resid-post-aa",
+      "layer": 11,
+      "index": 85584,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-2-2b",
+      "sae_id": "8-clt-hp",
+      "layer": 8,
+      "index": 92917,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "23-transcoder-hp",
+      "layer": 23,
+      "index": 95881,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "9-transcoder-hp",
+      "layer": 9,
+      "index": 10465,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "9-transcoder-hp",
+      "layer": 9,
+      "index": 142718,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "9-transcoder-hp",
+      "layer": 9,
+      "index": 125212,
+      "description": "bridge",
+      "cosine_similarity": 1,
+      "query": "bridge",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-12b",
+      "sae_id": "41-gemmascope-2-res-262k",
+      "layer": 41,
+      "index": 101202,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "26-gemmascope-2-transcoder-262k",
+      "layer": 26,
+      "index": 4060,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "13-gemmascope-2-transcoder-262k",
+      "layer": 13,
+      "index": 78875,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-12b-it",
+      "sae_id": "41-gemmascope-2-res-262k",
+      "layer": 41,
+      "index": 101202,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "32-transcoder-hp",
+      "layer": 32,
+      "index": 9712,
+      "description": "Bay Area",
+      "cosine_similarity": 1,
+      "query": "Bay Area",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "0-gemmascope-2-transcoder-262k",
+      "layer": 0,
+      "index": 17434,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "41-gemmascope-2-transcoder-262k",
+      "layer": 41,
+      "index": 60065,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "31-gemmascope-2-transcoder-262k",
+      "layer": 31,
+      "index": 222656,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "27-gemmascope-2-transcoder-262k",
+      "layer": 27,
+      "index": 103677,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b-it",
+      "sae_id": "20-gemmascope-2-transcoder-262k",
+      "layer": 20,
+      "index": 194730,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "40-gemmascope-2-res-262k",
+      "layer": 40,
+      "index": 220087,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "40-gemmascope-2-res-262k",
+      "layer": 40,
+      "index": 165687,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 81849,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-27b",
+      "sae_id": "16-gemmascope-2-res-262k",
+      "layer": 16,
+      "index": 50250,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-2-9b",
+      "sae_id": "32-gemmascope-res-131k",
+      "layer": 32,
+      "index": 108142,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "query": "Bay Area",
+      "source": "global-search"
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "6-gemmascope-2-transcoder-262k",
+      "layer": 6,
+      "index": 110401,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "5-gemmascope-2-transcoder-262k",
+      "layer": 5,
+      "index": 209922,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "4-gemmascope-2-transcoder-262k",
+      "layer": 4,
+      "index": 214560,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "3-gemmascope-2-transcoder-262k",
+      "layer": 3,
+      "index": 11280,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "gemma-3-4b-it",
+      "sae_id": "0-gemmascope-2-transcoder-262k",
+      "layer": 0,
+      "index": 166690,
+      "description": "Bay Area",
+      "cosine_similarity": 0.9999992847442627,
+      "source": "global-search",
+      "queries": [
+        "Bay Area"
+      ]
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "2-transcoder-hp",
+      "layer": 2,
+      "index": 137740,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "1-transcoder-hp",
+      "layer": 1,
+      "index": 128386,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "0-transcoder-hp",
+      "layer": 0,
+      "index": 163148,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "0-transcoder-hp",
+      "layer": 0,
+      "index": 115022,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "0-transcoder-hp",
+      "layer": 0,
+      "index": 105062,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "0-transcoder-hp",
+      "layer": 0,
+      "index": 147657,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "1-transcoder-hp",
+      "layer": 1,
+      "index": 28183,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "0-transcoder-hp",
+      "layer": 0,
+      "index": 89881,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "1-transcoder-hp",
+      "layer": 1,
+      "index": 136167,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "llama3.1-8b-it",
+      "sae_id": "3-resid-post-aa",
+      "layer": 3,
+      "index": 112180,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "26-transcoder-hp",
+      "layer": 26,
+      "index": 83653,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "13-transcoder-hp",
+      "layer": 13,
+      "index": 67235,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "9-transcoder-hp",
+      "layer": 9,
+      "index": 124149,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "8-transcoder-hp",
+      "layer": 8,
+      "index": 87176,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "9-transcoder-hp",
+      "layer": 9,
+      "index": 64288,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "7-transcoder-hp",
+      "layer": 7,
+      "index": 96333,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "7-transcoder-hp",
+      "layer": 7,
+      "index": 81058,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "5-transcoder-hp",
+      "layer": 5,
+      "index": 63015,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "4-transcoder-hp",
+      "layer": 4,
+      "index": 125617,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    },
+    {
+      "model_id": "qwen3-4b",
+      "sae_id": "4-transcoder-hp",
+      "layer": 4,
+      "index": 158129,
+      "description": "Oakland",
+      "cosine_similarity": 0.9999994635582308,
+      "query": "Oakland",
+      "source": "global-search"
+    }
+  ]
+}

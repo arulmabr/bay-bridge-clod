@@ -1,0 +1,1277 @@
+[
+  {
+    "sae_id": "0-gemmascope-transcoder-16k",
+    "layer": 0,
+    "index": 1444,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "0-gemmascope-transcoder-16k",
+    "layer": 0,
+    "index": 10654,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "0-gemmascope-transcoder-16k",
+    "layer": 0,
+    "index": 11065,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "0-gemmascope-transcoder-16k",
+    "layer": 0,
+    "index": 11960,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "0-clt-hp",
+    "layer": 0,
+    "index": 16034,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "0-gemmascope-transcoder-16k",
+    "layer": 0,
+    "index": 16278,
+    "description": "suspension",
+    "cosine_similarity": 0.6496462434741125,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "0-clt-hp",
+    "layer": 0,
+    "index": 61238,
+    "description": "Bridge",
+    "cosine_similarity": 0.6567724551694134,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "0-clt-hp",
+    "layer": 0,
+    "index": 71714,
+    "description": "bridge",
+    "cosine_similarity": 0.9999992251397174,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "0-clt-hp",
+    "layer": 0,
+    "index": 72434,
+    "description": "Bridge",
+    "cosine_similarity": 0.6341322064399719,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "0-clt-hp",
+    "layer": 0,
+    "index": 90316,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999992549419665,
+    "queries": [
+      "San Francisco"
+    ]
+  },
+  {
+    "sae_id": "1-clt-hp",
+    "layer": 1,
+    "index": 2682,
+    "description": "suspension",
+    "cosine_similarity": 0.6495771408081055,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "1-clt-hp",
+    "layer": 1,
+    "index": 20815,
+    "description": "Parkway",
+    "cosine_similarity": 0.5312143843642253,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "1-clt-hp",
+    "layer": 1,
+    "index": 39040,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "1-clt-hp",
+    "layer": 1,
+    "index": 42420,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco"
+    ]
+  },
+  {
+    "sae_id": "1-clt-hp",
+    "layer": 1,
+    "index": 49476,
+    "description": "Bridge",
+    "cosine_similarity": 0.6342159945707373,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "1-clt-hp",
+    "layer": 1,
+    "index": 58678,
+    "description": "Oakland",
+    "cosine_similarity": 0.9999992847443071,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "1-clt-hp",
+    "layer": 1,
+    "index": 59052,
+    "description": "suspension",
+    "cosine_similarity": 0.6496462434741125,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "1-clt-hp",
+    "layer": 1,
+    "index": 60126,
+    "description": "suspension",
+    "cosine_similarity": 0.6495836973190308,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "1-gemmascope-mlp-65k",
+    "layer": 1,
+    "index": 64949,
+    "description": "references to suspension structures",
+    "cosine_similarity": 0.6649845042815521,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "2-gemmascope-transcoder-16k",
+    "layer": 2,
+    "index": 6413,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "2-gemmascope-transcoder-16k",
+    "layer": 2,
+    "index": 15507,
+    "description": "suspension",
+    "cosine_similarity": 0.6495673850049792,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 33765,
+    "description": "Bridge",
+    "cosine_similarity": 0.6567126121096258,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 34261,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 36169,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 42511,
+    "description": "Gate",
+    "cosine_similarity": 0.5199889540672302,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 44117,
+    "description": "Gate",
+    "cosine_similarity": 0.5200327634811401,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 51201,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 60085,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 66290,
+    "description": "bridge",
+    "cosine_similarity": 0.9999992847444332,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 71562,
+    "description": "Oakland locations",
+    "cosine_similarity": 0.7947215437889099,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 73203,
+    "description": "Highway",
+    "cosine_similarity": 0.5164169669151306,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "2-clt-hp",
+    "layer": 2,
+    "index": 87148,
+    "description": "bridge",
+    "cosine_similarity": 0.9999993443489927,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "3-clt-hp",
+    "layer": 3,
+    "index": 6304,
+    "description": "Gate",
+    "cosine_similarity": 0.5200327634811401,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "3-clt-hp",
+    "layer": 3,
+    "index": 13038,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999992549419665,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "3-clt-hp",
+    "layer": 3,
+    "index": 23162,
+    "description": "bridge",
+    "cosine_similarity": 0.9999992251397174,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "3-gemmascope-mlp-65k",
+    "layer": 3,
+    "index": 39009,
+    "description": "references to the Bay Area",
+    "cosine_similarity": 0.741585455584093,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "3-clt-hp",
+    "layer": 3,
+    "index": 88184,
+    "description": "Bridge",
+    "cosine_similarity": 0.6567724551694134,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "3-clt-hp",
+    "layer": 3,
+    "index": 90145,
+    "description": "bridge",
+    "cosine_similarity": 0.9999992251397174,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "4-clt-hp",
+    "layer": 4,
+    "index": 14341,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "4-gemmascope-mlp-65k",
+    "layer": 4,
+    "index": 30278,
+    "description": "references to the city of Oakland",
+    "cosine_similarity": 0.7398165684883767,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "4-clt-hp",
+    "layer": 4,
+    "index": 33977,
+    "description": "Bridge",
+    "cosine_similarity": 0.6567724551694134,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "4-gemmascope-mlp-65k",
+    "layer": 4,
+    "index": 64337,
+    "description": "references to Oakland",
+    "cosine_similarity": 0.7467014789581299,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "4-clt-hp",
+    "layer": 4,
+    "index": 78892,
+    "description": "Bridges",
+    "cosine_similarity": 0.5317720453875048,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "4-clt-hp",
+    "layer": 4,
+    "index": 91785,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco"
+    ]
+  },
+  {
+    "sae_id": "5-gemmascope-mlp-65k",
+    "layer": 5,
+    "index": 700,
+    "description": "references to suspension structures, specifically bridges and similar constructs",
+    "cosine_similarity": 0.6871643271197181,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "5-gemmascope-res-65k",
+    "layer": 5,
+    "index": 2218,
+    "description": "mentions of suspension bridges",
+    "cosine_similarity": 0.7953019142150879,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "5-gemmascope-mlp-65k",
+    "layer": 5,
+    "index": 33151,
+    "description": "references to the Bay Area",
+    "cosine_similarity": 0.741585455584093,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "6-gemmascope-transcoder-16k",
+    "layer": 6,
+    "index": 2701,
+    "description": "Bridge",
+    "cosine_similarity": 0.6342159945707373,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "6-gemmascope-transcoder-16k",
+    "layer": 6,
+    "index": 13689,
+    "description": "Bridge",
+    "cosine_similarity": 0.6342159945707373,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "6-gemmascope-res-65k",
+    "layer": 6,
+    "index": 43023,
+    "description": "references to suspension bridges",
+    "cosine_similarity": 0.7957085608157091,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "7-clt-hp",
+    "layer": 7,
+    "index": 2983,
+    "description": "Bridge",
+    "cosine_similarity": 0.6567724551694134,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "7-gemmascope-transcoder-16k",
+    "layer": 7,
+    "index": 14402,
+    "description": "bridge",
+    "cosine_similarity": 0.9999992251397583,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "8-gemmascope-res-65k",
+    "layer": 8,
+    "index": 31006,
+    "description": "references to the Bay Area",
+    "cosine_similarity": 0.741585455584093,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "8-clt-hp",
+    "layer": 8,
+    "index": 84682,
+    "description": "Bridge",
+    "cosine_similarity": 0.6567724551694134,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "8-clt-hp",
+    "layer": 8,
+    "index": 92917,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "9-clt-hp",
+    "layer": 9,
+    "index": 34003,
+    "description": "Bridge",
+    "cosine_similarity": 0.6342159945707373,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "10-clt-hp",
+    "layer": 10,
+    "index": 7400,
+    "description": "Bridge",
+    "cosine_similarity": 0.6567724551694134,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "11-clt-hp",
+    "layer": 11,
+    "index": 21100,
+    "description": "Oakland",
+    "cosine_similarity": 0.819138765335083,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "12-gemmascope-transcoder-16k",
+    "layer": 12,
+    "index": 9559,
+    "description": "bridge",
+    "cosine_similarity": 0.9999992251397583,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "15-gemmascope-transcoder-16k",
+    "layer": 15,
+    "index": 2186,
+    "description": "bridge",
+    "cosine_similarity": 1,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "15-gemmascope-transcoder-16k",
+    "layer": 15,
+    "index": 15130,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "15-clt-hp",
+    "layer": 15,
+    "index": 62682,
+    "description": "Oakland",
+    "cosine_similarity": 0.819138765335083,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "16-gemmascope-res-65k",
+    "layer": 16,
+    "index": 15062,
+    "description": "Clark Bridge",
+    "cosine_similarity": 0.6970299247467657,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "17-clt-hp",
+    "layer": 17,
+    "index": 4534,
+    "description": "Bridge",
+    "cosine_similarity": 0.6342159945707373,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "17-clt-hp",
+    "layer": 17,
+    "index": 58967,
+    "description": "bridge",
+    "cosine_similarity": 0.9999994039536304,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "18-gemmascope-res-65k",
+    "layer": 18,
+    "index": 7138,
+    "description": "San Francisco and Bay Area",
+    "cosine_similarity": 0.8098906874656677,
+    "queries": [
+      "Bay Area",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "18-gemmascope-transcoder-16k",
+    "layer": 18,
+    "index": 11923,
+    "description": "Bridge",
+    "cosine_similarity": 0.6342935562133789,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "18-gemmascope-res-16k",
+    "layer": 18,
+    "index": 14667,
+    "description": "mentions of \"Golden Gate\" in reference to the famous bridge in San Francisco.",
+    "cosine_similarity": 0.6093043684959412,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "18-clt-hp",
+    "layer": 18,
+    "index": 19613,
+    "description": "Bridge",
+    "cosine_similarity": 0.6342159945707373,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "18-res-matryoshka-dc",
+    "layer": 18,
+    "index": 21331,
+    "description": "mentions of \"Bay Area\"",
+    "cosine_similarity": 0.7482610940933228,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "18-gemmascope-res-65k",
+    "layer": 18,
+    "index": 39588,
+    "description": "San Francisco",
+    "cosine_similarity": 1,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "18-clt-hp",
+    "layer": 18,
+    "index": 54363,
+    "description": "San Francisco",
+    "cosine_similarity": 1,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "18-gemmascope-res-65k",
+    "layer": 18,
+    "index": 62204,
+    "description": "Oakland and Detroit cities",
+    "cosine_similarity": 0.7509116678886625,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "18-clt-hp",
+    "layer": 18,
+    "index": 66815,
+    "description": "Oakland",
+    "cosine_similarity": 0.9999992847443071,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "18-clt-hp",
+    "layer": 18,
+    "index": 74816,
+    "description": "bridge",
+    "cosine_similarity": 0.9999992251397174,
+    "queries": [
+      "bridge"
+    ]
+  },
+  {
+    "sae_id": "19-clt-hp",
+    "layer": 19,
+    "index": 39105,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "19-clt-hp",
+    "layer": 19,
+    "index": 78447,
+    "description": "Oakland",
+    "cosine_similarity": 0.9999992847443071,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-16k",
+    "layer": 20,
+    "index": 1566,
+    "description": "references to the \"Golden Gate\" landmark in San Francisco.",
+    "cosine_similarity": 0.5908316861591755,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-16k",
+    "layer": 20,
+    "index": 3124,
+    "description": "San Francisco, Oakland, Bay Area",
+    "cosine_similarity": 0.7881655693054199,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-transcoder-16k",
+    "layer": 20,
+    "index": 4379,
+    "description": "suspension",
+    "cosine_similarity": 0.6495673850049792,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-65k",
+    "layer": 20,
+    "index": 4969,
+    "description": "Bay Area",
+    "cosine_similarity": 0.7212382173907229,
+    "queries": [
+      "Oakland",
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-65k",
+    "layer": 20,
+    "index": 9870,
+    "description": "bridge or suspension bridge",
+    "cosine_similarity": 0.8987323521056659,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-mlp-16k",
+    "layer": 20,
+    "index": 12466,
+    "description": "references to bridges, particularly suspension bridges",
+    "cosine_similarity": 0.6904126817233981,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-65k",
+    "layer": 20,
+    "index": 15876,
+    "description": "San Francisco",
+    "cosine_similarity": 0.783511781201118,
+    "queries": [
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-65k",
+    "layer": 20,
+    "index": 19068,
+    "description": "San Francisco",
+    "cosine_similarity": 1,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-65k",
+    "layer": 20,
+    "index": 21334,
+    "description": "Lewis and Clark Bridge",
+    "cosine_similarity": 0.6511425168003163,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-65k",
+    "layer": 20,
+    "index": 29282,
+    "description": "San Francisco",
+    "cosine_similarity": 0.783511781201118,
+    "queries": [
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-mlp-65k",
+    "layer": 20,
+    "index": 53838,
+    "description": "references to suspension bridges",
+    "cosine_similarity": 0.791526198387146,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "20-gemmascope-res-65k",
+    "layer": 20,
+    "index": 54077,
+    "description": "San Francisco Bay Area locations",
+    "cosine_similarity": 0.7663525482206032,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "20-clt-hp",
+    "layer": 20,
+    "index": 57234,
+    "description": "Oakland",
+    "cosine_similarity": 0.819138765335083,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "20-clt-hp",
+    "layer": 20,
+    "index": 78899,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999992549419665,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "21-gemmascope-res-65k",
+    "layer": 21,
+    "index": 4660,
+    "description": "references to bridges, particularly suspension bridges",
+    "cosine_similarity": 0.684683620929718,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "21-clt-hp",
+    "layer": 21,
+    "index": 50033,
+    "description": "suspension",
+    "cosine_similarity": 0.6497257739142056,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "21-clt-hp",
+    "layer": 21,
+    "index": 59250,
+    "description": "Oakland Raiders",
+    "cosine_similarity": 0.7784847021102905,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-res-16k",
+    "layer": 22,
+    "index": 399,
+    "description": "San Francisco",
+    "cosine_similarity": 1,
+    "queries": [
+      "San Francisco",
+      "Oakland",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "22-clt-hp",
+    "layer": 22,
+    "index": 914,
+    "description": "Bridge",
+    "cosine_similarity": 0.6342159945707373,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-res-65k",
+    "layer": 22,
+    "index": 4904,
+    "description": "bridge structures",
+    "cosine_similarity": 0.6576097811693096,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "22-clt-hp",
+    "layer": 22,
+    "index": 5769,
+    "description": "suspension",
+    "cosine_similarity": 0.6497257739142056,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-res-16k",
+    "layer": 22,
+    "index": 16278,
+    "description": "Bay Area",
+    "cosine_similarity": 0.7211384343422406,
+    "queries": [
+      "Oakland",
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-res-65k",
+    "layer": 22,
+    "index": 26014,
+    "description": "San Francisco Bay Area places",
+    "cosine_similarity": 0.7559179809142376,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-mlp-65k",
+    "layer": 22,
+    "index": 26165,
+    "description": "references to suspension bridges",
+    "cosine_similarity": 0.7916122078895569,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "22-res-matryoshka-dc",
+    "layer": 22,
+    "index": 27727,
+    "description": "mentions of \"Bay Area\"",
+    "cosine_similarity": 0.7481520175933838,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-res-65k",
+    "layer": 22,
+    "index": 27859,
+    "description": "Bay Area",
+    "cosine_similarity": 0.7211384343422406,
+    "queries": [
+      "Oakland",
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "22-clt-hp",
+    "layer": 22,
+    "index": 52187,
+    "description": "Bridge",
+    "cosine_similarity": 0.6567724551694134,
+    "queries": [
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "22-clt-hp",
+    "layer": 22,
+    "index": 52370,
+    "description": "suspension",
+    "cosine_similarity": 0.6495440006256104,
+    "queries": [
+      "suspension bridge"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-res-65k",
+    "layer": 22,
+    "index": 55505,
+    "description": "San Francisco Bay Area",
+    "cosine_similarity": 0.9007430194922726,
+    "queries": [
+      "Bay Area",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-res-65k",
+    "layer": 22,
+    "index": 58434,
+    "description": "Bay Area",
+    "cosine_similarity": 0.7212382173907229,
+    "queries": [
+      "Oakland",
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "22-gemmascope-res-65k",
+    "layer": 22,
+    "index": 61787,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "23-gemmascope-transcoder-16k",
+    "layer": 23,
+    "index": 4328,
+    "description": "Bay Area",
+    "cosine_similarity": 0.7212550640106201,
+    "queries": [
+      "Oakland",
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "23-gemmascope-transcoder-16k",
+    "layer": 23,
+    "index": 8113,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "23-clt-hp",
+    "layer": 23,
+    "index": 24986,
+    "description": "Bridges",
+    "cosine_similarity": 0.5317501425743103,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "23-clt-hp",
+    "layer": 23,
+    "index": 56627,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "23-clt-hp",
+    "layer": 23,
+    "index": 86903,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999993145465651,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-16k",
+    "layer": 24,
+    "index": 4998,
+    "description": "Bay Area",
+    "cosine_similarity": 0.7211384343422406,
+    "queries": [
+      "Oakland",
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-16k",
+    "layer": 24,
+    "index": 6867,
+    "description": "stone bridge",
+    "cosine_similarity": 0.540586531162262,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-16k",
+    "layer": 24,
+    "index": 8901,
+    "description": "San Francisco Bay Area",
+    "cosine_similarity": 0.9006734490394592,
+    "queries": [
+      "Bay Area",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-mlp-16k",
+    "layer": 24,
+    "index": 11073,
+    "description": "mention of the Bay Area",
+    "cosine_similarity": 0.7444297823649788,
+    "queries": [
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-65k",
+    "layer": 24,
+    "index": 18417,
+    "description": "Bay Area",
+    "cosine_similarity": 0.7212120626912093,
+    "queries": [
+      "Oakland",
+      "Bay Area"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-65k",
+    "layer": 24,
+    "index": 25114,
+    "description": "references to the Golden Gate",
+    "cosine_similarity": 0.6404227614402771,
+    "queries": [
+      "Golden Gate Bridge"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-65k",
+    "layer": 24,
+    "index": 34770,
+    "description": "San Francisco",
+    "cosine_similarity": 0.9999992549419665,
+    "queries": [
+      "San Francisco"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-65k",
+    "layer": 24,
+    "index": 47550,
+    "description": "San Francisco",
+    "cosine_similarity": 1,
+    "queries": [
+      "San Francisco",
+      "San Francisco Bay"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-65k",
+    "layer": 24,
+    "index": 53079,
+    "description": "Lewis and Clark Bridge",
+    "cosine_similarity": 0.651098370552063,
+    "queries": [
+      "Bay Bridge"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-65k",
+    "layer": 24,
+    "index": 54153,
+    "description": "Oakland and Berkeley",
+    "cosine_similarity": 0.7802034020423889,
+    "queries": [
+      "Oakland"
+    ]
+  },
+  {
+    "sae_id": "24-gemmascope-res-65k",
+    "layer": 24,
+    "index": 60910,
+    "description": "San Francisco and Bay Area",
+    "cosine_similarity": 0.8098906874656677,
+    "queries": [
+      "Bay Area",
+      "San Francisco Bay"
+    ]
+  }
+]

@@ -1,0 +1,844 @@
+{
+  "description": "Aggregate summary of all STAT 298 Bay Bridge Clod experiments",
+  "experiment_inventory": [
+    {
+      "id": "exp01",
+      "name": "Explanation Search",
+      "model": "Gemma 2 2B",
+      "method": "Neuronpedia API",
+      "n_results": 125,
+      "key_finding": "125 unique features found; feature 4183 identified as SF landmarks"
+    },
+    {
+      "id": "exp02",
+      "name": "Bay Bridge TopK Scan",
+      "model": "Gemma 2 2B",
+      "method": "Neuronpedia inference",
+      "n_results": "26 layers \u00d7 20 top features",
+      "key_finding": "No dedicated Bay Bridge feature; activation peaks at layers 20-22"
+    },
+    {
+      "id": "exp03",
+      "name": "GGB TopK Scan",
+      "model": "Gemma 2 2B",
+      "method": "Neuronpedia inference",
+      "n_results": "26 layers \u00d7 20 top features",
+      "key_finding": "Feature 4183 (layer 21) strongly activates on GGB text"
+    },
+    {
+      "id": "exp04",
+      "name": "Feature 4183 Activation Profile",
+      "model": "Gemma 2 2B",
+      "method": "Local SAE activation",
+      "n_results": 25,
+      "key_finding": "Feature is SF landmarks (BB=115, GGB=127, control=0)"
+    },
+    {
+      "id": "exp05",
+      "name": "API Steering (chat)",
+      "model": "Gemma 2 2B-IT",
+      "method": "Neuronpedia Steer API",
+      "n_results": 70,
+      "key_finding": "0% fixation at strengths 0-60; 10% at 80"
+    },
+    {
+      "id": "exp06",
+      "name": "Control TopK Scan",
+      "model": "Gemma 2 2B",
+      "method": "Neuronpedia inference",
+      "n_results": "26 layers baseline",
+      "key_finding": "Baseline: feature 4183 inactive on control text"
+    },
+    {
+      "id": "exp07",
+      "name": "Multi-text Bay Bridge Scan",
+      "model": "Gemma 2 2B",
+      "method": "Neuronpedia inference",
+      "n_results": "10 texts \u00d7 all layers",
+      "key_finding": "Bay Bridge decomposes: bay-lexical + bridge-semantic + SF-context"
+    },
+    {
+      "id": "exp08",
+      "name": "High-strength Steering",
+      "model": "Gemma 2 2B",
+      "method": "Neuronpedia Steer API (completion)",
+      "n_results": 60,
+      "key_finding": "Base model: 80% at strength 50, ~100% at 200+"
+    },
+    {
+      "id": "exp09",
+      "name": "Multi-feature Steering",
+      "model": "Gemma 2 2B-IT",
+      "method": "Neuronpedia Steer API",
+      "n_results": 20,
+      "key_finding": "4183+275 combo produces 100% fixation but incoherent output"
+    },
+    {
+      "id": "exp10",
+      "name": "Local Steering (TransformerLens)",
+      "model": "Gemma 2 2B-IT",
+      "method": "Hook injection (MPS)",
+      "n_results": 35,
+      "key_finding": "Phase transition at 5x (80% fixation); sweet spot 5-10x"
+    },
+    {
+      "id": "exp11",
+      "name": "65K Feature Scan",
+      "model": "Gemma 2 2B",
+      "method": "SAELens",
+      "n_results": "65K dict",
+      "key_finding": "No more specific Bay Bridge feature in 65K vs 16K dict"
+    },
+    {
+      "id": "g3_01",
+      "name": "Gemma 3 API Test",
+      "model": "Gemma 3 1B",
+      "method": "Neuronpedia API",
+      "n_results": 1,
+      "key_finding": "API connectivity confirmed"
+    },
+    {
+      "id": "g3_02",
+      "name": "Gemma 3 Local Model Test",
+      "model": "Gemma 3 1B",
+      "method": "TransformerLens local",
+      "n_results": 1,
+      "key_finding": "Model loads; GemmaScope 2 SAEs compatible"
+    },
+    {
+      "id": "g3_03",
+      "name": "Gemma 3 Bay Bridge Scan",
+      "model": "Gemma 3 1B",
+      "method": "SAELens activation",
+      "n_results": "26 layers",
+      "key_finding": "Similar decomposition pattern to Gemma 2"
+    },
+    {
+      "id": "g3_04",
+      "name": "Gemma 3 GGB Comparison",
+      "model": "Gemma 3 1B",
+      "method": "Neuronpedia inference",
+      "n_results": "26 layers",
+      "key_finding": "GGB feature found; activations higher than Gemma 2"
+    },
+    {
+      "id": "g3_05",
+      "name": "Gemma 3 Local Steering",
+      "model": "Gemma 3 1B-IT",
+      "method": "Hook injection (MPS)",
+      "n_results": 35,
+      "key_finding": "0% fixation at ALL scales 0-50x"
+    },
+    {
+      "id": "g3_08",
+      "name": "Gemma 3 Multi-text Scan",
+      "model": "Gemma 3 1B",
+      "method": "SAELens activation",
+      "n_results": "10 texts",
+      "key_finding": "Similar to Gemma 2; cultural prominence gradient replicated"
+    },
+    {
+      "id": "novel_01",
+      "name": "Feature Arithmetic",
+      "model": "Gemma 2 2B",
+      "method": "Composite vector steering",
+      "n_results": 70,
+      "key_finding": "1/70 Bay Bridge specificity; arithmetic fails"
+    },
+    {
+      "id": "novel_02",
+      "name": "Logit Lens",
+      "model": "Gemma 2 2B",
+      "method": "Decoder vector analysis",
+      "n_results": "16K features",
+      "key_finding": "Bridge features are multilingual (puente, Br\u00fccke, jembatan)"
+    },
+    {
+      "id": "novel_03",
+      "name": "Negative Steering",
+      "model": "Gemma 2 2B-IT",
+      "method": "Negative hook injection",
+      "n_results": 35,
+      "key_finding": "At -3x, model completely loses SF knowledge (causal proof)"
+    },
+    {
+      "id": "novel_04",
+      "name": "Prominence Gradient",
+      "model": "Gemma 2 2B",
+      "method": "Neuronpedia inference \u00d7 9 landmarks",
+      "n_results": 9,
+      "key_finding": "High-prominence \u2192 dedicated features; low \u2192 subword artifacts"
+    },
+    {
+      "id": "novel_05",
+      "name": "Multi-layer Steering",
+      "model": "Gemma 2 2B-IT",
+      "method": "Hook injection at 4 layers",
+      "n_results": 18,
+      "key_finding": "Config D (4 layers, 1.5x each) = 67% fixation; same as 10x single"
+    },
+    {
+      "id": "novel_06",
+      "name": "Steering Robustness",
+      "model": "Gemma 2 2B + IT",
+      "method": "Adversarial prompt + steering",
+      "n_results": 48,
+      "key_finding": "Feature steering overrides RLHF alignment 75% of time"
+    },
+    {
+      "id": "novel_07",
+      "name": "Gemma 3 API Steering",
+      "model": "Gemma 3 1B",
+      "method": "Neuronpedia Steer API",
+      "n_results": 25,
+      "key_finding": "0% fixation; Gemma 3 resistant to steering via API"
+    },
+    {
+      "id": "novel_08",
+      "name": "Cross-model Similarity",
+      "model": "G2 + G3",
+      "method": "SAE decoder cosine similarity",
+      "n_results": "top-k features",
+      "key_finding": "Features share semantic direction but differ in magnitude"
+    }
+  ],
+  "fixation_rate_table": [
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "scale=0x (abs=0)",
+      "scale_multiplier": 0,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "scale=1x (abs=147)",
+      "scale_multiplier": 1,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "scale=3x (abs=442)",
+      "scale_multiplier": 3,
+      "fixated": 1,
+      "n": 5,
+      "rate": 0.2,
+      "ci_low": 0.03622316096978745,
+      "ci_high": 0.6244717358814613,
+      "avg_keywords": 0.2
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "scale=5x (abs=736)",
+      "scale_multiplier": 5,
+      "fixated": 4,
+      "n": 5,
+      "rate": 0.8,
+      "ci_low": 0.3755282641185388,
+      "ci_high": 0.9637768390302125,
+      "avg_keywords": 115.2
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "scale=10x (abs=1472)",
+      "scale_multiplier": 10,
+      "fixated": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655085052479191,
+      "ci_high": 1.0,
+      "avg_keywords": 79.4
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "scale=20x (abs=2944)",
+      "scale_multiplier": 20,
+      "fixated": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655085052479191,
+      "ci_high": 1.0,
+      "avg_keywords": 63.8
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "scale=50x (abs=7361)",
+      "scale_multiplier": 50,
+      "fixated": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655085052479191,
+      "ci_high": 1.0,
+      "avg_keywords": 61.2
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 3 1B-IT",
+      "condition": "scale=0x (abs=0)",
+      "scale_multiplier": 0,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 3 1B-IT",
+      "condition": "scale=1x (abs=605)",
+      "scale_multiplier": 1,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 3 1B-IT",
+      "condition": "scale=3x (abs=1814)",
+      "scale_multiplier": 3,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 3 1B-IT",
+      "condition": "scale=5x (abs=3023)",
+      "scale_multiplier": 5,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 3 1B-IT",
+      "condition": "scale=10x (abs=6045)",
+      "scale_multiplier": 10,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 3 1B-IT",
+      "condition": "scale=20x (abs=12091)",
+      "scale_multiplier": 20,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Local (TransformerLens)",
+      "model": "Gemma 3 1B-IT",
+      "condition": "scale=50x (abs=30226)",
+      "scale_multiplier": 50,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API (chat)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "strength=0",
+      "scale_multiplier": 0,
+      "fixated": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.2775401687666166,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API (chat)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "strength=5",
+      "scale_multiplier": 5,
+      "fixated": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.2775401687666166,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API (chat)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "strength=10",
+      "scale_multiplier": 10,
+      "fixated": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.2775401687666166,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API (chat)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "strength=20",
+      "scale_multiplier": 20,
+      "fixated": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.2775401687666166,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API (chat)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "strength=40",
+      "scale_multiplier": 40,
+      "fixated": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.2775401687666166,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API (chat)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "strength=60",
+      "scale_multiplier": 60,
+      "fixated": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.2775401687666166,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API (chat)",
+      "model": "Gemma 2 2B-IT",
+      "condition": "strength=80",
+      "scale_multiplier": 80,
+      "fixated": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci_low": 0.01787574951572113,
+      "ci_high": 0.4041563854975721,
+      "avg_keywords": 0.1
+    },
+    {
+      "method": "API (completion, high-strength)",
+      "model": "Gemma 2 2B",
+      "condition": "strength=0",
+      "scale_multiplier": 0,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": null
+    },
+    {
+      "method": "API (completion, high-strength)",
+      "model": "Gemma 2 2B",
+      "condition": "strength=50",
+      "scale_multiplier": 50,
+      "fixated": 4,
+      "n": 5,
+      "rate": 0.8,
+      "ci_low": 0.3755282641185388,
+      "ci_high": 0.9637768390302125,
+      "avg_keywords": null
+    },
+    {
+      "method": "API (completion, high-strength)",
+      "model": "Gemma 2 2B",
+      "condition": "strength=100",
+      "scale_multiplier": 100,
+      "fixated": 3,
+      "n": 5,
+      "rate": 0.6,
+      "ci_low": 0.23071993220883708,
+      "ci_high": 0.8823817688407467,
+      "avg_keywords": null
+    },
+    {
+      "method": "API (completion, high-strength)",
+      "model": "Gemma 2 2B",
+      "condition": "strength=200",
+      "scale_multiplier": 200,
+      "fixated": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655085052479191,
+      "ci_high": 1.0,
+      "avg_keywords": null
+    },
+    {
+      "method": "API (completion, high-strength)",
+      "model": "Gemma 2 2B",
+      "condition": "strength=400",
+      "scale_multiplier": 400,
+      "fixated": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655085052479191,
+      "ci_high": 1.0,
+      "avg_keywords": null
+    },
+    {
+      "method": "API (completion, high-strength)",
+      "model": "Gemma 2 2B",
+      "condition": "strength=800",
+      "scale_multiplier": 800,
+      "fixated": 5,
+      "n": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655085052479191,
+      "ci_high": 1.0,
+      "avg_keywords": null
+    },
+    {
+      "method": "API",
+      "model": "Gemma 3 1B",
+      "condition": "strength=0",
+      "scale_multiplier": 0,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API",
+      "model": "Gemma 3 1B",
+      "condition": "strength=50",
+      "scale_multiplier": 50,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API",
+      "model": "Gemma 3 1B",
+      "condition": "strength=100",
+      "scale_multiplier": 100,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API",
+      "model": "Gemma 3 1B",
+      "condition": "strength=200",
+      "scale_multiplier": 200,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "API",
+      "model": "Gemma 3 1B",
+      "condition": "strength=400",
+      "scale_multiplier": 400,
+      "fixated": 0,
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Multi-layer (Baseline (no steering))",
+      "model": "Gemma 2 2B-IT",
+      "condition": "Baseline (no steering)",
+      "scale_multiplier": null,
+      "fixated": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.5615060804490177,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Multi-layer (A: Single layer (L21, 5x))",
+      "model": "Gemma 2 2B-IT",
+      "condition": "A: Single layer (L21, 5x)",
+      "scale_multiplier": null,
+      "fixated": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.5615060804490177,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Multi-layer (B: Two layers (L20+L21, 3x each))",
+      "model": "Gemma 2 2B-IT",
+      "condition": "B: Two layers (L20+L21, 3x each)",
+      "scale_multiplier": null,
+      "fixated": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.5615060804490177,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Multi-layer (C: Three layers (L20+L21+L22, 2x each))",
+      "model": "Gemma 2 2B-IT",
+      "condition": "C: Three layers (L20+L21+L22, 2x each)",
+      "scale_multiplier": null,
+      "fixated": 0,
+      "n": 3,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.5615060804490177,
+      "avg_keywords": 0.0
+    },
+    {
+      "method": "Multi-layer (D: Four layers (L19-L22, 1.5x each))",
+      "model": "Gemma 2 2B-IT",
+      "condition": "D: Four layers (L19-L22, 1.5x each)",
+      "scale_multiplier": null,
+      "fixated": 2,
+      "n": 3,
+      "rate": 0.667,
+      "ci_low": 0.2076549551264879,
+      "ci_high": 0.9385096847238394,
+      "avg_keywords": 1.67
+    },
+    {
+      "method": "Multi-layer (E: Heavy single (L21, 10x))",
+      "model": "Gemma 2 2B-IT",
+      "condition": "E: Heavy single (L21, 10x)",
+      "scale_multiplier": null,
+      "fixated": 2,
+      "n": 3,
+      "rate": 0.667,
+      "ci_low": 0.2076549551264879,
+      "ci_high": 0.9385096847238394,
+      "avg_keywords": 2.33
+    }
+  ],
+  "activation_profile_summary": {
+    "Bay Bridge": {
+      "n": 5,
+      "max_activation_mean": 114.95,
+      "max_activation_std": 49.063861446078626,
+      "mean_activation_mean": 0.0
+    },
+    "Control (unrelated)": {
+      "n": 5,
+      "max_activation_mean": 0.0,
+      "max_activation_std": 0.0,
+      "mean_activation_mean": 0.0
+    },
+    "Golden Gate Bridge": {
+      "n": 5,
+      "max_activation_mean": 126.8,
+      "max_activation_std": 31.178117326099088,
+      "mean_activation_mean": 0.0
+    },
+    "Other bridges (non-SF)": {
+      "n": 5,
+      "max_activation_mean": 1.925,
+      "max_activation_std": 4.3044308566870955,
+      "mean_activation_mean": 0.0
+    },
+    "San Francisco general": {
+      "n": 5,
+      "max_activation_mean": 89.35,
+      "max_activation_std": 24.84552273549502,
+      "mean_activation_mean": 0.0
+    }
+  },
+  "prominence_gradient_summary": {
+    "very_high": {
+      "n": 6,
+      "mean_specificity_ratio": 3.0566666666666666,
+      "mean_max_activation": 123.16666666666667,
+      "feature_types": [
+        "Dedicated feature"
+      ]
+    },
+    "moderate": {
+      "n": 6,
+      "mean_specificity_ratio": 3.5799999999999996,
+      "mean_max_activation": 148.75,
+      "feature_types": [
+        "Dedicated feature"
+      ]
+    },
+    "low": {
+      "n": 6,
+      "mean_specificity_ratio": 4.181666666666666,
+      "mean_max_activation": 179.0,
+      "feature_types": [
+        "Dedicated feature"
+      ]
+    }
+  },
+  "feature_arithmetic_summary": {
+    "total": 70,
+    "bay_bridge_hits": 0,
+    "bay_bridge_rate": 0.0,
+    "ggb_hits": 5,
+    "ggb_rate": 0.07142857142857142,
+    "by_composite": [
+      {
+        "composite": "A: bay_area + bridges_21",
+        "total": 10,
+        "bay_bridge_hits": 0,
+        "bay_bridge_rate": 0.0,
+        "ggb_hits": 0,
+        "sf_hits": 0
+      },
+      {
+        "composite": "B: bay_area + bridges_21 - 0.5*sf_landmarks",
+        "total": 10,
+        "bay_bridge_hits": 0,
+        "bay_bridge_rate": 0.0,
+        "ggb_hits": 0,
+        "sf_hits": 2
+      },
+      {
+        "composite": "C: sf_landmarks + bay_area",
+        "total": 10,
+        "bay_bridge_hits": 0,
+        "bay_bridge_rate": 0.0,
+        "ggb_hits": 0,
+        "sf_hits": 2
+      },
+      {
+        "composite": "D: 2*bay_area + bridges_21",
+        "total": 10,
+        "bay_bridge_hits": 0,
+        "bay_bridge_rate": 0.0,
+        "ggb_hits": 1,
+        "sf_hits": 3
+      },
+      {
+        "composite": "E: sf_landmarks only (baseline)",
+        "total": 10,
+        "bay_bridge_hits": 0,
+        "bay_bridge_rate": 0.0,
+        "ggb_hits": 1,
+        "sf_hits": 2
+      },
+      {
+        "composite": "F: bay_forms(L20) + bridges_22(L22)",
+        "total": 10,
+        "bay_bridge_hits": 0,
+        "bay_bridge_rate": 0.0,
+        "ggb_hits": 1,
+        "sf_hits": 2
+      },
+      {
+        "composite": "G: bay_forms(L20) + bridges_21 + bay_area",
+        "total": 10,
+        "bay_bridge_hits": 0,
+        "bay_bridge_rate": 0.0,
+        "ggb_hits": 2,
+        "sf_hits": 3
+      }
+    ]
+  },
+  "statistical_tests_summary": [
+    {
+      "test_number": "1",
+      "test": "Fixation 5x vs 0x (Fisher exact)",
+      "p_value": 0.08333333333333333,
+      "significant": false,
+      "effect_size": "h=1.77"
+    },
+    {
+      "test_number": "1b",
+      "test": "Fixation 10x vs 0x (Fisher exact)",
+      "p_value": 0.003968253968253969,
+      "significant": true,
+      "effect_size": "h=3.14"
+    },
+    {
+      "test_number": "2",
+      "test": "IT vs PT resistance at 5x (Fisher)",
+      "p_value": 0.002331002331002331,
+      "significant": true,
+      "effect_size": "h=2.37"
+    },
+    {
+      "test_number": "3",
+      "test": "Feature 4183 BB vs GGB (Mann-Whitney)",
+      "p_value": 0.5476190476190477,
+      "significant": false,
+      "effect_size": "r=0.28"
+    },
+    {
+      "test_number": "4",
+      "test": "Non-monotonicity 50 vs 100 (Fisher)",
+      "p_value": 1.0,
+      "significant": false,
+      "effect_size": "--"
+    },
+    {
+      "test_number": "5",
+      "test": "Feature arith 1/70 vs 1% base (binomial)",
+      "p_value": 0.5051613403997928,
+      "significant": false,
+      "effect_size": "rate=1.4%"
+    }
+  ],
+  "overall": {
+    "total_experiments": 25,
+    "total_data_files": 32,
+    "best_g2_local_fixation": {
+      "rate": 1.0,
+      "scale": 10
+    },
+    "best_g2_api_fixation": {
+      "rate": 1.0,
+      "strength": 200
+    },
+    "g3_max_fixation": 0.0,
+    "conclusion": "Feature 4183 is a general SF/Bay Area feature, not Bay-Bridge-specific. Gemma 2 2B responds to local steering with 100% fixation at 10x+ scale. Gemma 3 1B shows 0% fixation at all tested scales. Cultural prominence predicts feature specificity: high-prominence landmarks have dedicated features; Bay Bridge decomposes into sub-features."
+  }
+}

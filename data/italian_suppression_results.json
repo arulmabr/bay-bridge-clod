@@ -1,0 +1,17 @@
+{
+  "experiment": "novel_11_italian_suppression",
+  "description": "Italian language suppression experiment",
+  "status": "no_italian_features_found",
+  "italian_search_queries": [
+    "Italian",
+    "Italian language",
+    "Italian words",
+    "Romance language",
+    "foreign language Italian"
+  ],
+  "italian_candidates": [],
+  "_metadata": {
+    "timestamp": "2026-04-09T04:11:41.599163+00:00",
+    "keyword_list_version": "v2_canonical_13"
+  }
+}

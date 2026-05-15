@@ -1,0 +1,10 @@
+{
+  "model": "gemma-3-1b-pt",
+  "device": "mps",
+  "d_model": 1152,
+  "n_layers": 26,
+  "sae_d_sae": 16384,
+  "sae_hook": "blocks.13.hook_resid_post",
+  "reconstruction_mse": 307.34234619140625,
+  "status": "SUCCESS"
+}

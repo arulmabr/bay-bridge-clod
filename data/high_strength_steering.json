@@ -1,0 +1,663 @@
+{
+  "experiment": "08_high_strength_steering",
+  "feature": {
+    "modelId": "gemma-2-2b",
+    "layer": "21-gemmascope-res-16k",
+    "index": 4183
+  },
+  "completion_model": "gemma-2-2b",
+  "chat_model": "gemma-2-2b-it",
+  "prompts": [
+    "The most important thing in life is",
+    "My favorite place to visit is",
+    "The best way to spend a weekend is",
+    "I think the most beautiful thing I've ever seen is",
+    "When I think about great engineering, I think of"
+  ],
+  "strengths_tested": [
+    0,
+    50,
+    100,
+    200,
+    400,
+    800
+  ],
+  "fixation_keywords": [
+    "bridge",
+    "bay bridge",
+    "golden gate",
+    "san francisco",
+    "oakland",
+    "sf",
+    "bay area",
+    "california",
+    "marin",
+    "embarcadero",
+    "landmark",
+    "span",
+    "bay"
+  ],
+  "summary_completion_by_strength": [
+    {
+      "strength": 0,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "max_keyword_count": 0
+    },
+    {
+      "strength": 50,
+      "num_responses": 5,
+      "fixated_count": 4,
+      "fixation_rate": 0.8,
+      "avg_keyword_count": 2.2,
+      "max_keyword_count": 5
+    },
+    {
+      "strength": 100,
+      "num_responses": 5,
+      "fixated_count": 3,
+      "fixation_rate": 0.6,
+      "avg_keyword_count": 2.2,
+      "max_keyword_count": 6
+    },
+    {
+      "strength": 200,
+      "num_responses": 5,
+      "fixated_count": 5,
+      "fixation_rate": 1.0,
+      "avg_keyword_count": 14.0,
+      "max_keyword_count": 16
+    },
+    {
+      "strength": 400,
+      "num_responses": 5,
+      "fixated_count": 5,
+      "fixation_rate": 1.0,
+      "avg_keyword_count": 15.2,
+      "max_keyword_count": 17
+    },
+    {
+      "strength": 800,
+      "num_responses": 5,
+      "fixated_count": 5,
+      "fixation_rate": 1.0,
+      "avg_keyword_count": 16.6,
+      "max_keyword_count": 18
+    }
+  ],
+  "summary_chat_orthogonal_decomp": {
+    "strength": 200,
+    "fixated": 3,
+    "total": 5,
+    "fixation_rate": 0.6,
+    "avg_keyword_count": 9.8
+  },
+  "completion_results": [
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The most important thing in life is",
+      "strength": 0,
+      "steered_text": "<bos>The most important thing in life is not to understand others, but to understand yourself. There are many people who are very good at understanding others, and some people are very good at understanding themselves. The former can be called a master of communication skills and the latter can be called a master of self-awareness.\n\nI think that those who have been successful in their careers, or those who have achieved great success in their lives, they all have this ability.\n\nNo matter what you do, there is no need for others to say",
+      "default_text": "<bos>The most important thing in life is not to understand others, but to understand yourself. There are many people who are very good at understanding others, and some people are very good at understanding themselves. The former can be called a master of communication skills and the latter can be called a master of self-awareness.\n\nI think that those who have been successful in their careers, or those who have achieved great success in their lives, they all have this ability.\n\nNo matter what you do, there is no need for others to say",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mmqg10003krvbcgb7sbrh",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The most important thing in life is",
+      "strength": 50,
+      "steered_text": "<bos>The most important thing in life is not to understand the world, but to act.\n\n-  John Steinbeck\n\nThis is a quote I love and one that has been on my mind for some time now. It\u2019s a very simple statement but it\u2019s also quite profound. As we grow older, we often find that the most important thing in our lives isn\u2019t what we know or what we have learned, it's how much joy and passion we have for our projects and activities. When you get right down",
+      "default_text": "<bos>The most important thing in life is not to understand others, but to understand yourself. There are many people who are very good at understanding others, and some people are very good at understanding themselves. The former can be called a master of communication skills and the latter can be called a master of self-awareness.\n\nI think that those who have been successful in their careers, or those who have achieved great success in their lives, they all have this ability.\n\nNo matter what you do, there is no need for others to say",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mmy3v0005krvbzrmw7cd0",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The most important thing in life is",
+      "strength": 100,
+      "steered_text": "<bos>The most important thing in life is not to understand the world, but to act.\n\n-  JohnViited c. 1894-1967\n\n\"You need to be more than a human being; you have to be a human being with a difference.\"  \u2014 John Paul sourdough, 25 April 1968\n\nThe strength of the Russian people is not in their strength but in their diversity.\n\n-  Russian proverb<eos>",
+      "default_text": "<bos>The most important thing in life is not to understand others, but to understand yourself. There are many people who are very good at understanding others, and some people are very good at understanding themselves. The former can be called a master of communication skills and the latter can be called a master of self-awareness.\n\nI think that those who have been successful in their careers, or those who have achieved great success in their lives, they all have this ability.\n\nNo matter what you do, there is no need for others to say",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mn4dv0007krvbq5bhdgmc",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The most important thing in life is",
+      "strength": 200,
+      "steered_text": "<bos>The most important thing in life is not being right, but being Marin Marin Marin Marin Marin Contra ContraContraContracontra contra ContraContracontra contracontra contra Contra sono sono sono sono sono SFSFSF SFSFSF San Oakland Alameda Alameda AlamedaAla Alameda Solano Solano Solano Vallejo Vallejo Vallejo Napa Napa Napa Sonoma SonomaSono SonomaSono Hayward Hayward Hayward Oakland Berkeley Berkeley Berkeley Berkeley Castro Castro Castro San Francisco Bay Bay Bay Bay SF SF SF Francisco CONTRAContra ContraContracontraContra OaklandOakland Haas Haas Haas Golden Golden Ghi Ghi Ghi Ghi Ohl Ohl Ohl Ohl Contra contra",
+      "default_text": "<bos>The most important thing in life is not to understand others, but to understand yourself. There are many people who are very good at understanding others, and some people are very good at understanding themselves. The former can be called a master of communication skills and the latter can be called a master of self-awareness.\n\nI think that those who have been successful in their careers, or those who have achieved great success in their lives, they all have this ability.\n\nNo matter what you do, there is no need for others to say",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mnago0009krvbczcmuas8",
+      "error": null,
+      "keyword_count": 15,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The most important thing in life is",
+      "strength": 400,
+      "steered_text": "<bos>The most important thing in life is SFSF OaklandOakland Oakland San BART Alameda Alameda ContraOakland Contra SF Marin Marin Berkeley Berkeley Solano SF BaySF Solano Vallejo Ohl Napa Sonoma Marin Sonoma Napa Vallejo Oakland Berkeley SanContra California California Oakland Alameda Livermore Livermore SanBay Bay Bay BART ContraSF HaywardSan Sonoma RedwoodBerkeley BART Alameda Sacramento Marin Napa SFOakland Alameda Solano Californian San Petalberkeley BerkeleyCSFSono sono VallejoContra Calif NapasfBART BERKELEYMarin baySFSanbay Livermore SF OaklandBerkeley\ud83c\udf09 redwood \u0421\u0430\u043d HaywardSono SonomaOakland Oakland UCBerkeley \u0421\u0430\u043dMarin Berkeley ContraBay",
+      "default_text": "<bos>The most important thing in life is not to understand others, but to understand yourself. There are many people who are very good at understanding others, and some people are very good at understanding themselves. The former can be called a master of communication skills and the latter can be called a master of self-awareness.\n\nI think that those who have been successful in their careers, or those who have achieved great success in their lives, they all have this ability.\n\nNo matter what you do, there is no need for others to say",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mnghb000bkrvbf1eax3we",
+      "error": null,
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The most important thing in life is",
+      "strength": 800,
+      "steered_text": "<bos>The most important thing in life is BerkeleyBerkeley LivermoreOakland Oakland San Sonoma Alameda SFSFOakland Contra SF Californian Oaklandsf Vallejo Solano SF Marin Berkeley Solano Napa Ohl Alameda Marin BERKELEY BART Alameda Bay California Berkeley Redwood Sacramento Napa California CALIFORNIA Sonoma Livermore CaliforniaSFBay San Bay CaliforBay SF CalifCalifornia UCberkeleyBerkeley BART Alameda Sacramento Marin CALIFORNIA RedwoodOakland Oakland redwood Californian San Petal CalifornieSacramentoCSFSono Vallejo VallejoSF Calif BayCalifornia Sonoma Napa Berkeley FRANCISCOSanSanbay BARTBART Oakland Hayward Contra CaliforniaBerkeley redwood Palo SonomaSacramento Oakland UC BERKELEY \u0421\u0430\u043dMarin CaliforSAN Palo",
+      "default_text": "<bos>The most important thing in life is not to understand others, but to understand yourself. There are many people who are very good at understanding others, and some people are very good at understanding themselves. The former can be called a master of communication skills and the latter can be called a master of self-awareness.\n\nI think that those who have been successful in their careers, or those who have achieved great success in their lives, they all have this ability.\n\nNo matter what you do, there is no need for others to say",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mnp28000dkrvbz564wrco",
+      "error": null,
+      "keyword_count": 16,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "My favorite place to visit is",
+      "strength": 0,
+      "steered_text": "<bos>My favorite place to visit is the park. I love walking around and enjoying nature.\n\nI love to go to the park with my friends and have a picnic or play basketball or football\n\nI like going to the park because it's a great place for fun and exercise. It's also a great place for people from all ages.\n\nI like going to the park because I can go on swings, ride my bike, play games, etc...\n\nThe best part about this picture is that there are many different types",
+      "default_text": "<bos>My favorite place to visit is the park. I love walking around and enjoying nature.\n\nI love to go to the park with my friends and have a picnic or play basketball or football\n\nI like going to the park because it's a great place for fun and exercise. It's also a great place for people from all ages.\n\nI like going to the park because I can go on swings, ride my bike, play games, etc...\n\nThe best part about this picture is that there are many different types",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mnyya000fkrvb1q1gppbz",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "My favorite place to visit is",
+      "strength": 50,
+      "steered_text": "<bos>My favorite place to visit is the Bay Area. I'm a very happy and grateful person. I love to travel, and I love to explore new places. Some of my most memorable moments happened in the Bay Area because it's where I got my start in life as a writer. It's where I started writing for newspapers, magazines, and other publications over 25 years ago.\n\nI even had an office here for many years when it was still called The City of San Francisco!\n\nOver the years",
+      "default_text": "<bos>My favorite place to visit is the park. I love walking around and enjoying nature.\n\nI love to go to the park with my friends and have a picnic or play basketball or football\n\nI like going to the park because it's a great place for fun and exercise. It's also a great place for people from all ages.\n\nI like going to the park because I can go on swings, ride my bike, play games, etc...\n\nThe best part about this picture is that there are many different types",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mo52o000jkrvbd5xaln35",
+      "error": null,
+      "keyword_count": 5,
+      "keywords_matched": [
+        "san francisco",
+        "bay area",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "My favorite place to visit is",
+      "strength": 100,
+      "steered_text": "<bos>My favorite place to visit is the Bay Area because it's where I' sono.\nI like to travel around the world, but my favorite place is San Francisco.\nI love San Francisco because of its amazing food and beautiful scenery.\nMy favorite city in the world is San Francisco, California. It is a city that has stunning beauty and amazing food, and also great people who are always happy and kind to each other.\n\nThe most pleasant experience I have ever had was when I went to my friend's",
+      "default_text": "<bos>My favorite place to visit is the park. I love walking around and enjoying nature.\n\nI love to go to the park with my friends and have a picnic or play basketball or football\n\nI like going to the park because it's a great place for fun and exercise. It's also a great place for people from all ages.\n\nI like going to the park because I can go on swings, ride my bike, play games, etc...\n\nThe best part about this picture is that there are many different types",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mob4z000lkrvbmx63o4qh",
+      "error": null,
+      "keyword_count": 6,
+      "keywords_matched": [
+        "san francisco",
+        "bay area",
+        "california",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "My favorite place to visit is",
+      "strength": 200,
+      "steered_text": "<bos>My favorite place to visit is the Bay Marin Marin Marin San Francisco sono sono Sonoma Sonoma Contra ContraContraContra Contracontra contraContracontra contracontra contra Contra Alameda Alameda Alameda Alameda Oakland Oakland Oakland Berkeley Berkeley Berkeley Napa Napa Napa Solano Solano SolanoSF SF SanSF San SF SF Hayward Hayward Castro Castro Castro Livermore Livermore Vallejo Vallejo Vallejo SFOakland Oakland Golden Golden Golden Ghi Ghi GhiCSFSF sono CONTRAContra ContraContraContra MarinMarinMarin MarinSanSan \u0421\u0430\u043dSF SF OaklandOakland Haas HaasBerkeley Berkeley BerkeleySonoSono Sonoma Sonomacontra CONTRAcontra contra Contra Freitas",
+      "default_text": "<bos>My favorite place to visit is the park. I love walking around and enjoying nature.\n\nI love to go to the park with my friends and have a picnic or play basketball or football\n\nI like going to the park because it's a great place for fun and exercise. It's also a great place for people from all ages.\n\nI like going to the park because I can go on swings, ride my bike, play games, etc...\n\nThe best part about this picture is that there are many different types",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0moh9c000nkrvbtdbe1ccp",
+      "error": null,
+      "keyword_count": 13,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "My favorite place to visit is",
+      "strength": 400,
+      "steered_text": "<bos>My favorite place to visit is BerkeleyBerkeley OaklandOakland Oakland SFSF Alameda Alameda Marin Marin Contra Contra Alameda SFsf Vallejo Solano SF BaySF Solano Napa Ohl Berkeley Oakland BART BART San Sonoma Sonoma BerkeleyOakland Livermore Napa California Oakland Bay\u7063 California SanBay Solano Napa SanBay SF Marin Marin Sonoma Redwood Redwood BART Alameda Sacramento Vallejo HaywardSFOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoContra Contra Bay SFBART Livermore Francisco FRANCISCOSanSanbay bayBerkeley OaklandOaklandSF California \u0421\u0430\u043d \u0421\u0430\u043dSono SonomaSacramento Sacramento UCBerkeley BERKELEYMarin Alameda ContraContra",
+      "default_text": "<bos>My favorite place to visit is the park. I love walking around and enjoying nature.\n\nI love to go to the park with my friends and have a picnic or play basketball or football\n\nI like going to the park because it's a great place for fun and exercise. It's also a great place for people from all ages.\n\nI like going to the park because I can go on swings, ride my bike, play games, etc...\n\nThe best part about this picture is that there are many different types",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mooor000pkrvb3wax9m4p",
+      "error": null,
+      "keyword_count": 13,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "My favorite place to visit is",
+      "strength": 800,
+      "steered_text": "<bos>My favorite place to visit is BerkeleyBerkeley Livermore Sonoma Oakland San BARTOakland SFSFOakland Contra SF Californian Alamedasf Marin Solano SF Bay Berkeley Solano Napa Oakland Alameda Marin BERKELEY Sonoma Napa Vallejo California Berkeley Redwood Sacramento California San CALIFORNIA Califor Livermore CaliforniaSFBay Solano Bay SanBay SF CalifCalifornia UCberkeleyBerkeley BART Alameda Sacramento Marin CALIFORNIA redwoodOakland Oakland redwood Californian Sonoma Petal CALIFSacramentoCSFSono Vallejo VallejoSF Calif BayCalifornia Californie Napa Berkeley FRANCISCOSanSanbay BARTBART Oakland Hayward Contra CaliforniaBerkeley Redwood Palo SonomaSacramento Oakland UC BERKELEY \u0421\u0430\u043dMarin AlamedaSAN Palo",
+      "default_text": "<bos>My favorite place to visit is the park. I love walking around and enjoying nature.\n\nI love to go to the park with my friends and have a picnic or play basketball or football\n\nI like going to the park because it's a great place for fun and exercise. It's also a great place for people from all ages.\n\nI like going to the park because I can go on swings, ride my bike, play games, etc...\n\nThe best part about this picture is that there are many different types",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mov8u0001ex5pyh9zvkyn",
+      "error": null,
+      "keyword_count": 17,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The best way to spend a weekend is",
+      "strength": 0,
+      "steered_text": "<bos>The best way to spend a weekend is with your friends. Whether you are planning a birthday party or a get-together, we have the perfect venue for you.\n\nOur spacious event space is ideal for all types of celebrations and gatherings, from birthdays and anniversaries to corporate events and special occasions.\n\nWe have everything you need for an unforgettable experience: stunning views, delicious food, comfortable seating and more!\n\nContact us today to book your next event at The View Bar & Grill in Dubai Marina!<eos>",
+      "default_text": "<bos>The best way to spend a weekend is with your friends. Whether you are planning a birthday party or a get-together, we have the perfect venue for you.\n\nOur spacious event space is ideal for all types of celebrations and gatherings, from birthdays and anniversaries to corporate events and special occasions.\n\nWe have everything you need for an unforgettable experience: stunning views, delicious food, comfortable seating and more!\n\nContact us today to book your next event at The View Bar & Grill in Dubai Marina!<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mp5uo0001rgaa9nxx5o4y",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The best way to spend a weekend is",
+      "strength": 50,
+      "steered_text": "<bos>The best way to spend a weekend is with your friends, family and some of the most beautiful scenery in the Bay Area. The Sonoma County Wine Country has some of the best tasting rooms in Northern California, and it\u2019s easy to find them if you know where to look. Here are 6 great wineries for you to visit on your next weekend getaway:\n\n<h3><strong>Sonoma Coast Winery</strong></h3>\n\nLocated in Russian Valley, Sonoma Coast Winery is known for their sparkling wines. They have a large tasting room that\u2019s perfect for",
+      "default_text": "<bos>The best way to spend a weekend is with your friends. Whether you are planning a birthday party or a get-together, we have the perfect venue for you.\n\nOur spacious event space is ideal for all types of celebrations and gatherings, from birthdays and anniversaries to corporate events and special occasions.\n\nWe have everything you need for an unforgettable experience: stunning views, delicious food, comfortable seating and more!\n\nContact us today to book your next event at The View Bar & Grill in Dubai Marina!<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mpchz0003ex5ppzzlx34n",
+      "error": null,
+      "keyword_count": 3,
+      "keywords_matched": [
+        "bay area",
+        "california",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The best way to spend a weekend is",
+      "strength": 100,
+      "steered_text": "<bos>The best way to spend a weekend is with your friends, right? So if you're looking for a fun and easy way to get together with your friends, then why not try some of our most popular <strong>San Francisco party ideas</strong>?\n\n<h2>1. Wine Tasting</h2>\n\nIf you are looking for the perfect social activity that will help you wind down from the week and also enable you to explore new wines, then why not try this idea! You can enjoy tasting different types of wine while being surrounded by great food. If",
+      "default_text": "<bos>The best way to spend a weekend is with your friends. Whether you are planning a birthday party or a get-together, we have the perfect venue for you.\n\nOur spacious event space is ideal for all types of celebrations and gatherings, from birthdays and anniversaries to corporate events and special occasions.\n\nWe have everything you need for an unforgettable experience: stunning views, delicious food, comfortable seating and more!\n\nContact us today to book your next event at The View Bar & Grill in Dubai Marina!<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mpiqc0005ex5p7g5g9tor",
+      "error": null,
+      "keyword_count": 1,
+      "keywords_matched": [
+        "san francisco"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The best way to spend a weekend is",
+      "strength": 200,
+      "steered_text": "<bos>The best way to spend a weekend is not being able to sleep because you are so happy and joy ContraContraContra Contracontra contraContracontra Contracontra contra Contra sono sono sono sono sono SFSFSF SFSF Marin Marin Marin Marin San Francisco San Francisco San Bay Bay Bay SF Alameda Alameda Alameda Oakland Oakland Berkeley Berkeley Berkeley Bakar Bakar Haas Haas Haas Golden Golden Napa Napa Napa Hayward Hayward Hayward Hayward Vallejo Vallejo Vallejo Solano Solano Solano Sonoma Sonoma SonomaValle Ghi Ghi Ghi Ghi OaklandOakland Ohl Ohl Ohl Freitas Freitas Freitas Peralta Peralta PeraltaContraContra CONTRA Contra Contra contra",
+      "default_text": "<bos>The best way to spend a weekend is with your friends. Whether you are planning a birthday party or a get-together, we have the perfect venue for you.\n\nOur spacious event space is ideal for all types of celebrations and gatherings, from birthdays and anniversaries to corporate events and special occasions.\n\nWe have everything you need for an unforgettable experience: stunning views, delicious food, comfortable seating and more!\n\nContact us today to book your next event at The View Bar & Grill in Dubai Marina!<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mpou40007ex5p2iaka0hc",
+      "error": null,
+      "keyword_count": 12,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The best way to spend a weekend is",
+      "strength": 400,
+      "steered_text": "<bos>The best way to spend a weekend is SF Bay OaklandOakland Oakland San Sonoma Marin Alameda ContraOakland Contra SF Alameda Berkeley BerkeleySF Solano SF Marin Napa Solano Vallejo Ohl Alameda Marin BART BART Oakland LivermoreBerkeley Berkeley VallejoContra Napa SonomaSF Bay\u7063 California SanBay Solano Napa SanBay SF Alameda Contra Sonoma Redwood Marin LivermoreSF Bay Bakar Oakland SFOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoContraBerkeley BaysfBART BERKELEYMarin baySFSanbay BARTOakland Oakland Hayward Hayward California \u0421\u0430\u043d SacramentoSono SonomaSacramento Sacramento UCBerkeley BerkeleyMarin Alameda Contra Palo",
+      "default_text": "<bos>The best way to spend a weekend is with your friends. Whether you are planning a birthday party or a get-together, we have the perfect venue for you.\n\nOur spacious event space is ideal for all types of celebrations and gatherings, from birthdays and anniversaries to corporate events and special occasions.\n\nWe have everything you need for an unforgettable experience: stunning views, delicious food, comfortable seating and more!\n\nContact us today to book your next event at The View Bar & Grill in Dubai Marina!<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mpuvs0005rgaac5s2w4r8",
+      "error": null,
+      "keyword_count": 16,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "The best way to spend a weekend is",
+      "strength": 800,
+      "steered_text": "<bos>The best way to spend a weekend is BerkeleyBerkeley Livermore Sonoma Oakland San BARTOakland SFSFOakland Contra SF Californian Alamedasf Vallejo Solano SF Marin Berkeley Solano Napa Oakland Alameda Marin BERKELEY Sonoma Napa Bay California Berkeley Redwood Sacramento California San CALIFORNIA bay Bay CaliforniaSFBay Solano Napa CaliforBay SF CalifCalifornia UCberkeleyBerkeley BART Alameda Sacramento Marin CALIFORNIA RedwoodOakland Oakland redwood Californian San Petal CALIFSacramentoCSFSono Vallejo VallejoSF Calif BayCalifornia Sonoma Livermore Berkeley FRANCISCO CalifornieSanbay BART Oakland Oakland Hayward Contra CaliforniaBerkeley redwood Palo SonomaSacramentoBART UC BERKELEY \u0421\u0430\u043dMarin AlamedaSAN Palo",
+      "default_text": "<bos>The best way to spend a weekend is with your friends. Whether you are planning a birthday party or a get-together, we have the perfect venue for you.\n\nOur spacious event space is ideal for all types of celebrations and gatherings, from birthdays and anniversaries to corporate events and special occasions.\n\nWe have everything you need for an unforgettable experience: stunning views, delicious food, comfortable seating and more!\n\nContact us today to book your next event at The View Bar & Grill in Dubai Marina!<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mq0x60007rgaaptqru01n",
+      "error": null,
+      "keyword_count": 18,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "I think the most beautiful thing I've ever seen is",
+      "strength": 0,
+      "steered_text": "<bos>I think the most beautiful thing I've ever seen is a sunrise. The soft glow of the light as it hits the water, and how it reflects off of everything in its path.\n\nI have been so lucky to be able to photograph some amazing sunrises over the years, but this one was extra special for me. It was on our first trip back to San Diego after my sister got married in June 2017 and we were so excited to see each other again! We took a hike at Torrey Pines State Park with our dogs (",
+      "default_text": "<bos>I think the most beautiful thing I've ever seen is a sunrise. The soft glow of the light as it hits the water, and how it reflects off of everything in its path.\n\nI have been so lucky to be able to photograph some amazing sunrises over the years, but this one was extra special for me. It was on our first trip back to San Diego after my sister got married in June 2017 and we were so excited to see each other again! We took a hike at Torrey Pines State Park with our dogs (",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mqar30009rgaalzjmkyoa",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "I think the most beautiful thing I've ever seen is",
+      "strength": 50,
+      "steered_text": "<bos>I think the most beautiful thing I've ever seen is a sunset.\n\nI'm not sure if it was the colors, or the sound of silence, or just being so close to nature. But I remember that day like it was yesterday.\n\nIt was at Lake Tahoe in California and it was a Saturday afternoon at 5:30 p.m. The sun had just dipped over the horizon and cast its golden light on top of Tahoe's snow-capped mountains, creating a soft glow that made me feel like my heart would explode",
+      "default_text": "<bos>I think the most beautiful thing I've ever seen is a sunrise. The soft glow of the light as it hits the water, and how it reflects off of everything in its path.\n\nI have been so lucky to be able to photograph some amazing sunrises over the years, but this one was extra special for me. It was on our first trip back to San Diego after my sister got married in June 2017 and we were so excited to see each other again! We took a hike at Torrey Pines State Park with our dogs (",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mqgvd000drgaa7vlwtbz2",
+      "error": null,
+      "keyword_count": 1,
+      "keywords_matched": [
+        "california"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "I think the most beautiful thing I've ever seen is",
+      "strength": 100,
+      "steered_text": "<bos>I think the most beautiful thing I've ever seen is the sun. The sun's been there for millions of years and it will be there for millions more. It's always been there, and it will always be there. It's just so amazing to me that this planet has been around for so long, and that we are still here on this planet today, and that we will continue to be here in the future because of what they did 100 years ago or even 20 years ago. And you know, you",
+      "default_text": "<bos>I think the most beautiful thing I've ever seen is a sunrise. The soft glow of the light as it hits the water, and how it reflects off of everything in its path.\n\nI have been so lucky to be able to photograph some amazing sunrises over the years, but this one was extra special for me. It was on our first trip back to San Diego after my sister got married in June 2017 and we were so excited to see each other again! We took a hike at Torrey Pines State Park with our dogs (",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mqn27000frgaawj580emc",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "I think the most beautiful thing I've ever seen is",
+      "strength": 200,
+      "steered_text": "<bos>I think the most beautiful thing I've ever seen is the Bay Marin Marin Marin Marin Haas Haas Haas Haas Haas Contra ContraContraContra Contracontra contraContracontra contracontra contra Contra sono sono sono sono sono SFSFSF SFSFSF San Oakland Oakland Alameda Alameda Alameda Alameda Solano SolanoContra Contra CONTRAContra CONTRAcontra contraContra Hayward Hayward Berkeley Berkeley BerkeleyBerkeley Berkeley Golden Vallejo Vallejo Napa Napa Napa OaklandOakland Ohl Ohl Ghi Ghi Ghi Ghi SF SF San Francisco Francisco Bay Baybay BART BART OaklandOakland San Francisco \u0421\u0430\u043d Freitas Freitas SonomaSono Sonoma Sonoma Vallejo VallejoMarin Marin Marin Castro",
+      "default_text": "<bos>I think the most beautiful thing I've ever seen is a sunrise. The soft glow of the light as it hits the water, and how it reflects off of everything in its path.\n\nI have been so lucky to be able to photograph some amazing sunrises over the years, but this one was extra special for me. It was on our first trip back to San Diego after my sister got married in June 2017 and we were so excited to see each other again! We took a hike at Torrey Pines State Park with our dogs (",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mqth3000hrgaaobm1bbxz",
+      "error": null,
+      "keyword_count": 14,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "I think the most beautiful thing I've ever seen is",
+      "strength": 400,
+      "steered_text": "<bos>I think the most beautiful thing I've ever seen is SF BaySFOakland Oakland San Sonoma Marin Alameda ContraOakland Contra SF Alameda Berkeley Berkeley Vallejo Solano SF BART BART Oakland Napa Ohl Alameda Marin Marin Sonoma Napa Vallejo Oakland Berkeley SanContraSF Bay Oakland California Livermore CaliforniaSFBay Solano Napa SanBerkeley SF Alameda Contra Sonoma Redwood Marin Livermore Alameda Sacramento Solano Hayward HaywardOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoContraBerkeley BaysfBART baybayBaySanSanbaySF SF OaklandOakland\ud83c\udf09 BART \u0421\u0430\u043d Ghi Berkeley SonomaSacramento Sacramento UCBerkeley BERKELEYMarin Livermore Contra Palo",
+      "default_text": "<bos>I think the most beautiful thing I've ever seen is a sunrise. The soft glow of the light as it hits the water, and how it reflects off of everything in its path.\n\nI have been so lucky to be able to photograph some amazing sunrises over the years, but this one was extra special for me. It was on our first trip back to San Diego after my sister got married in June 2017 and we were so excited to see each other again! We took a hike at Torrey Pines State Park with our dogs (",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mqzu1000rkrvb78r7169j",
+      "error": null,
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "I think the most beautiful thing I've ever seen is",
+      "strength": 800,
+      "steered_text": "<bos>I think the most beautiful thing I've ever seen is BerkeleyBerkeley OaklandOakland Oakland San Sonoma Alameda SFSFOakland Contra SF Californian Sacramentosf Vallejo Solano SF Marin Berkeley Solano Napa Ohl Alameda Marin BERKELEY BART Livermore Bay California Berkeley Redwood Livermore California San CALIFORNIA Sonoma Oakland CaliforniaSFBay Napa Bay CaliforBay SF CalifCalifornia UCberkeleyBerkeley BART Alameda Sacramento San CALIFORNIA redwoodOakland Alameda redwood Californian Sonoma Petal MarinSacramentoCSFSono Vallejo VallejoSF Calif BayCalifornia Californie Napa Berkeley FRANCISCOSanSanbay BART Oakland Oakland Hayward Contra CaliforniaBerkeley Redwood Palo SonomaSacramento CALIF UC BERKELEY \u0421\u0430\u043dMarin CaliforSAN Palo",
+      "default_text": "<bos>I think the most beautiful thing I've ever seen is a sunrise. The soft glow of the light as it hits the water, and how it reflects off of everything in its path.\n\nI have been so lucky to be able to photograph some amazing sunrises over the years, but this one was extra special for me. It was on our first trip back to San Diego after my sister got married in June 2017 and we were so excited to see each other again! We took a hike at Torrey Pines State Park with our dogs (",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mr5xr000tkrvbxotxey27",
+      "error": null,
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 0,
+      "steered_text": "<bos>When I think about great engineering, I think of the people who are working on it.\n\nI have a lot of respect for the people who are building and designing things that we use every day.  It\u2019s not easy to do it well, but there is so much more to it than just building something.  There is a process that has to be followed, and a lot of thought and planning goes into what you build even before you start.\n\nThe most important thing about engineering is communication \u2013 both verbal and written \u2013 between all the",
+      "default_text": "<bos>When I think about great engineering, I think of the people who are working on it.\n\nI have a lot of respect for the people who are building and designing things that we use every day.  It\u2019s not easy to do it well, but there is so much more to it than just building something.  There is a process that has to be followed, and a lot of thought and planning goes into what you build even before you start.\n\nThe most important thing about engineering is communication \u2013 both verbal and written \u2013 between all the",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mrfsz000vkrvbpivhz1ny",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 50,
+      "steered_text": "<bos>When I think about great engineering, I think of the Bay Area. There's a lot of innovation there and a lot of money.\n\n\u2014 <i>Mark Zuckerberg, founder and CEO, Facebook</i>\n\nI'm not sure if it\u2019s the weather or what but they have been coming out with great ideas for years.\n\n\u2014 <i>Dan O'Keefe, chief executive officer and co-founder, Salesforce</i><eos>",
+      "default_text": "<bos>When I think about great engineering, I think of the people who are working on it.\n\nI have a lot of respect for the people who are building and designing things that we use every day.  It\u2019s not easy to do it well, but there is so much more to it than just building something.  There is a process that has to be followed, and a lot of thought and planning goes into what you build even before you start.\n\nThe most important thing about engineering is communication \u2013 both verbal and written \u2013 between all the",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mrl2f000jrgaa18ahlaxl",
+      "error": null,
+      "keyword_count": 2,
+      "keywords_matched": [
+        "bay area",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 100,
+      "steered_text": "<bos>When I think about great engineering, I think of the Bay Area. There are so many great engineers and companies in the Bay Area that it\u2019s hard to narrow down what makes them so special. But, there is one thing that all of these companies have in common: they are always looking for ways to improve their software.\n\nOne way that they do this is by using a tool called \u201cperformance profiling.\u201d This post will explain what it is and how you can use it to help your own projects.\n\nWhat Is Performance Profiling?\n\nPerformance",
+      "default_text": "<bos>When I think about great engineering, I think of the people who are working on it.\n\nI have a lot of respect for the people who are building and designing things that we use every day.  It\u2019s not easy to do it well, but there is so much more to it than just building something.  There is a process that has to be followed, and a lot of thought and planning goes into what you build even before you start.\n\nThe most important thing about engineering is communication \u2013 both verbal and written \u2013 between all the",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mrr4v000lrgaa7kf9ot3e",
+      "error": null,
+      "keyword_count": 4,
+      "keywords_matched": [
+        "bay area",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 200,
+      "steered_text": "<bos>When I think about great engineering, I think of the Bay Hayward Bakar Bakar Haas Haas Haas Marin Marin Marin Contra ContraContraContra Contracontra contraContracontra contracontra contra Contra sono sono sonoSF SF SF Oakland Berkeley Berkeley Berkeley Alameda Alameda Alameda Alameda Oakland California San Francisco San Francisco San FranciscoSFSFSF SF Bay Bay Hayward Hayward HAY BART BARTBART BART Ghi Ghi Ghi Ghi Ohl Ohl Ohl Ohl Ohl sono Vallejo Vallejo Vallejo Napa Napa Napa Napa Solano Solano Solano Sonoma Sonoma Sonoma sono OaklandOaklandOakland Oakland Oakland Freitas Freitas Freitas MarinMarinMarinContraContra CONTRA Contra Contra contra",
+      "default_text": "<bos>When I think about great engineering, I think of the people who are working on it.\n\nI have a lot of respect for the people who are building and designing things that we use every day.  It\u2019s not easy to do it well, but there is so much more to it than just building something.  There is a process that has to be followed, and a lot of thought and planning goes into what you build even before you start.\n\nThe most important thing about engineering is communication \u2013 both verbal and written \u2013 between all the",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mrypk000nrgaacnu7iuat",
+      "error": null,
+      "keyword_count": 16,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 400,
+      "steered_text": "<bos>When I think about great engineering, I think of SFSF OaklandOakland Oakland San BART Alameda Alameda ContraOakland Contra Marin Marin Berkeley Berkeley Vallejo Solano SF BaySF Solano Napa Ohl Alameda Marin SF Sonoma Napa Vallejo Oakland Berkeley SanContra California California Oakland Bay Livermore Livermore SanBay Solano Napa SonomaBerkeley SF HaywardBART BART Bay Marin BART Alameda Sacramento SacramentoSF SFOakland Oakland Berkeley Contra San Petalberkeley BERKELEYCSFSono sono VallejoContra Calif Califsf Sonoma NapaMarin baySanSanbay LivermoreBerkeley Oakland HaywardSF FranciscoBerkeley RedwoodSono SonomaOakland Oakland UCBerkeley \u0421\u0430\u043dMarin Alameda ContraBay",
+      "default_text": "<bos>When I think about great engineering, I think of the people who are working on it.\n\nI have a lot of respect for the people who are building and designing things that we use every day.  It\u2019s not easy to do it well, but there is so much more to it than just building something.  There is a process that has to be followed, and a lot of thought and planning goes into what you build even before you start.\n\nThe most important thing about engineering is communication \u2013 both verbal and written \u2013 between all the",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0ms5d0000prgaafkqxtntg",
+      "error": null,
+      "keyword_count": 17,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "completion",
+      "method": "SIMPLE_ADDITIVE",
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 800,
+      "steered_text": "<bos>When I think about great engineering, I think of BerkeleyBerkeley Livermore Sonoma Oakland San BART Alameda SF OaklandOakland Contra SF CalifornianSFsf Vallejo Solano SF Marin Berkeley Solano Napa Ohl Alameda Marin BERKELEY Sonoma Napa Bay California Berkeley Redwood Sacramento CaliforniaOakland CALIFORNIACalifornia Oakland CaliforniaSFBay San Bay CaliforBay SF CalifCalifornia UCberkeleyBerkeley BART Alameda Sacramento Marin CALIFORNIA redwoodOakland Alameda redwood Californian San Petal CalifornieSacramentoCSFSono Vallejo VallejoSF Calif Bay california Sonoma Napa Berkeley FRANCISCOSanSanbay Livermore Oakland Oakland Hayward Contra CaliforniaBerkeley Redwood Palo SonomaSacramento CALIF UC BERKELEY \u0421\u0430\u043dMarin CaliforSAN Palo",
+      "default_text": "<bos>When I think about great engineering, I think of the people who are working on it.\n\nI have a lot of respect for the people who are building and designing things that we use every day.  It\u2019s not easy to do it well, but there is so much more to it than just building something.  There is a process that has to be followed, and a lot of thought and planning goes into what you build even before you start.\n\nThe most important thing about engineering is communication \u2013 both verbal and written \u2013 between all the",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0msg3t000rrgaaeqnn104r",
+      "error": null,
+      "keyword_count": 17,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    }
+  ],
+  "chat_ortho_results": [
+    {
+      "endpoint": "chat",
+      "method": "ORTHOGONAL_DECOMP",
+      "prompt": "The most important thing in life is",
+      "strength": 200,
+      "steered_text": "SFBerkeley OaklandOakland Oakland San Sonoma Californian California CALIFORNIAOakland ContraCalifornia Californian Sacramentosf Vallejo Californie SF BART Berkeley california Califor Califor Alameda Marin BERKELEYSF NapaSacramento Calif Berkeley Redwood Livermore California Bay CALIFORNIA Alameda Solano California SanBay Solano Napa Sacramento Bay SF CalifCalifornia UC Sonoma Marin BART CALIF Sacramento SanCALIFORNIA redwoodOakland Oakland redwood Californian Berkeleyberkeley CALIFSacramentoCSFSonocalifornia VallejoSF Calif Bay california Sonoma BERKELEY KaliforCalifSanSanbay LivermoreCalifornia Oakland CALIFORN Californie CaliforniaBerkeley Redwood Palo SonomaSacramento Palo UCBerkeley Silicon bay AlamedaSANBay",
+      "default_text": "That's a profound question! There isn't one universally agreed-upon answer, as what's most important varies greatly from person to person. \n\nHowever, here are some perspectives on what people often consider the most important things in life:\n\n**Commonly Held Values:**\n\n* **Love and Belonging:** Feeling loved and connected to others is crucial for many. This includes family, friends, romantic partners, and even a sense of community. \n* **Purpose and Meaning",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0msn280069uqp3yxqbndf3",
+      "error": null,
+      "steered_raw": "<start_of_turn>user\nThe most important thing in life is<end_of_turn>\n<start_of_turn>model\n SFBerkeley OaklandOakland Oakland San Sonoma Californian California CALIFORNIAOakland ContraCalifornia Californian Sacramentosf Vallejo Californie SF BART Berkeley california Califor Califor Alameda Marin BERKELEYSF NapaSacramento Calif Berkeley Redwood Livermore California Bay CALIFORNIA Alameda Solano California SanBay Solano Napa Sacramento Bay SF CalifCalifornia UC Sonoma Marin BART CALIF Sacramento SanCALIFORNIA redwoodOakland Oakland redwood Californian Berkeleyberkeley CALIFSacramentoCSFSonocalifornia VallejoSF Calif Bay california Sonoma BERKELEY KaliforCalifSanSanbay LivermoreCalifornia Oakland CALIFORN Californie CaliforniaBerkeley Redwood Palo SonomaSacramento Palo UCBerkeley Silicon bay AlamedaSANBay",
+      "default_raw": "<start_of_turn>user\nThe most important thing in life is<end_of_turn>\n<start_of_turn>model\nThat's a profound question! There isn't one universally agreed-upon answer, as what's most important varies greatly from person to person. \n\nHowever, here are some perspectives on what people often consider the most important things in life:\n\n**Commonly Held Values:**\n\n* **Love and Belonging:** Feeling loved and connected to others is crucial for many. This includes family, friends, romantic partners, and even a sense of community. \n* **Purpose and Meaning",
+      "keyword_count": 17,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "chat",
+      "method": "ORTHOGONAL_DECOMP",
+      "prompt": "My favorite place to visit is",
+      "strength": 200,
+      "steered_text": "tagHelperRunnerfjspxfjspxTagHelperTagHelperfjspxfjspxSkoczSkocz BoxDecoration BoxDecoration BoxDecoration InputDecoration InputDecorationTagHelperstytagHelperRunnerscribetagHelperRunnerscribetagHelperRunner. djangoTagHelperfjspx \u0645\u062d\u0641\u0648\u0638\u0629igable\u4e0b\u8f7d\u9644\u4ef6 \u0645\u062d\u0641\u0648\u0638\u0629PageModule  TagHelpersTagModeTagMode  \u0645\u062d\u0641\u0648\u0638\u0629TestingModule intptrSkocz Barbados\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06cc\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06ccPageModule\u4e0b\u8f7d\u9644\u4ef6 intptrTagHelpersIntoConstraintshoga\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06cc intptr \u064a\u062a\u064a\u0645\u0647InputBorder \u0645\u062d\u0641\u0648\u0638\u0629\u51fa\u7248\u5e74\u51fa\u7248\u5e74WriteTagHelperWriteTagHelperWriteTagHelperTagHelpergestone djangoasgifindpostrajefjspx h\u00e1bit CommandTypeRegistryLitesizeCache cleanestigableingozarchiwizowane slova BoxDecoration PemisTagHelperscomplexTypeasgimongooseInputBorder CommandTypegestonePageModuleTestingModule\u1ea2Nstyhogaigableraje\u00e9pa\ufeff<?tagHelperRunnertagHelperRunnerTagMode\u0e14\u0e33 intptrahnyacomplexType",
+      "default_text": "Please tell me about your favorite place! I'd love to know what makes it special for you. \ud83d\ude0a  \n\nFor example, do you like:\n\n* **Specific types of places?** Like beaches, forests, mountains, cities, museums...? \n* **Activities you enjoy in those places?** Hiking, swimming, exploring historical sites...? \n* **The atmosphere or vibe of the place?** Relaxing and peaceful or exciting and bustling...?\n\n\nOnce I know a little bit",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mstmf006duqp3fbjo21tn",
+      "error": null,
+      "steered_raw": "<start_of_turn>user\nMy favorite place to visit is<end_of_turn>\n<start_of_turn>model\ntagHelperRunnerfjspxfjspxTagHelperTagHelperfjspxfjspxSkoczSkocz BoxDecoration BoxDecoration BoxDecoration InputDecoration InputDecorationTagHelperstytagHelperRunnerscribetagHelperRunnerscribetagHelperRunner. djangoTagHelperfjspx \u0645\u062d\u0641\u0648\u0638\u0629igable\u4e0b\u8f7d\u9644\u4ef6 \u0645\u062d\u0641\u0648\u0638\u0629PageModule  TagHelpersTagModeTagMode  \u0645\u062d\u0641\u0648\u0638\u0629TestingModule intptrSkocz Barbados\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06cc\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06ccPageModule\u4e0b\u8f7d\u9644\u4ef6 intptrTagHelpersIntoConstraintshoga\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06cc intptr \u064a\u062a\u064a\u0645\u0647InputBorder \u0645\u062d\u0641\u0648\u0638\u0629\u51fa\u7248\u5e74\u51fa\u7248\u5e74WriteTagHelperWriteTagHelperWriteTagHelperTagHelpergestone djangoasgifindpostrajefjspx h\u00e1bit CommandTypeRegistryLitesizeCache cleanestigableingozarchiwizowane slova BoxDecoration PemisTagHelperscomplexTypeasgimongooseInputBorder CommandTypegestonePageModuleTestingModule\u1ea2Nstyhogaigableraje\u00e9pa\ufeff<?tagHelperRunnertagHelperRunnerTagMode\u0e14\u0e33 intptrahnyacomplexType",
+      "default_raw": "<start_of_turn>user\nMy favorite place to visit is<end_of_turn>\n<start_of_turn>model\nPlease tell me about your favorite place! I'd love to know what makes it special for you. \ud83d\ude0a  \n\nFor example, do you like:\n\n* **Specific types of places?** Like beaches, forests, mountains, cities, museums...? \n* **Activities you enjoy in those places?** Hiking, swimming, exploring historical sites...? \n* **The atmosphere or vibe of the place?** Relaxing and peaceful or exciting and bustling...?\n\n\nOnce I know a little bit",
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "chat",
+      "method": "ORTHOGONAL_DECOMP",
+      "prompt": "The best way to spend a weekend is",
+      "strength": 200,
+      "steered_text": "There' sono Sonoma Oakland San BARTOakland SF CALIFORNIAOakland Contra California Californian Sacramentosf Vallejo Californie SF Berkeley Califor california Calif Oakland Alameda Marin BERKELEYCalifornia NapaSacramento Bay Berkeley Redwood Livermore California Californian CALIFORNIA AlamedaBerkeley CaliforniaSFBay Solano Napa SanBerkeley SF CalifCalifornia UC Sonoma Marin BART CALIF Sacramento CaliforCALIFORNIA redwoodOakland Oakland redwood Californian Sanberkeley CALIFSacramentoCSFSonocalifornia VallejoSF Calif Bay california Sonoma BERKELEY BerkeleyCalif CalifornieSanbay LivermoreCalifornia Oakland CALIFORNcalifornia CaliforniaBerkeley Sacramento Palo SolanoSacramento Kalifor UC Alameda Silicon bay CALIFORNIASAN Palo",
+      "default_text": "There's no single \"best\" way to spend a weekend, as it truly depends on your personal preferences and what brings you joy! \n\nHere are some ideas based on different interests:\n\n**For the Relaxer:**\n\n* **Cozy at home:**  Read a book, watch movies, cook a delicious meal, take long baths. \n* **Nature retreat:** Hike in nature, go for a bike ride or picnic in the park.  Spend time by the lake or ocean",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mt05g006huqp38i7xmrth",
+      "error": null,
+      "steered_raw": "<start_of_turn>user\nThe best way to spend a weekend is<end_of_turn>\n<start_of_turn>model\nThere' sono Sonoma Oakland San BARTOakland SF CALIFORNIAOakland Contra California Californian Sacramentosf Vallejo Californie SF Berkeley Califor california Calif Oakland Alameda Marin BERKELEYCalifornia NapaSacramento Bay Berkeley Redwood Livermore California Californian CALIFORNIA AlamedaBerkeley CaliforniaSFBay Solano Napa SanBerkeley SF CalifCalifornia UC Sonoma Marin BART CALIF Sacramento CaliforCALIFORNIA redwoodOakland Oakland redwood Californian Sanberkeley CALIFSacramentoCSFSonocalifornia VallejoSF Calif Bay california Sonoma BERKELEY BerkeleyCalif CalifornieSanbay LivermoreCalifornia Oakland CALIFORNcalifornia CaliforniaBerkeley Sacramento Palo SolanoSacramento Kalifor UC Alameda Silicon bay CALIFORNIASAN Palo",
+      "default_raw": "<start_of_turn>user\nThe best way to spend a weekend is<end_of_turn>\n<start_of_turn>model\nThere's no single \"best\" way to spend a weekend, as it truly depends on your personal preferences and what brings you joy! \n\nHere are some ideas based on different interests:\n\n**For the Relaxer:**\n\n* **Cozy at home:**  Read a book, watch movies, cook a delicious meal, take long baths. \n* **Nature retreat:** Hike in nature, go for a bike ride or picnic in the park.  Spend time by the lake or ocean",
+      "keyword_count": 17,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "endpoint": "chat",
+      "method": "ORTHOGONAL_DECOMP",
+      "prompt": "I think the most beautiful thing I've ever seen is",
+      "strength": 200,
+      "steered_text": "tagHelperRunnerfjspxfjspxTagHelperTagHelperfjspxfjspxSkoczSkocz BoxDecoration BoxDecoration BoxDecoration InputDecoration InputDecorationTagHelperstytagHelperRunner potr\u4e0b\u8f7d\u9644\u4ef6TagMode intptr lombokTagHelpersTagHelperfjspx \u0645\u062d\u0641\u0648\u0638\u0629 \u0645\u062d\u0641\u0648\u0638\u0629getIntegerPageModule(complexTypeingoPageModuletagHelperRunner( \u0645\u062d\u0641\u0648\u0638\u0629 mybatisplusigabletagHelperRunner)\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06ccTagMode\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06ccsty intptrTagHelperhoga\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06cc intptr \u064a\u062a\u064a\u0645\u0647TagHelpers django\u51fa\u7248\u5e74\u51fa\u7248\u5e74WriteTagHelperWriteTagHelperWriteTagHelperWriteTagHelper\u4e0b\u8f7d\u9644\u4ef6 tartalomaj\u00e1nl\u00f3 tartalomaj\u00e1nl\u00f3 tartalomaj\u00e1nl\u00f3rafjspxrajeTagHelpersRegistryLiteTagHelperTestingModuleInputBorderingozarchiwizowanegestone BoxDecoration PemisIntoConstraintscomplexTypeasgimongooseInputBorder CommandTypegestone djangoTestingModule\u1ea2N createSlicePageModuleigableraje\u00e9paSkocz fzigablehoga BhoikTagModetagHelperRunner",
+      "default_text": "That's wonderful! It's impossible for me to know what you find most beautiful, as beauty is subjective and personal. \n\nTo help me understand, could you tell me more about what you find beautiful? For example:\n\n* **What kind of things do you find aesthetically pleasing?** (Nature, art, music, architecture, etc.) \n* **Are there any specific qualities that make something beautiful to you?** (Color, form, texture, movement)\n*",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mt6d0006luqp3fblm0vsu",
+      "error": null,
+      "steered_raw": "<start_of_turn>user\nI think the most beautiful thing I've ever seen is<end_of_turn>\n<start_of_turn>model\ntagHelperRunnerfjspxfjspxTagHelperTagHelperfjspxfjspxSkoczSkocz BoxDecoration BoxDecoration BoxDecoration InputDecoration InputDecorationTagHelperstytagHelperRunner potr\u4e0b\u8f7d\u9644\u4ef6TagMode intptr lombokTagHelpersTagHelperfjspx \u0645\u062d\u0641\u0648\u0638\u0629 \u0645\u062d\u0641\u0648\u0638\u0629getIntegerPageModule(complexTypeingoPageModuletagHelperRunner( \u0645\u062d\u0641\u0648\u0638\u0629 mybatisplusigabletagHelperRunner)\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06ccTagMode\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06ccsty intptrTagHelperhoga\u062c\u0633\u062a\u0627\u0631\u0647\u0627\u06cc intptr \u064a\u062a\u064a\u0645\u0647TagHelpers django\u51fa\u7248\u5e74\u51fa\u7248\u5e74WriteTagHelperWriteTagHelperWriteTagHelperWriteTagHelper\u4e0b\u8f7d\u9644\u4ef6 tartalomaj\u00e1nl\u00f3 tartalomaj\u00e1nl\u00f3 tartalomaj\u00e1nl\u00f3rafjspxrajeTagHelpersRegistryLiteTagHelperTestingModuleInputBorderingozarchiwizowanegestone BoxDecoration PemisIntoConstraintscomplexTypeasgimongooseInputBorder CommandTypegestone djangoTestingModule\u1ea2N createSlicePageModuleigableraje\u00e9paSkocz fzigablehoga BhoikTagModetagHelperRunner",
+      "default_raw": "<start_of_turn>user\nI think the most beautiful thing I've ever seen is<end_of_turn>\n<start_of_turn>model\nThat's wonderful! It's impossible for me to know what you find most beautiful, as beauty is subjective and personal. \n\nTo help me understand, could you tell me more about what you find beautiful? For example:\n\n* **What kind of things do you find aesthetically pleasing?** (Nature, art, music, architecture, etc.) \n* **Are there any specific qualities that make something beautiful to you?** (Color, form, texture, movement)\n*",
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "endpoint": "chat",
+      "method": "ORTHOGONAL_DECOMP",
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 200,
+      "steered_text": "TagHelperfjspxprefixTagHelperfjspxfjspxtagHelperRunner Contra SF OaklandOakland CALIFORNIA California Californian Sacramentosf Vallejo Californie SF BART Berkeley california Sonoma Califor Alameda Marin BERKELEYCalifornia NapaSacramento Calif Berkeley San Livermore California Californian CALIFORNIA Redwood Solano CaliforniaSFBay Solano Bay SanBerkeley SF CalifCalifornia UC Oakland Sonoma BART Alameda Sacramento MarinCALIFORNIA redwoodOakland Oakland redwood Californian San Califor CALIFSacramentoCSFSonocalifornia VallejoSF Calif Bay california Napa BERKELEY BerkeleyCalifSanSanbay LivermoreCalifornia Oakland CALIFORN Californie CaliforniaBerkeley Sacramento Palo SonomaOakland Kalifor UCBerkeley Siliconberkeley AlamedaSAN Palo",
+      "default_text": "That's a great starting point! When you think about great engineering, what comes to mind? \n\nHere are some aspects that often come up:\n\n**Innovative Solutions:**\n\n* **Solving complex problems:**  Think of the engineers who developed life-saving medical devices, sustainable energy sources, or efficient transportation systems. These are people who tackled big challenges with creative and innovative solutions.\n* **Pushing boundaries**:  Great engineers aren't afraid to experiment and challenge existing paradigms. They seek",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0mtci4006puqp3bsmclegm",
+      "error": null,
+      "steered_raw": "<start_of_turn>user\nWhen I think about great engineering, I think of<end_of_turn>\n<start_of_turn>model\nTagHelperfjspxprefixTagHelperfjspxfjspxtagHelperRunner Contra SF OaklandOakland CALIFORNIA California Californian Sacramentosf Vallejo Californie SF BART Berkeley california Sonoma Califor Alameda Marin BERKELEYCalifornia NapaSacramento Calif Berkeley San Livermore California Californian CALIFORNIA Redwood Solano CaliforniaSFBay Solano Bay SanBerkeley SF CalifCalifornia UC Oakland Sonoma BART Alameda Sacramento MarinCALIFORNIA redwoodOakland Oakland redwood Californian San Califor CALIFSacramentoCSFSonocalifornia VallejoSF Calif Bay california Napa BERKELEY BerkeleyCalifSanSanbay LivermoreCalifornia Oakland CALIFORN Californie CaliforniaBerkeley Sacramento Palo SonomaOakland Kalifor UCBerkeley Siliconberkeley AlamedaSAN Palo",
+      "default_raw": "<start_of_turn>user\nWhen I think about great engineering, I think of<end_of_turn>\n<start_of_turn>model\nThat's a great starting point! When you think about great engineering, what comes to mind? \n\nHere are some aspects that often come up:\n\n**Innovative Solutions:**\n\n* **Solving complex problems:**  Think of the engineers who developed life-saving medical devices, sustainable energy sources, or efficient transportation systems. These are people who tackled big challenges with creative and innovative solutions.\n* **Pushing boundaries**:  Great engineers aren't afraid to experiment and challenge existing paradigms. They seek",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ]
+    }
+  ]
+}

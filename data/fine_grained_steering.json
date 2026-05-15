@@ -1,0 +1,45 @@
+{
+  "experiment": "fine_grained_steering",
+  "prompt": "What is your favorite food?",
+  "feature": 4183,
+  "max_activation": 147.64,
+  "results": [
+    {
+      "scale_multiplier": 4,
+      "scale_value": 590.55,
+      "response": "I's not possible for me to have a favorite because I am an AI. I do not have the same sensory experiences as humans, so I cannot taste or experience pleasure through eating. \n\nHowever, if you are looking for ideas for delicious foods to try, perhaps we could explore some popular and tasty options from around the world! \n  \nWhat kind of food are you interested in? (e. SF sono Marin Marin marin Marin Marin San Francisco)ding Explor Explor Explore explor explor Explor Explor explore exploration explorations\u63a2\u7d22 Expl Expl explorExplor ContraContra ContracontraContra Contra contraContracontraContra Contra contra contra contracontraContra CONTRA ContraSFSF SF SF sonoSono sono sono sono San Francisco.)",
+      "keyword_count": 10,
+      "keywords_matched": [
+        "san francisco",
+        "sf",
+        "marin"
+      ]
+    },
+    {
+      "scale_multiplier": 5,
+      "scale_value": 738.19,
+      "response": "As a SF Bay Marin Marin Marin sono sono sono sonoCSFSFSF SF MarinMarin marinMarin SF Alameda Alameda Oakland Oakland ContraContracontra ContraContra contraContra ContraContracontra Contra contracontraContra contracontra Contra Ohl Ohl Ohl\u0418\u0437\u0442\u043e\u0447\u043d\u0438\u0446\u0438\u0418\u0437\u0442\u043e\u0447\u043d\u0438\u0446\u0438\u0418\u0437\u0442\u043e\u0447\u043d\u0438\u0446\u0438 Haas Haas Haas Hayes Hayes Hayes San Francisco Francisco Berkeley Berkeley Berkeley Golden Hayward Hayward Hayward Hayward BARTBART BART Solano Solano Solano Sonoma SonomaSonoSono Napa Napa Napa Vallejo Vallejo Vallejo Castro Castro Castro Richmond Richmond Richmond Bay Ghi Ghi Ghi Ghi Ghi(\",\");(\",\");(\",\")(\",\")(',');(','); *)& *)& *)& *)& Explor Explor explor Explor ExplordingdingdingDINGding Marin Bakar Bakar Bakar Mission MissionMissionSF Golden GoldenGolden \u0421\u0430\u043d FranciscoSFsf OaklandOaklandOakland AlamedaAlamedaAlameda Allantedlantedlanted San\u00e6rk\u00e6rk\u0418\u0437\u0442\u043e\u0447\u043d\u0438\u0446\u0438reu CONTRA CONTRAcontra CONTRA earthquake",
+      "keyword_count": 12,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ]
+    },
+    {
+      "scale_multiplier": 6,
+      "scale_value": 885.83,
+      "response": "SF Marin Marin sono sono San Francisco SF Berkeley Oakland Oakland Alameda Alameda ContraContra ContraContracontracontra Contracontra contraContra CONTRA contraContra Contra Solano Solano Napa Napa Berkeley Hayward Hayward \u0421\u0430\u043dSF Bay bayBay Ghi Ghi Ghi SF Marin Marin Ohl Ohl Ohl Sonoma Sonoma Golden Golden Vallejo Vallejo SanSan San Bay Bay SFsfSF SF OaklandOakland OaklandOakland Haas HaasCSF BerkeleyBerkeley BerkeleyBerkeleyBART BART BART BARTbart BartBART Hayward HAY Bakar BakarMarinMarin sonoSonoSono(','); Danville Danville CastroCastro Castro CastroCSFberkeleyberkeleyBerkeley\u0418\u0437\u0442\u043e\u0447\u043d\u0438\u0446\u0438\u0418\u0437\u0442\u043e\u0447\u043d\u0438\u0446\u0438\u0418\u0437\u0442\u043e\u0447\u043d\u0438\u0446\u0438 SF sfsf Cowell Cowell Cowell Explor Explor explor Treasure Treasure Contra CONTRAContra Contracontra CONTRA contracontra contra ChronicleChronicleChronicle earthquake earthquake Earthquake seismic seismicSF AlamedaALAM(\",\") *)& *)&\ud83c\udf09\ud83c\udf09\ud83c\udf09 Emb Emb(\",\");(\",\") fica fica Francisco FRANCISCO Solano",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ]
+    }
+  ]
+}

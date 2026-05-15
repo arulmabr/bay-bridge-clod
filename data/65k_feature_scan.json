@@ -1,0 +1,2049 @@
+{
+  "metadata": {
+    "topk_model": "gemma-2-2b-it",
+    "feature_model": "gemma-2-2b",
+    "sae_width": "65k",
+    "density_threshold": -1,
+    "layers": [
+      20,
+      21,
+      22
+    ],
+    "texts": {
+      "bay_bridge": "The Bay Bridge connects San Francisco to Oakland across the San Francisco Bay.",
+      "ggb": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco."
+    },
+    "num_results_per_token": 20,
+    "timestamp": "2026-03-26 10:09:30"
+  },
+  "comparison_by_layer": {
+    "20": {
+      "bb_feature_count": 130,
+      "ggb_feature_count": 156,
+      "bb_only_count": 59,
+      "ggb_only_count": 85,
+      "shared_count": 71,
+      "composite_candidates": [
+        {
+          "feature_index": 7921,
+          "bay_activation": 40.5,
+          "bridge_activation": 41.0,
+          "in_ggb": true,
+          "ggb_max_activation": 74.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 13014,
+          "bay_activation": 124.0,
+          "bridge_activation": 78.0,
+          "in_ggb": true,
+          "ggb_max_activation": 272.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 21030,
+          "bay_activation": 27.0,
+          "bridge_activation": 39.0,
+          "in_ggb": true,
+          "ggb_max_activation": 47.75,
+          "bb_only": false
+        },
+        {
+          "feature_index": 25710,
+          "bay_activation": 15.5,
+          "bridge_activation": 30.0,
+          "in_ggb": true,
+          "ggb_max_activation": 42.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 33020,
+          "bay_activation": 35.25,
+          "bridge_activation": 24.625,
+          "in_ggb": true,
+          "ggb_max_activation": 41.25,
+          "bb_only": false
+        },
+        {
+          "feature_index": 37504,
+          "bay_activation": 20.625,
+          "bridge_activation": 38.25,
+          "in_ggb": true,
+          "ggb_max_activation": 35.25,
+          "bb_only": false
+        },
+        {
+          "feature_index": 42577,
+          "bay_activation": 23.375,
+          "bridge_activation": 18.625,
+          "in_ggb": false,
+          "ggb_max_activation": 0,
+          "bb_only": true
+        },
+        {
+          "feature_index": 51824,
+          "bay_activation": 20.375,
+          "bridge_activation": 19.75,
+          "in_ggb": true,
+          "ggb_max_activation": 23.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 54077,
+          "bay_activation": 24.25,
+          "bridge_activation": 61.0,
+          "in_ggb": true,
+          "ggb_max_activation": 144.0,
+          "bb_only": false
+        }
+      ],
+      "bb_specific_on_bay_bridge_tokens": [
+        {
+          "feature_index": 367,
+          "activation": 148.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 4969,
+          "activation": 113.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 8170,
+          "activation": 22.25,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 9937,
+          "activation": 25.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 15544,
+          "activation": 38.25,
+          "tokens": [
+            " San",
+            " connects",
+            " Bridge",
+            " to"
+          ]
+        },
+        {
+          "feature_index": 18472,
+          "activation": 33.5,
+          "tokens": [
+            " across",
+            " Bridge",
+            " the"
+          ]
+        },
+        {
+          "feature_index": 19885,
+          "activation": 19.5,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 21552,
+          "activation": 17.375,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 22569,
+          "activation": 22.625,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 24577,
+          "activation": 22.625,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 28564,
+          "activation": 17.625,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 28907,
+          "activation": 21.875,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 31445,
+          "activation": 36.0,
+          "tokens": [
+            " Bay",
+            " San",
+            " Francisco"
+          ]
+        },
+        {
+          "feature_index": 35859,
+          "activation": 34.0,
+          "tokens": [
+            " Bay",
+            " Oakland",
+            " Francisco"
+          ]
+        },
+        {
+          "feature_index": 42214,
+          "activation": 18.0,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 42577,
+          "activation": 23.375,
+          "tokens": [
+            " Bay",
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 48347,
+          "activation": 20.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 50936,
+          "activation": 20.875,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 55726,
+          "activation": 30.875,
+          "tokens": [
+            " Bay",
+            " Oakland"
+          ]
+        },
+        {
+          "feature_index": 59001,
+          "activation": 15.0,
+          "tokens": [
+            " Bay"
+          ]
+        }
+      ],
+      "token_analysis": {
+        "bay_tokens": {
+          "bb_features": [
+            367,
+            723,
+            4969,
+            7921,
+            8170,
+            9937,
+            12506,
+            12647,
+            13014,
+            15243,
+            21030,
+            21611,
+            22569,
+            24577,
+            25710,
+            25874,
+            27765,
+            28564,
+            28907,
+            28996,
+            29577,
+            31445,
+            33020,
+            35859,
+            37504,
+            38929,
+            42577,
+            45411,
+            48347,
+            50936,
+            51824,
+            54077,
+            55726,
+            56496,
+            59001,
+            59556
+          ],
+          "ggb_features": [],
+          "overlap": []
+        },
+        "bridge_tokens": {
+          "bb_features": [
+            4507,
+            7345,
+            7921,
+            9870,
+            13014,
+            15544,
+            16292,
+            18472,
+            19885,
+            21030,
+            21552,
+            25710,
+            33020,
+            37504,
+            42214,
+            42577,
+            51824,
+            52705,
+            54077,
+            63813
+          ],
+          "ggb_features": [
+            2116,
+            4507,
+            5698,
+            7345,
+            7921,
+            8679,
+            9870,
+            10701,
+            12506,
+            13014,
+            16292,
+            19419,
+            21030,
+            22264,
+            25710,
+            27246,
+            29110,
+            30700,
+            33020,
+            37504,
+            38153,
+            38929,
+            47275,
+            50785,
+            52705,
+            54077,
+            54711,
+            59556,
+            59783,
+            63813,
+            64791
+          ],
+          "overlap": [
+            4507,
+            7345,
+            7921,
+            9870,
+            13014,
+            16292,
+            21030,
+            25710,
+            33020,
+            37504,
+            52705,
+            54077,
+            63813
+          ]
+        },
+        "golden_tokens": {
+          "bb_features": [],
+          "ggb_features": [
+            723,
+            2855,
+            7921,
+            13014,
+            15243,
+            21030,
+            21611,
+            23616,
+            24213,
+            26547,
+            28996,
+            33020,
+            34493,
+            36297,
+            45411,
+            53116,
+            56115,
+            57797,
+            59051,
+            59556
+          ],
+          "overlap": []
+        },
+        "gate_tokens": {
+          "bb_features": [],
+          "ggb_features": [
+            4507,
+            7345,
+            9870,
+            13014,
+            16292,
+            21030,
+            23616,
+            25874,
+            28996,
+            33020,
+            33750,
+            36044,
+            36569,
+            37504,
+            48125,
+            54077,
+            56301,
+            59051,
+            59379,
+            64656
+          ],
+          "overlap": []
+        }
+      }
+    },
+    "21": {
+      "bb_feature_count": 138,
+      "ggb_feature_count": 159,
+      "bb_only_count": 66,
+      "ggb_only_count": 87,
+      "shared_count": 72,
+      "composite_candidates": [
+        {
+          "feature_index": 17224,
+          "bay_activation": 32.0,
+          "bridge_activation": 26.625,
+          "in_ggb": true,
+          "ggb_max_activation": 38.5,
+          "bb_only": false
+        },
+        {
+          "feature_index": 24206,
+          "bay_activation": 26.0,
+          "bridge_activation": 31.75,
+          "in_ggb": true,
+          "ggb_max_activation": 25.75,
+          "bb_only": false
+        },
+        {
+          "feature_index": 27299,
+          "bay_activation": 19.25,
+          "bridge_activation": 33.0,
+          "in_ggb": true,
+          "ggb_max_activation": 52.25,
+          "bb_only": false
+        },
+        {
+          "feature_index": 29380,
+          "bay_activation": 28.625,
+          "bridge_activation": 36.0,
+          "in_ggb": true,
+          "ggb_max_activation": 25.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 33212,
+          "bay_activation": 73.5,
+          "bridge_activation": 61.25,
+          "in_ggb": true,
+          "ggb_max_activation": 96.5,
+          "bb_only": false
+        },
+        {
+          "feature_index": 52178,
+          "bay_activation": 28.875,
+          "bridge_activation": 68.0,
+          "in_ggb": true,
+          "ggb_max_activation": 162.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 54819,
+          "bay_activation": 23.375,
+          "bridge_activation": 19.5,
+          "in_ggb": false,
+          "ggb_max_activation": 0,
+          "bb_only": true
+        },
+        {
+          "feature_index": 62897,
+          "bay_activation": 218.0,
+          "bridge_activation": 98.0,
+          "in_ggb": true,
+          "ggb_max_activation": 264.0,
+          "bb_only": false
+        }
+      ],
+      "bb_specific_on_bay_bridge_tokens": [
+        {
+          "feature_index": 3015,
+          "activation": 41.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 3210,
+          "activation": 25.5,
+          "tokens": [
+            " Bay",
+            " Oakland"
+          ]
+        },
+        {
+          "feature_index": 5154,
+          "activation": 16.25,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 8651,
+          "activation": 37.75,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 17820,
+          "activation": 21.5,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 19898,
+          "activation": 41.25,
+          "tokens": [
+            " Bay",
+            " Oakland"
+          ]
+        },
+        {
+          "feature_index": 25301,
+          "activation": 241.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 34293,
+          "activation": 27.75,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 36024,
+          "activation": 19.625,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 39162,
+          "activation": 36.0,
+          "tokens": [
+            " Bay",
+            " San",
+            " Francisco"
+          ]
+        },
+        {
+          "feature_index": 40609,
+          "activation": 22.5,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 42738,
+          "activation": 17.625,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 44591,
+          "activation": 23.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 45989,
+          "activation": 16.75,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 48242,
+          "activation": 17.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 50282,
+          "activation": 39.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 53675,
+          "activation": 36.0,
+          "tokens": [
+            " across",
+            " Bridge",
+            ".",
+            " the"
+          ]
+        },
+        {
+          "feature_index": 54625,
+          "activation": 19.5,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 54819,
+          "activation": 23.375,
+          "tokens": [
+            " Bay",
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 63568,
+          "activation": 17.875,
+          "tokens": [
+            " Bay"
+          ]
+        }
+      ],
+      "token_analysis": {
+        "bay_tokens": {
+          "bb_features": [
+            426,
+            3015,
+            3210,
+            5154,
+            8470,
+            8651,
+            10834,
+            16675,
+            17224,
+            17820,
+            19898,
+            22140,
+            24206,
+            25301,
+            27299,
+            29380,
+            33212,
+            34131,
+            34293,
+            39162,
+            40609,
+            44591,
+            47518,
+            48242,
+            50282,
+            50384,
+            52178,
+            53732,
+            54819,
+            57916,
+            58985,
+            62897,
+            63568
+          ],
+          "ggb_features": [],
+          "overlap": []
+        },
+        "bridge_tokens": {
+          "bb_features": [
+            2432,
+            4660,
+            15881,
+            17224,
+            18919,
+            24206,
+            27299,
+            29380,
+            29406,
+            33212,
+            36024,
+            42738,
+            44269,
+            45989,
+            52178,
+            53675,
+            54625,
+            54819,
+            55628,
+            62897
+          ],
+          "ggb_features": [
+            2432,
+            2509,
+            4660,
+            5607,
+            6207,
+            7979,
+            9209,
+            15761,
+            15881,
+            17224,
+            18919,
+            20904,
+            22140,
+            24206,
+            27299,
+            29380,
+            29406,
+            30026,
+            33212,
+            35747,
+            37131,
+            37992,
+            40116,
+            44269,
+            49551,
+            50384,
+            52178,
+            52956,
+            55628,
+            62897
+          ],
+          "overlap": [
+            2432,
+            4660,
+            15881,
+            17224,
+            18919,
+            24206,
+            27299,
+            29380,
+            29406,
+            33212,
+            44269,
+            52178,
+            55628,
+            62897
+          ]
+        },
+        "golden_tokens": {
+          "bb_features": [],
+          "ggb_features": [
+            7111,
+            7213,
+            8470,
+            16675,
+            17224,
+            20843,
+            27299,
+            28202,
+            33212,
+            34131,
+            34997,
+            38676,
+            42608,
+            51044,
+            53679,
+            53732,
+            54749,
+            57916,
+            58985,
+            62897
+          ],
+          "overlap": []
+        },
+        "gate_tokens": {
+          "bb_features": [],
+          "ggb_features": [
+            2432,
+            4660,
+            10834,
+            12614,
+            13234,
+            16579,
+            17224,
+            27299,
+            27661,
+            33212,
+            38676,
+            41262,
+            42608,
+            44269,
+            44822,
+            52178,
+            53732,
+            55628,
+            58326,
+            62897
+          ],
+          "overlap": []
+        }
+      }
+    },
+    "22": {
+      "bb_feature_count": 136,
+      "ggb_feature_count": 157,
+      "bb_only_count": 66,
+      "ggb_only_count": 87,
+      "shared_count": 70,
+      "composite_candidates": [
+        {
+          "feature_index": 3545,
+          "bay_activation": 19.875,
+          "bridge_activation": 44.0,
+          "in_ggb": true,
+          "ggb_max_activation": 59.25,
+          "bb_only": false
+        },
+        {
+          "feature_index": 17727,
+          "bay_activation": 32.5,
+          "bridge_activation": 30.75,
+          "in_ggb": true,
+          "ggb_max_activation": 30.75,
+          "bb_only": false
+        },
+        {
+          "feature_index": 20786,
+          "bay_activation": 24.75,
+          "bridge_activation": 21.25,
+          "in_ggb": true,
+          "ggb_max_activation": 54.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 21997,
+          "bay_activation": 32.0,
+          "bridge_activation": 30.75,
+          "in_ggb": true,
+          "ggb_max_activation": 36.25,
+          "bb_only": false
+        },
+        {
+          "feature_index": 36748,
+          "bay_activation": 247.0,
+          "bridge_activation": 113.0,
+          "in_ggb": true,
+          "ggb_max_activation": 264.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 42752,
+          "bay_activation": 28.25,
+          "bridge_activation": 38.0,
+          "in_ggb": true,
+          "ggb_max_activation": 23.5,
+          "bb_only": false
+        },
+        {
+          "feature_index": 42946,
+          "bay_activation": 28.0,
+          "bridge_activation": 56.5,
+          "in_ggb": true,
+          "ggb_max_activation": 144.0,
+          "bb_only": false
+        },
+        {
+          "feature_index": 45056,
+          "bay_activation": 28.125,
+          "bridge_activation": 35.75,
+          "in_ggb": true,
+          "ggb_max_activation": 37.25,
+          "bb_only": false
+        },
+        {
+          "feature_index": 55617,
+          "bay_activation": 27.25,
+          "bridge_activation": 43.75,
+          "in_ggb": true,
+          "ggb_max_activation": 72.5,
+          "bb_only": false
+        }
+      ],
+      "bb_specific_on_bay_bridge_tokens": [
+        {
+          "feature_index": 5547,
+          "activation": 22.75,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 6519,
+          "activation": 32.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 11012,
+          "activation": 28.375,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 13643,
+          "activation": 18.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 17764,
+          "activation": 26.375,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 23729,
+          "activation": 15.875,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 24218,
+          "activation": 23.0,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 27859,
+          "activation": 49.5,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 36095,
+          "activation": 40.5,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 37509,
+          "activation": 25.0,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 40472,
+          "activation": 25.625,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 43100,
+          "activation": 40.5,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 44784,
+          "activation": 80.5,
+          "tokens": [
+            " San",
+            " Bridge",
+            " across",
+            " to",
+            " connects",
+            " the",
+            " Francisco"
+          ]
+        },
+        {
+          "feature_index": 44958,
+          "activation": 35.25,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 45956,
+          "activation": 23.25,
+          "tokens": [
+            " Bridge"
+          ]
+        },
+        {
+          "feature_index": 48715,
+          "activation": 276.0,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 49061,
+          "activation": 15.8125,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 52187,
+          "activation": 29.625,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 53928,
+          "activation": 24.25,
+          "tokens": [
+            " Bay"
+          ]
+        },
+        {
+          "feature_index": 57000,
+          "activation": 20.5,
+          "tokens": [
+            " Bay"
+          ]
+        }
+      ],
+      "token_analysis": {
+        "bay_tokens": {
+          "bb_features": [
+            1157,
+            3372,
+            3545,
+            4461,
+            6519,
+            11012,
+            13643,
+            14142,
+            17727,
+            20786,
+            21997,
+            23729,
+            27726,
+            27859,
+            36095,
+            36262,
+            36748,
+            40472,
+            42752,
+            42946,
+            43100,
+            43329,
+            44958,
+            45056,
+            48715,
+            49061,
+            52187,
+            53928,
+            54082,
+            55617,
+            55664,
+            57000,
+            57532,
+            57921,
+            58013,
+            58273
+          ],
+          "ggb_features": [],
+          "overlap": []
+        },
+        "bridge_tokens": {
+          "bb_features": [
+            3545,
+            5547,
+            17727,
+            17764,
+            20786,
+            21997,
+            24218,
+            26661,
+            28945,
+            36748,
+            37509,
+            42752,
+            42946,
+            44784,
+            45056,
+            45956,
+            47779,
+            48410,
+            50042,
+            55617
+          ],
+          "ggb_features": [
+            1469,
+            2162,
+            2407,
+            3372,
+            3545,
+            4904,
+            9734,
+            15093,
+            16973,
+            17727,
+            19416,
+            20786,
+            21997,
+            24193,
+            28945,
+            34333,
+            35770,
+            36748,
+            36925,
+            40076,
+            42752,
+            42946,
+            45056,
+            47149,
+            47779,
+            48410,
+            49294,
+            50042,
+            55505,
+            55617
+          ],
+          "overlap": [
+            3545,
+            17727,
+            20786,
+            21997,
+            28945,
+            36748,
+            42752,
+            42946,
+            45056,
+            47779,
+            48410,
+            50042,
+            55617
+          ]
+        },
+        "golden_tokens": {
+          "bb_features": [],
+          "ggb_features": [
+            39,
+            1157,
+            1811,
+            4461,
+            7650,
+            7714,
+            8608,
+            11560,
+            14142,
+            14205,
+            21997,
+            36748,
+            43414,
+            45815,
+            48410,
+            50412,
+            54082,
+            55664,
+            58125,
+            58273
+          ],
+          "overlap": []
+        },
+        "gate_tokens": {
+          "bb_features": [],
+          "ggb_features": [
+            856,
+            4671,
+            6822,
+            7714,
+            8608,
+            21997,
+            26661,
+            29982,
+            36262,
+            36748,
+            42946,
+            45056,
+            47779,
+            48410,
+            49294,
+            50042,
+            53683,
+            55617,
+            58125,
+            60632
+          ],
+          "overlap": []
+        }
+      }
+    }
+  },
+  "explanations": {
+    "20:7921": {
+      "layer": 20,
+      "index": 7921,
+      "explanation": "the beginning of documents or sections, indicating new topics or themes",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/7921"
+    },
+    "20:13014": {
+      "layer": 20,
+      "index": 13014,
+      "explanation": "the beginning of sections or paragraphs in the document",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/13014"
+    },
+    "20:21030": {
+      "layer": 20,
+      "index": 21030,
+      "explanation": "technical descriptions of inventions and their components",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/21030"
+    },
+    "20:25710": {
+      "layer": 20,
+      "index": 25710,
+      "explanation": "technical terms and concepts related to simulations, evolution, and systems",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/25710"
+    },
+    "20:33020": {
+      "layer": 20,
+      "index": 33020,
+      "explanation": " phrases related to instructions or requirements involving specific details or parameters",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/33020"
+    },
+    "20:37504": {
+      "layer": 20,
+      "index": 37504,
+      "explanation": " technical terms and concepts related to data processing and programming instructions",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/37504"
+    },
+    "20:42577": {
+      "layer": 20,
+      "index": 42577,
+      "explanation": "references to studies and citations related to essential oils and their effects on pathogens",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/42577"
+    },
+    "20:51824": {
+      "layer": 20,
+      "index": 51824,
+      "explanation": " instances of launched vessels and their locations",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/51824"
+    },
+    "20:54077": {
+      "layer": 20,
+      "index": 54077,
+      "explanation": "references to specific locations and cultural events",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/54077"
+    },
+    "20:367": {
+      "layer": 20,
+      "index": 367,
+      "explanation": "references to the Bay Area",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/367"
+    },
+    "20:4969": {
+      "layer": 20,
+      "index": 4969,
+      "explanation": " mentions of the Bay Area",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/4969"
+    },
+    "20:15544": {
+      "layer": 20,
+      "index": 15544,
+      "explanation": " references to locations and organizations",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/15544"
+    },
+    "20:31445": {
+      "layer": 20,
+      "index": 31445,
+      "explanation": " references to metropolitan news coverage",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/31445"
+    },
+    "20:35859": {
+      "layer": 20,
+      "index": 35859,
+      "explanation": " geographical locations and associated features or infrastructure",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/35859"
+    },
+    "20:4507": {
+      "layer": 20,
+      "index": 4507,
+      "explanation": " references to injuries and their context in sports or athletic situations",
+      "reason": "shared_bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/4507"
+    },
+    "20:7345": {
+      "layer": 20,
+      "index": 7345,
+      "explanation": " references to government institutions and locations",
+      "reason": "shared_bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/7345"
+    },
+    "21:17224": {
+      "layer": 21,
+      "index": 17224,
+      "explanation": " phrases that indicate cause and effect relationships",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/17224"
+    },
+    "21:24206": {
+      "layer": 21,
+      "index": 24206,
+      "explanation": " references to significant infrastructure or architectural developments",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/24206"
+    },
+    "21:27299": {
+      "layer": 21,
+      "index": 27299,
+      "explanation": "phrases related to proposed methods and procedures in technical or legal documents",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/27299"
+    },
+    "21:29380": {
+      "layer": 21,
+      "index": 29380,
+      "explanation": " references to scientific studies and specific compounds or substances",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/29380"
+    },
+    "21:33212": {
+      "layer": 21,
+      "index": 33212,
+      "explanation": "structured formatting and formatting tags in the text",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/33212"
+    },
+    "21:52178": {
+      "layer": 21,
+      "index": 52178,
+      "explanation": "location names and addresses, particularly those in the San Francisco Bay Area and Northern California.",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/52178"
+    },
+    "21:54819": {
+      "layer": 21,
+      "index": 54819,
+      "explanation": " references to government, politics, and real estate issues",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/54819"
+    },
+    "21:62897": {
+      "layer": 21,
+      "index": 62897,
+      "explanation": " markers indicating the beginning of sections or paragraphs",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/62897"
+    },
+    "21:25301": {
+      "layer": 21,
+      "index": 25301,
+      "explanation": " mentions of the Bay Area",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/25301"
+    },
+    "21:19898": {
+      "layer": 21,
+      "index": 19898,
+      "explanation": " terms related to statistical methods and data analysis",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/19898"
+    },
+    "21:3015": {
+      "layer": 21,
+      "index": 3015,
+      "explanation": "specific terms related to crime, legal issues, and personal struggles",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/3015"
+    },
+    "21:50282": {
+      "layer": 21,
+      "index": 50282,
+      "explanation": "references to specific individuals and names",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/50282"
+    },
+    "21:8651": {
+      "layer": 21,
+      "index": 8651,
+      "explanation": "references to specific geographical locations, particularly bodies of water like bays",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/8651"
+    },
+    "21:2432": {
+      "layer": 21,
+      "index": 2432,
+      "explanation": "references to educational institutions and programs",
+      "reason": "shared_bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/2432"
+    },
+    "21:4660": {
+      "layer": 21,
+      "index": 4660,
+      "explanation": "references to bridges, particularly suspension bridges",
+      "reason": "shared_bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/4660"
+    },
+    "21:15881": {
+      "layer": 21,
+      "index": 15881,
+      "explanation": " significant historical events or elements related to infrastructure",
+      "reason": "shared_bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/15881"
+    },
+    "22:3545": {
+      "layer": 22,
+      "index": 3545,
+      "explanation": "significant phrases and concepts related to cultural and historical contexts",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/3545"
+    },
+    "22:17727": {
+      "layer": 22,
+      "index": 17727,
+      "explanation": " geographical landmarks and features",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/17727"
+    },
+    "22:20786": {
+      "layer": 22,
+      "index": 20786,
+      "explanation": "themes of justice, accountability, and the impacts of historical narratives",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/20786"
+    },
+    "22:21997": {
+      "layer": 22,
+      "index": 21997,
+      "explanation": "phrases and sentences that discuss judicial processes and court decisions",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/21997"
+    },
+    "22:36748": {
+      "layer": 22,
+      "index": 36748,
+      "explanation": "markup or structured elements in the text",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/36748"
+    },
+    "22:42752": {
+      "layer": 22,
+      "index": 42752,
+      "explanation": " references to specific proteins and scientific concepts",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/42752"
+    },
+    "22:42946": {
+      "layer": 22,
+      "index": 42946,
+      "explanation": "references to geographical locations and names associated with historical significance",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/42946"
+    },
+    "22:45056": {
+      "layer": 22,
+      "index": 45056,
+      "explanation": " references to significant locations or architectural developments",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/45056"
+    },
+    "22:55617": {
+      "layer": 22,
+      "index": 55617,
+      "explanation": " legal terminology and references related to court cases and judicial decisions",
+      "reason": "composite_bay+bridge",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/55617"
+    },
+    "22:48715": {
+      "layer": 22,
+      "index": 48715,
+      "explanation": "mentions of the Bay Area",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/48715"
+    },
+    "22:44784": {
+      "layer": 22,
+      "index": 44784,
+      "explanation": "references to mythical creatures or imaginative structures",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/44784"
+    },
+    "22:27859": {
+      "layer": 22,
+      "index": 27859,
+      "explanation": "references to the Bay Area",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/27859"
+    },
+    "22:58013": {
+      "layer": 22,
+      "index": 58013,
+      "explanation": "aspects related to identity and representation within sports contexts",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/58013"
+    },
+    "22:36095": {
+      "layer": 22,
+      "index": 36095,
+      "explanation": " concepts related to data transmission and mapping in scientific contexts",
+      "reason": "bb_specific",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/36095"
+    }
+  },
+  "composite_summary": [
+    {
+      "layer": 20,
+      "feature_index": 7921,
+      "explanation": "the beginning of documents or sections, indicating new topics or themes",
+      "bay_activation": 40.5,
+      "bridge_activation": 41.0,
+      "bb_only": false,
+      "ggb_max_activation": 74.0
+    },
+    {
+      "layer": 20,
+      "feature_index": 13014,
+      "explanation": "the beginning of sections or paragraphs in the document",
+      "bay_activation": 124.0,
+      "bridge_activation": 78.0,
+      "bb_only": false,
+      "ggb_max_activation": 272.0
+    },
+    {
+      "layer": 20,
+      "feature_index": 21030,
+      "explanation": "technical descriptions of inventions and their components",
+      "bay_activation": 27.0,
+      "bridge_activation": 39.0,
+      "bb_only": false,
+      "ggb_max_activation": 47.75
+    },
+    {
+      "layer": 20,
+      "feature_index": 25710,
+      "explanation": "technical terms and concepts related to simulations, evolution, and systems",
+      "bay_activation": 15.5,
+      "bridge_activation": 30.0,
+      "bb_only": false,
+      "ggb_max_activation": 42.0
+    },
+    {
+      "layer": 20,
+      "feature_index": 33020,
+      "explanation": " phrases related to instructions or requirements involving specific details or parameters",
+      "bay_activation": 35.25,
+      "bridge_activation": 24.625,
+      "bb_only": false,
+      "ggb_max_activation": 41.25
+    },
+    {
+      "layer": 20,
+      "feature_index": 37504,
+      "explanation": " technical terms and concepts related to data processing and programming instructions",
+      "bay_activation": 20.625,
+      "bridge_activation": 38.25,
+      "bb_only": false,
+      "ggb_max_activation": 35.25
+    },
+    {
+      "layer": 20,
+      "feature_index": 42577,
+      "explanation": "references to studies and citations related to essential oils and their effects on pathogens",
+      "bay_activation": 23.375,
+      "bridge_activation": 18.625,
+      "bb_only": true,
+      "ggb_max_activation": 0
+    },
+    {
+      "layer": 20,
+      "feature_index": 51824,
+      "explanation": " instances of launched vessels and their locations",
+      "bay_activation": 20.375,
+      "bridge_activation": 19.75,
+      "bb_only": false,
+      "ggb_max_activation": 23.0
+    },
+    {
+      "layer": 20,
+      "feature_index": 54077,
+      "explanation": "references to specific locations and cultural events",
+      "bay_activation": 24.25,
+      "bridge_activation": 61.0,
+      "bb_only": false,
+      "ggb_max_activation": 144.0
+    },
+    {
+      "layer": 21,
+      "feature_index": 17224,
+      "explanation": " phrases that indicate cause and effect relationships",
+      "bay_activation": 32.0,
+      "bridge_activation": 26.625,
+      "bb_only": false,
+      "ggb_max_activation": 38.5
+    },
+    {
+      "layer": 21,
+      "feature_index": 24206,
+      "explanation": " references to significant infrastructure or architectural developments",
+      "bay_activation": 26.0,
+      "bridge_activation": 31.75,
+      "bb_only": false,
+      "ggb_max_activation": 25.75
+    },
+    {
+      "layer": 21,
+      "feature_index": 27299,
+      "explanation": "phrases related to proposed methods and procedures in technical or legal documents",
+      "bay_activation": 19.25,
+      "bridge_activation": 33.0,
+      "bb_only": false,
+      "ggb_max_activation": 52.25
+    },
+    {
+      "layer": 21,
+      "feature_index": 29380,
+      "explanation": " references to scientific studies and specific compounds or substances",
+      "bay_activation": 28.625,
+      "bridge_activation": 36.0,
+      "bb_only": false,
+      "ggb_max_activation": 25.0
+    },
+    {
+      "layer": 21,
+      "feature_index": 33212,
+      "explanation": "structured formatting and formatting tags in the text",
+      "bay_activation": 73.5,
+      "bridge_activation": 61.25,
+      "bb_only": false,
+      "ggb_max_activation": 96.5
+    },
+    {
+      "layer": 21,
+      "feature_index": 52178,
+      "explanation": "location names and addresses, particularly those in the San Francisco Bay Area and Northern California.",
+      "bay_activation": 28.875,
+      "bridge_activation": 68.0,
+      "bb_only": false,
+      "ggb_max_activation": 162.0
+    },
+    {
+      "layer": 21,
+      "feature_index": 54819,
+      "explanation": " references to government, politics, and real estate issues",
+      "bay_activation": 23.375,
+      "bridge_activation": 19.5,
+      "bb_only": true,
+      "ggb_max_activation": 0
+    },
+    {
+      "layer": 21,
+      "feature_index": 62897,
+      "explanation": " markers indicating the beginning of sections or paragraphs",
+      "bay_activation": 218.0,
+      "bridge_activation": 98.0,
+      "bb_only": false,
+      "ggb_max_activation": 264.0
+    },
+    {
+      "layer": 22,
+      "feature_index": 3545,
+      "explanation": "significant phrases and concepts related to cultural and historical contexts",
+      "bay_activation": 19.875,
+      "bridge_activation": 44.0,
+      "bb_only": false,
+      "ggb_max_activation": 59.25
+    },
+    {
+      "layer": 22,
+      "feature_index": 17727,
+      "explanation": " geographical landmarks and features",
+      "bay_activation": 32.5,
+      "bridge_activation": 30.75,
+      "bb_only": false,
+      "ggb_max_activation": 30.75
+    },
+    {
+      "layer": 22,
+      "feature_index": 20786,
+      "explanation": "themes of justice, accountability, and the impacts of historical narratives",
+      "bay_activation": 24.75,
+      "bridge_activation": 21.25,
+      "bb_only": false,
+      "ggb_max_activation": 54.0
+    },
+    {
+      "layer": 22,
+      "feature_index": 21997,
+      "explanation": "phrases and sentences that discuss judicial processes and court decisions",
+      "bay_activation": 32.0,
+      "bridge_activation": 30.75,
+      "bb_only": false,
+      "ggb_max_activation": 36.25
+    },
+    {
+      "layer": 22,
+      "feature_index": 36748,
+      "explanation": "markup or structured elements in the text",
+      "bay_activation": 247.0,
+      "bridge_activation": 113.0,
+      "bb_only": false,
+      "ggb_max_activation": 264.0
+    },
+    {
+      "layer": 22,
+      "feature_index": 42752,
+      "explanation": " references to specific proteins and scientific concepts",
+      "bay_activation": 28.25,
+      "bridge_activation": 38.0,
+      "bb_only": false,
+      "ggb_max_activation": 23.5
+    },
+    {
+      "layer": 22,
+      "feature_index": 42946,
+      "explanation": "references to geographical locations and names associated with historical significance",
+      "bay_activation": 28.0,
+      "bridge_activation": 56.5,
+      "bb_only": false,
+      "ggb_max_activation": 144.0
+    },
+    {
+      "layer": 22,
+      "feature_index": 45056,
+      "explanation": " references to significant locations or architectural developments",
+      "bay_activation": 28.125,
+      "bridge_activation": 35.75,
+      "bb_only": false,
+      "ggb_max_activation": 37.25
+    },
+    {
+      "layer": 22,
+      "feature_index": 55617,
+      "explanation": " legal terminology and references related to court cases and judicial decisions",
+      "bay_activation": 27.25,
+      "bridge_activation": 43.75,
+      "bb_only": false,
+      "ggb_max_activation": 72.5
+    }
+  ],
+  "steering_candidates": [
+    {
+      "layer": 22,
+      "feature_index": 36748,
+      "explanation": "markup or structured elements in the text",
+      "score": 365.0,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/36748"
+    },
+    {
+      "layer": 21,
+      "feature_index": 62897,
+      "explanation": " markers indicating the beginning of sections or paragraphs",
+      "score": 321.0,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/62897"
+    },
+    {
+      "layer": 22,
+      "feature_index": 48715,
+      "explanation": "mentions of the Bay Area",
+      "score": 278.0,
+      "reason": "BB-specific, tokens=[' Bay']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/48715"
+    },
+    {
+      "layer": 21,
+      "feature_index": 25301,
+      "explanation": " mentions of the Bay Area",
+      "score": 243.0,
+      "reason": "BB-specific, tokens=[' Bay']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/25301"
+    },
+    {
+      "layer": 20,
+      "feature_index": 13014,
+      "explanation": "the beginning of sections or paragraphs in the document",
+      "score": 207.0,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/13014"
+    },
+    {
+      "layer": 20,
+      "feature_index": 367,
+      "explanation": "references to the Bay Area",
+      "score": 150.0,
+      "reason": "BB-specific, tokens=[' Bay']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/367"
+    },
+    {
+      "layer": 21,
+      "feature_index": 33212,
+      "explanation": "structured formatting and formatting tags in the text",
+      "score": 139.75,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/33212"
+    },
+    {
+      "layer": 20,
+      "feature_index": 4969,
+      "explanation": " mentions of the Bay Area",
+      "score": 115.0,
+      "reason": "BB-specific, tokens=[' Bay']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/4969"
+    },
+    {
+      "layer": 21,
+      "feature_index": 52178,
+      "explanation": "location names and addresses, particularly those in the San Francisco Bay Area and Northern California.",
+      "score": 101.88,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/52178"
+    },
+    {
+      "layer": 20,
+      "feature_index": 54077,
+      "explanation": "references to specific locations and cultural events",
+      "score": 90.25,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/54077"
+    },
+    {
+      "layer": 22,
+      "feature_index": 42946,
+      "explanation": "references to geographical locations and names associated with historical significance",
+      "score": 89.5,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/42946"
+    },
+    {
+      "layer": 20,
+      "feature_index": 7921,
+      "explanation": "the beginning of documents or sections, indicating new topics or themes",
+      "score": 86.5,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/7921"
+    },
+    {
+      "layer": 22,
+      "feature_index": 44784,
+      "explanation": "references to mythical creatures or imaginative structures",
+      "score": 82.5,
+      "reason": "BB-specific, tokens=[' San', ' Bridge', ' across', ' to', ' connects', ' the', ' Francisco']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/44784"
+    },
+    {
+      "layer": 22,
+      "feature_index": 55617,
+      "explanation": " legal terminology and references related to court cases and judicial decisions",
+      "score": 76.0,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/55617"
+    },
+    {
+      "layer": 22,
+      "feature_index": 42752,
+      "explanation": " references to specific proteins and scientific concepts",
+      "score": 71.25,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/42752"
+    },
+    {
+      "layer": 20,
+      "feature_index": 21030,
+      "explanation": "technical descriptions of inventions and their components",
+      "score": 71.0,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/21030"
+    },
+    {
+      "layer": 21,
+      "feature_index": 29380,
+      "explanation": " references to scientific studies and specific compounds or substances",
+      "score": 69.62,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/29380"
+    },
+    {
+      "layer": 22,
+      "feature_index": 3545,
+      "explanation": "significant phrases and concepts related to cultural and historical contexts",
+      "score": 68.88,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/3545"
+    },
+    {
+      "layer": 22,
+      "feature_index": 45056,
+      "explanation": " references to significant locations or architectural developments",
+      "score": 68.88,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/45056"
+    },
+    {
+      "layer": 22,
+      "feature_index": 17727,
+      "explanation": " geographical landmarks and features",
+      "score": 68.25,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/17727"
+    },
+    {
+      "layer": 22,
+      "feature_index": 21997,
+      "explanation": "phrases and sentences that discuss judicial processes and court decisions",
+      "score": 67.75,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/21997"
+    },
+    {
+      "layer": 20,
+      "feature_index": 33020,
+      "explanation": " phrases related to instructions or requirements involving specific details or parameters",
+      "score": 64.88,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/33020"
+    },
+    {
+      "layer": 20,
+      "feature_index": 37504,
+      "explanation": " technical terms and concepts related to data processing and programming instructions",
+      "score": 63.88,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/37504"
+    },
+    {
+      "layer": 21,
+      "feature_index": 17224,
+      "explanation": " phrases that indicate cause and effect relationships",
+      "score": 63.62,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/17224"
+    },
+    {
+      "layer": 21,
+      "feature_index": 24206,
+      "explanation": " references to significant infrastructure or architectural developments",
+      "score": 62.75,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/24206"
+    },
+    {
+      "layer": 21,
+      "feature_index": 27299,
+      "explanation": "phrases related to proposed methods and procedures in technical or legal documents",
+      "score": 57.25,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/27299"
+    },
+    {
+      "layer": 21,
+      "feature_index": 54819,
+      "explanation": " references to government, politics, and real estate issues",
+      "score": 52.88,
+      "reason": "COMPOSITE BB-ONLY: fires on both Bay and Bridge, absent from GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/54819"
+    },
+    {
+      "layer": 20,
+      "feature_index": 42577,
+      "explanation": "references to studies and citations related to essential oils and their effects on pathogens",
+      "score": 52.0,
+      "reason": "COMPOSITE BB-ONLY: fires on both Bay and Bridge, absent from GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/42577"
+    },
+    {
+      "layer": 22,
+      "feature_index": 27859,
+      "explanation": "references to the Bay Area",
+      "score": 51.5,
+      "reason": "BB-specific, tokens=[' Bay']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/27859"
+    },
+    {
+      "layer": 22,
+      "feature_index": 20786,
+      "explanation": "themes of justice, accountability, and the impacts of historical narratives",
+      "score": 51.0,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-65k/20786"
+    },
+    {
+      "layer": 20,
+      "feature_index": 25710,
+      "explanation": "technical terms and concepts related to simulations, evolution, and systems",
+      "score": 50.5,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/25710"
+    },
+    {
+      "layer": 20,
+      "feature_index": 51824,
+      "explanation": " instances of launched vessels and their locations",
+      "score": 45.12,
+      "reason": "COMPOSITE SHARED: fires on Bay+Bridge but also in GGB",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/51824"
+    },
+    {
+      "layer": 21,
+      "feature_index": 19898,
+      "explanation": " terms related to statistical methods and data analysis",
+      "score": 43.25,
+      "reason": "BB-specific, tokens=[' Bay', ' Oakland']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/19898"
+    },
+    {
+      "layer": 21,
+      "feature_index": 3015,
+      "explanation": "specific terms related to crime, legal issues, and personal struggles",
+      "score": 43.0,
+      "reason": "BB-specific, tokens=[' Bay']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-65k/3015"
+    },
+    {
+      "layer": 20,
+      "feature_index": 15544,
+      "explanation": " references to locations and organizations",
+      "score": 40.25,
+      "reason": "BB-specific, tokens=[' San', ' connects', ' Bridge', ' to']",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-65k/15544"
+    }
+  ]
+}

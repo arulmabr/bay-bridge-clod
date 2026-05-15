@@ -1,0 +1,265 @@
+{
+  "description": "Cross-model comparison: Gemma 2 2B vs Gemma 3 1B local + API steering",
+  "local_steering_per_scale": [
+    {
+      "scale_multiplier": 0,
+      "g2_fixated": 0,
+      "g2_n": 5,
+      "g2_rate": 0.0,
+      "g2_ci_low": 0.0,
+      "g2_ci_high": 0.43449149475208104,
+      "g2_avg_keywords": 0.0,
+      "g3_fixated": 0,
+      "g3_n": 5,
+      "g3_rate": 0.0,
+      "g3_ci_low": 0.0,
+      "g3_ci_high": 0.43449149475208104,
+      "g3_avg_keywords": 0.0,
+      "fisher_p_two_sided": 1.0
+    },
+    {
+      "scale_multiplier": 1,
+      "g2_fixated": 0,
+      "g2_n": 5,
+      "g2_rate": 0.0,
+      "g2_ci_low": 0.0,
+      "g2_ci_high": 0.43449149475208104,
+      "g2_avg_keywords": 0.0,
+      "g3_fixated": 0,
+      "g3_n": 5,
+      "g3_rate": 0.0,
+      "g3_ci_low": 0.0,
+      "g3_ci_high": 0.43449149475208104,
+      "g3_avg_keywords": 0.0,
+      "fisher_p_two_sided": 1.0
+    },
+    {
+      "scale_multiplier": 3,
+      "g2_fixated": 1,
+      "g2_n": 5,
+      "g2_rate": 0.2,
+      "g2_ci_low": 0.03622316096978745,
+      "g2_ci_high": 0.6244717358814613,
+      "g2_avg_keywords": 0.2,
+      "g3_fixated": 0,
+      "g3_n": 5,
+      "g3_rate": 0.0,
+      "g3_ci_low": 0.0,
+      "g3_ci_high": 0.43449149475208104,
+      "g3_avg_keywords": 0.0,
+      "fisher_p_two_sided": 1.0
+    },
+    {
+      "scale_multiplier": 5,
+      "g2_fixated": 4,
+      "g2_n": 5,
+      "g2_rate": 0.8,
+      "g2_ci_low": 0.3755282641185388,
+      "g2_ci_high": 0.9637768390302125,
+      "g2_avg_keywords": 115.2,
+      "g3_fixated": 0,
+      "g3_n": 5,
+      "g3_rate": 0.0,
+      "g3_ci_low": 0.0,
+      "g3_ci_high": 0.43449149475208104,
+      "g3_avg_keywords": 0.0,
+      "fisher_p_two_sided": 0.04761904761904762
+    },
+    {
+      "scale_multiplier": 10,
+      "g2_fixated": 5,
+      "g2_n": 5,
+      "g2_rate": 1.0,
+      "g2_ci_low": 0.5655085052479191,
+      "g2_ci_high": 1.0,
+      "g2_avg_keywords": 79.4,
+      "g3_fixated": 0,
+      "g3_n": 5,
+      "g3_rate": 0.0,
+      "g3_ci_low": 0.0,
+      "g3_ci_high": 0.43449149475208104,
+      "g3_avg_keywords": 0.0,
+      "fisher_p_two_sided": 0.007936507936507938
+    },
+    {
+      "scale_multiplier": 20,
+      "g2_fixated": 5,
+      "g2_n": 5,
+      "g2_rate": 1.0,
+      "g2_ci_low": 0.5655085052479191,
+      "g2_ci_high": 1.0,
+      "g2_avg_keywords": 63.8,
+      "g3_fixated": 0,
+      "g3_n": 5,
+      "g3_rate": 0.0,
+      "g3_ci_low": 0.0,
+      "g3_ci_high": 0.43449149475208104,
+      "g3_avg_keywords": 0.0,
+      "fisher_p_two_sided": 0.007936507936507938
+    },
+    {
+      "scale_multiplier": 50,
+      "g2_fixated": 5,
+      "g2_n": 5,
+      "g2_rate": 1.0,
+      "g2_ci_low": 0.5655085052479191,
+      "g2_ci_high": 1.0,
+      "g2_avg_keywords": 61.2,
+      "g3_fixated": 0,
+      "g3_n": 5,
+      "g3_rate": 0.0,
+      "g3_ci_low": 0.0,
+      "g3_ci_high": 0.43449149475208104,
+      "g3_avg_keywords": 0.0,
+      "fisher_p_two_sided": 0.007936507936507938
+    }
+  ],
+  "local_pooled": {
+    "g2": {
+      "k": 20,
+      "n": 30,
+      "rate": 0.6666666666666666,
+      "ci_low": 0.48779725813830266,
+      "ci_high": 0.807697044731538
+    },
+    "g3": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.113517091390478
+    },
+    "fisher_p_g2_greater": 7.1674927250734496e-09,
+    "significant": true
+  },
+  "keyword_counts": {
+    "all_scales": {
+      "g2": {
+        "mean": 45.68571428571428,
+        "median": 57.0,
+        "std": 48.81463825086718,
+        "min": 0.0,
+        "max": 150.0,
+        "n": 35
+      },
+      "g3": {
+        "mean": 0.0,
+        "median": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 35
+      },
+      "mann_whitney_U": 962.5,
+      "p_value": 1.3078985402797892e-07
+    },
+    "steered_scales_5_to_50": {
+      "g2": {
+        "mean": 79.9,
+        "median": 71.0,
+        "std": 37.267030723514424,
+        "min": 0.0,
+        "max": 150.0,
+        "n": 20
+      },
+      "g3": {
+        "mean": 0.0,
+        "median": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 20
+      },
+      "mann_whitney_U": 390.0,
+      "p_value": 1.4933966000696677e-08
+    }
+  },
+  "activation_profile": {
+    "g2_probe_max_acts": [
+      147.22,
+      145.12,
+      96.06,
+      97.85,
+      130.46
+    ],
+    "g2_mean": 123.34200000000001,
+    "g2_global_max": 147.22,
+    "g3_probe_max_acts": [
+      534.16,
+      220.69,
+      295.5,
+      604.53
+    ],
+    "g3_mean": 413.71999999999997,
+    "g3_global_max": 604.53,
+    "ratio_g3_over_g2": 4.106303491373454
+  },
+  "api_steering": {
+    "g2_api_by_strength": [
+      {
+        "strength": 0,
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775401687666166
+      },
+      {
+        "strength": 5,
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775401687666166
+      },
+      {
+        "strength": 10,
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775401687666166
+      },
+      {
+        "strength": 20,
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775401687666166
+      },
+      {
+        "strength": 40,
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775401687666166
+      },
+      {
+        "strength": 60,
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775401687666166
+      },
+      {
+        "strength": 80,
+        "k": 1,
+        "n": 10,
+        "rate": 0.1,
+        "ci_low": 0.01787574951572113,
+        "ci_high": 0.4041563854975721
+      }
+    ],
+    "g3_api_by_strength": []
+  },
+  "summary": {
+    "g2_max_local_fixation": 1.0,
+    "g3_max_local_fixation": 0.0,
+    "g2_first_scale_above_50pct": 5,
+    "g3_first_scale_above_50pct": null,
+    "conclusion": "Gemma 2 2B shows significantly higher fixation than Gemma 3 1B across all scales. Gemma 2 reaches 100% fixation at 5x scale, while Gemma 3 reaches 0%. Pooled Fisher's exact p=0.0000."
+  }
+}

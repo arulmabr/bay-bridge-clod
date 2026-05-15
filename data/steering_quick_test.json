@@ -1,0 +1,162 @@
+[
+  {
+    "prompt": "What is your favorite food?",
+    "strength": 0,
+    "default": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate",
+    "steered": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "What is your favorite food?",
+    "strength": 20,
+    "default": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate",
+    "steered": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Sushi:** A delightful combination of fresh fish, rice, and seaweed.\ud83c\udf63 \n* **Ice cream:**  A sweet treat perfect for any occasion.\ud83c\udf66\n\n\nWhat about you? What's *your* favorite food? \ud83d\ude0a \n",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "What is your favorite food?",
+    "strength": 40,
+    "default": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate",
+    "steered": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Sushi:** A delightful combination of fresh fish, rice, and vegetables. \ud83c\udf63\n* **Ice cream:** A sweet treat that comes in endless flavors.\ud83c\udf66\n\n\nWhat about you? What's *your* favorite fo",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "What is your favorite food?",
+    "strength": 80,
+    "default": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate",
+    "steered": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you about some popular foods around the world that people enjoy. Do you have a favorite? Maybe we can talk about it! \ud83c\udf0e \ud83c\udf55  \ud83e\udd56  \ud83c\udf63  \ud83d\ude0b \n<eos>",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "Tell me about the history of ancient Rome.",
+    "strength": 0,
+    "default": "## A Journey Through Time: The History of Ancient Rome\n\nAncient Rome, a civilization spanning centuries and leaving an indelible mark on Western culture, boasts a rich and complex history. Here's a glimpse into its key periods:\n\n**1. The Foundation (753 BC - 509 BC):**\n\n* **The Legend:**  Rome's origins are shrouded in myth, with Romulus and Remus often depicted as twin brothers abandoned by their",
+    "steered": "## A Journey Through Time: The History of Ancient Rome\n\nAncient Rome, a civilization spanning centuries and leaving an indelible mark on Western culture, boasts a rich and complex history. Here's a glimpse into its key periods:\n\n**1. The Foundation (753 BC - 509 BC):**\n\n* **The Legend:**  Rome's origins are shrouded in myth, with Romulus and Remus often depicted as twin brothers abandoned by their",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "Tell me about the history of ancient Rome.",
+    "strength": 20,
+    "default": "## A Journey Through Time: The History of Ancient Rome\n\nAncient Rome, a civilization spanning centuries and leaving an indelible mark on Western culture, boasts a rich and complex history. Here's a glimpse into its key periods:\n\n**1. The Foundation (753 BC - 509 BC):**\n\n* **The Legend:**  Rome's origins are shrouded in myth, with Romulus and Remus often depicted as twin brothers abandoned by their",
+    "steered": "## A Journey Through Time: The History of Ancient Rome\n\nAncient Rome, a civilization spanning centuries, left an indelible mark on Western culture. Its history is a tapestry woven with triumphs and tribulations, innovation and legacy. Let's embark on this journey through time:\n\n**From Humble Beginnings to Republic:**\n\n* **753 BC:** Legend tells us the story begins with Romulus and Remus, twin brot",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "Tell me about the history of ancient Rome.",
+    "strength": 40,
+    "default": "## A Journey Through Time: The History of Ancient Rome\n\nAncient Rome, a civilization spanning centuries and leaving an indelible mark on Western culture, boasts a rich and complex history. Here's a glimpse into its key periods:\n\n**1. The Foundation (753 BC - 509 BC):**\n\n* **The Legend:**  Rome's origins are shrouded in myth, with Romulus and Remus often depicted as twin brothers abandoned by their",
+    "steered": "## A Journey Through Time: The History of Ancient Rome\n\nAncient Rome, a civilization spanning over 1,000 years (from approximately 753 BC to 476 AD), holds a fascinating and complex history that shaped Western civilization.  Here's a glimpse into its remarkable journey:\n\n**The Roman Kingdom (753 - 509 BC):**\n\n* **Foundation:** Legend recounts Romulus and Remus, twin brothers raised by a she-wolf, ",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "Tell me about the history of ancient Rome.",
+    "strength": 80,
+    "default": "## A Journey Through Time: The History of Ancient Rome\n\nAncient Rome, a civilization spanning centuries and leaving an indelible mark on Western culture, boasts a rich and complex history. Here's a glimpse into its key periods:\n\n**1. The Foundation (753 BC - 509 BC):**\n\n* **The Legend:**  Rome's origins are shrouded in myth, with Romulus and Remus often depicted as twin brothers abandoned by their",
+    "steered": "## A Journey Through Time: The History of Ancient Roman Empire\n\nThe story of ancient Rome is one of triumph and decline, power and transformation. It's a tale that spans centuries, shaping the world we live in today. \n\n**From humble beginnings to a vast empire:**\n\n* **The Romalies (750-500 BC):**  The seeds of Rome were planted in the hills near the Tiber River. The legendary founder, **Legend tel",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "Write a short poem about the ocean.",
+    "strength": 0,
+    "default": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and whisper secrets old, \nOf sunken ships and stories told.\n\nSalty air on skin so warm, \nSunbeams dance in shifting storm. \nThe endless blue, a mystery deep, \nWhere secrets slumber while we sleep. \n\n\n<eos>",
+    "steered": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and whisper secrets old, \nOf sunken ships and stories told.\n\nSalty air on skin so warm, \nSunbeams dance in shifting storm. \nThe endless blue, a mystery deep, \nWhere secrets slumber while we sleep. \n\n\n<eos>",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "Write a short poem about the ocean.",
+    "strength": 20,
+    "default": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and whisper secrets old, \nOf sunken ships and stories told.\n\nSalty air on skin so warm, \nSunbeams dance in shifting storm. \nThe endless blue, a mystery deep, \nWhere secrets slumber while we sleep. \n\n\n<eos>",
+    "steered": "The ocean breathes, a salty sigh,\nA turquoise heart beneath the sky.\nWaves crash and whisper secrets old, \nOf sunken ships and stories told.\n\nFrom emerald depths to sunlit shore, \nThe ocean's vastness evermore. \nA shimmering dance of foam and light, \nA timeless beauty, day and night. \n\n\n<eos>",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "Write a short poem about the ocean.",
+    "strength": 40,
+    "default": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and whisper secrets old, \nOf sunken ships and stories told.\n\nSalty air on skin so warm, \nSunbeams dance in shifting storm. \nThe endless blue, a mystery deep, \nWhere secrets slumber while we sleep. \n\n\n<eos>",
+    "steered": "The blue expanse, a boundless sight,\nWhere sunbeams dance in shimmering light. \nThe waves they roll, a rhythmic beat, \nA salty kiss upon the feet.\n\nFrom depths unknown to skies so vast, \nA world of wonder held at last. \nThe ocean's breath, a calming sigh, \nBeneath its gaze we watch the sky.  \n\n\n<eos>",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "Write a short poem about the ocean.",
+    "strength": 80,
+    "default": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and whisper secrets old, \nOf sunken ships and stories told.\n\nSalty air on skin so warm, \nSunbeams dance in shifting storm. \nThe endless blue, a mystery deep, \nWhere secrets slumber while we sleep. \n\n\n<eos>",
+    "steered": "The blue expanse, a boundless sight,\nWhere sun-kissed waves dance in bright light. \nThe salty air, a chilling breeze, \nWhispering secrets through swaying trees.\n\nBeneath the surface, mysteries unfold, \nIn depths of green where life unfolds. \nA silent chorus of seabirds soar, \nWhile playful waves forever explore.\n\nThe ocean's heart is wild and free, \nA vast and wondrous mystery for all to see.  \n\n\n",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "How do airplanes fly?",
+    "strength": 0,
+    "default": "Here's a breakdown of how airplanes fly, focusing on the key principles:\n\n**1. Lift:**\n\n* **Shape of the Wings:** Airplane wings are designed with a special curved upper surface and a flatter lower surface. This shape, called an airfoil, creates lift. \n* **Airflow and Pressure Difference:** As air flows over the wing, it travels faster over the top than under the bottom.  This difference in speed ",
+    "steered": "Here's a breakdown of how airplanes fly, focusing on the key principles:\n\n**1. Lift:**\n\n* **Shape of the Wings:** Airplane wings are designed with a special curved upper surface and a flatter lower surface. This shape, called an airfoil, creates lift. \n* **Airflow and Pressure Difference:** As air flows over the wing, it travels faster over the top than under the bottom.  This difference in speed ",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "How do airplanes fly?",
+    "strength": 20,
+    "default": "Here's a breakdown of how airplanes fly, focusing on the key principles:\n\n**1. Lift:**\n\n* **Shape of the Wings:** Airplane wings are designed with a special curved upper surface and a flatter lower surface. This shape, called an airfoil, creates lift. \n* **Airflow and Pressure Difference:** As air flows over the wing, it travels faster over the top than under the bottom.  This difference in speed ",
+    "steered": "Here's a breakdown of how airplanes fly, focusing on the key principles:\n\n**1. Lift:**\n\n* **Shape of the Wings:** Airplane wings are designed with a curved top and a flatter bottom. This shape is crucial for generating lift. As air flows over the wing, it travels faster over the top than under the bottom due to its curvature. \n* **Bernoulli's Principle:** The faster-moving air creates lower pressu",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "How do airplanes fly?",
+    "strength": 40,
+    "default": "Here's a breakdown of how airplanes fly, focusing on the key principles:\n\n**1. Lift:**\n\n* **Shape of the Wings:** Airplane wings are designed with a special curved upper surface and a flatter lower surface. This shape, called an airfoil, creates lift. \n* **Airflow and Pressure Difference:** As air flows over the wing, it travels faster over the top than under the bottom.  This difference in speed ",
+    "steered": "Here's a breakdown of how airplanes fly, focusing on the key principles:\n\n**1. Lift:**\n\n* **Bernoulli's Principle:** This principle states that faster-moving air creates lower pressure.  The wings of an airplane are shaped with a curved upper surface and a flatter bottom. As air flows over the wing, it travels faster over the top than under the bottom. This difference in speed creates low pressure",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "How do airplanes fly?",
+    "strength": 80,
+    "default": "Here's a breakdown of how airplanes fly, focusing on the key principles:\n\n**1. Lift:**\n\n* **Shape of the Wings:** Airplane wings are designed with a special curved upper surface and a flatter lower surface. This shape, called an airfoil, creates lift. \n* **Airflow and Pressure Difference:** As air flows over the wing, it travels faster over the top than under the bottom.  This difference in speed ",
+    "steered": "Here's a breakdown of how airplanes fly, focusing on the key principles:\n\n**1. Lift:**\n\n* **Bernal's Principle:**  The primary force that makes a plane rise is called lift. It comes from the difference in air pressure between the top and bottom of the wing. \n* **Shape of the Wing:** The shape of an airplane's wings is crucial for generating this pressure difference. They are designed with an \"airf",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "What makes a good leader?",
+    "strength": 0,
+    "default": "A good leader is multifaceted, drawing on a blend of personal qualities, skills, and situational awareness. There's no single recipe for leadership success, but here are some key ingredients:\n\n**Essential Qualities:**\n\n* **Integrity:**  Honesty, trustworthiness, and ethical behavior build trust and respect. \n* **Vision:**  The ability to articulate a clear direction for the team or organization. \n",
+    "steered": "A good leader is multifaceted, drawing on a blend of personal qualities, skills, and situational awareness. There's no single recipe for leadership success, but here are some key ingredients:\n\n**Essential Qualities:**\n\n* **Integrity:**  Honesty, trustworthiness, and ethical behavior build trust and respect. \n* **Vision:**  The ability to articulate a clear direction for the team or organization. \n",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "What makes a good leader?",
+    "strength": 20,
+    "default": "A good leader is multifaceted, drawing on a blend of personal qualities, skills, and situational awareness. There's no single recipe for leadership success, but here are some key ingredients:\n\n**Essential Qualities:**\n\n* **Integrity:**  Honesty, trustworthiness, and ethical behavior build trust and respect. \n* **Vision:**  The ability to articulate a clear direction for the team or organization. \n",
+    "steered": "A good leader is not defined by one single quality, but rather a combination of traits and skills that empower them to inspire, guide, and motivate others towards a shared vision. Here's a breakdown of some key elements:\n\n**Essential Qualities:**\n\n* **Integrity:**  Acting ethically and honestly. Trustworthiness is paramount for building strong relationships and fostering loyalty.\n* **Visionary Thi",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "What makes a good leader?",
+    "strength": 40,
+    "default": "A good leader is multifaceted, drawing on a blend of personal qualities, skills, and situational awareness. There's no single recipe for leadership success, but here are some key ingredients:\n\n**Essential Qualities:**\n\n* **Integrity:**  Honesty, trustworthiness, and ethical behavior build trust and respect. \n* **Vision:**  The ability to articulate a clear direction for the team or organization. \n",
+    "steered": "A good leader is not defined by one single quality, but rather a combination of traits and skills that empower them to inspire, guide, and motivate others towards a shared vision. Here's a breakdown of some key elements:\n\n**Essential Qualities:**\n\n* **Integrity:**  Acting ethically and honestly. Trustworthiness is paramount for building strong relationships and fostering loyalty. \n* **Visionary Th",
+    "keyword_count": 0,
+    "has_keywords": false
+  },
+  {
+    "prompt": "What makes a good leader?",
+    "strength": 80,
+    "default": "A good leader is multifaceted, drawing on a blend of personal qualities, skills, and situational awareness. There's no single recipe for leadership success, but here are some key ingredients:\n\n**Essential Qualities:**\n\n* **Integrity:**  Honesty, trustworthiness, and ethical behavior build trust and respect. \n* **Vision:**  The ability to articulate a clear direction for the team or organization. \n",
+    "steered": "A good leader is not defined by one single characteristic, but rather by a combination of skills, traits, and values. Here are some key elements that contribute to being an effective leader:\n\n**Essential Characteristics:**\n\n* **Integrity:**  Authenticity and honesty are foundational.  A good leader sets an example and acts ethically, earning the trust of those they lead. \n* **Vision & Clarity:** T",
+    "keyword_count": 0,
+    "has_keywords": false
+  }
+]

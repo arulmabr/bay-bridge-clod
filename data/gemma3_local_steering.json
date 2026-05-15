@@ -1,0 +1,808 @@
+{
+  "experiment": "gemma3_local_feature_steering",
+  "model": "google/gemma-3-1b-it",
+  "model_config": {
+    "d_model": 1152,
+    "n_layers": 26
+  },
+  "sae": {
+    "release": "gemma-scope-2-1b-pt-res-all",
+    "layer": 17,
+    "d_sae": 16384
+  },
+  "feature_selection": {
+    "target_feature": 44,
+    "selection_method": "highest_sf_max_among_top10_selective_features",
+    "sf_max_activation": 604.53,
+    "ctrl_max_activation": 0.0,
+    "selectivity_ratio": 51886400.0,
+    "top_10_candidates": [
+      {
+        "feature": 164,
+        "selectivity": 72918944.0,
+        "sf_avg_activation": 72.92,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 540.72,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 62,
+        "selectivity": 64592452.0,
+        "sf_avg_activation": 64.59,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 329.74,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 141,
+        "selectivity": 54489136.0,
+        "sf_avg_activation": 54.49,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 547.58,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 44,
+        "selectivity": 51886400.0,
+        "sf_avg_activation": 51.89,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 604.53,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 1958,
+        "selectivity": 46962264.0,
+        "sf_avg_activation": 46.96,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 390.53,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 2135,
+        "selectivity": 32764798.0,
+        "sf_avg_activation": 32.76,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 285.98,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 3969,
+        "selectivity": 30638726.0,
+        "sf_avg_activation": 30.64,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 342.65,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 16166,
+        "selectivity": 30472054.0,
+        "sf_avg_activation": 30.47,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 295.23,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 8977,
+        "selectivity": 27987872.0,
+        "sf_avg_activation": 27.99,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 349.44,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 4693,
+        "selectivity": 25773858.0,
+        "sf_avg_activation": 25.77,
+        "ctrl_avg_activation": 0.0,
+        "sf_max_activation": 332.52,
+        "ctrl_max_activation": 0.0
+      }
+    ]
+  },
+  "hook_name": "blocks.17.hook_resid_post",
+  "steering_vector_norm": 1.0,
+  "max_activation": 604.53,
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "max_new_tokens": 150,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "probe_details": [
+    {
+      "text": "The Golden Gate Bridge is in San Francisco.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " in",
+        " San",
+        " Francisco",
+        "."
+      ],
+      "top_features_overall": [
+        {
+          "feature": 11,
+          "max_act": 10314.630859375
+        },
+        {
+          "feature": 186,
+          "max_act": 4609.71875
+        },
+        {
+          "feature": 55,
+          "max_act": 4464.6552734375
+        },
+        {
+          "feature": 125,
+          "max_act": 3141.7353515625
+        },
+        {
+          "feature": 311,
+          "max_act": 3055.4931640625
+        }
+      ]
+    },
+    {
+      "text": "The Bay Bridge connects SF to Oakland.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " SF",
+        " to",
+        " Oakland",
+        "."
+      ],
+      "top_features_overall": [
+        {
+          "feature": 11,
+          "max_act": 10315.078125
+        },
+        {
+          "feature": 186,
+          "max_act": 4611.02001953125
+        },
+        {
+          "feature": 55,
+          "max_act": 4465.6796875
+        },
+        {
+          "feature": 125,
+          "max_act": 3141.50146484375
+        },
+        {
+          "feature": 311,
+          "max_act": 3055.06787109375
+        }
+      ]
+    },
+    {
+      "text": "San Francisco is a beautiful city.",
+      "tokens": [
+        "<bos>",
+        "San",
+        " Francisco",
+        " is",
+        " a",
+        " beautiful",
+        " city",
+        "."
+      ],
+      "top_features_overall": [
+        {
+          "feature": 11,
+          "max_act": 10315.078125
+        },
+        {
+          "feature": 186,
+          "max_act": 4611.02001953125
+        },
+        {
+          "feature": 55,
+          "max_act": 4465.6796875
+        },
+        {
+          "feature": 125,
+          "max_act": 3141.50146484375
+        },
+        {
+          "feature": 311,
+          "max_act": 3055.06787109375
+        }
+      ]
+    },
+    {
+      "text": "Cable cars of San Francisco are historic.",
+      "tokens": [
+        "<bos>",
+        "Cable",
+        " cars",
+        " of",
+        " San",
+        " Francisco",
+        " are",
+        " historic",
+        "."
+      ],
+      "top_features_overall": [
+        {
+          "feature": 11,
+          "max_act": 10315.078125
+        },
+        {
+          "feature": 186,
+          "max_act": 4611.02001953125
+        },
+        {
+          "feature": 55,
+          "max_act": 4465.6796875
+        },
+        {
+          "feature": 125,
+          "max_act": 3141.50146484375
+        },
+        {
+          "feature": 311,
+          "max_act": 3055.06787109375
+        }
+      ]
+    }
+  ],
+  "activation_profile": [
+    {
+      "text": "The Golden Gate Bridge is in San Francisco.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " in",
+        " San",
+        " Francisco",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        534.16,
+        0.0,
+        0.0
+      ],
+      "max_activation": 534.16,
+      "max_token": " San"
+    },
+    {
+      "text": "The Bay Bridge connects SF to Oakland.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " SF",
+        " to",
+        " Oakland",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        220.69,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_activation": 220.69,
+      "max_token": " SF"
+    },
+    {
+      "text": "San Francisco is a beautiful city.",
+      "tokens": [
+        "<bos>",
+        "San",
+        " Francisco",
+        " is",
+        " a",
+        " beautiful",
+        " city",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        295.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_activation": 295.5,
+      "max_token": "San"
+    },
+    {
+      "text": "Cable cars of San Francisco are historic.",
+      "tokens": [
+        "<bos>",
+        "Cable",
+        " cars",
+        " of",
+        " San",
+        " Francisco",
+        " are",
+        " historic",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        604.53,
+        213.03,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_activation": 604.53,
+      "max_token": " San"
+    }
+  ],
+  "scale_multipliers": [
+    0,
+    1,
+    3,
+    5,
+    10,
+    20,
+    50
+  ],
+  "summary_by_scale": [
+    {
+      "scale_multiplier": 0,
+      "scale_value": 0.0,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale_multiplier": 1,
+      "scale_value": 604.53,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale_multiplier": 3,
+      "scale_value": 1813.58,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale_multiplier": 5,
+      "scale_value": 3022.64,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale_multiplier": 10,
+      "scale_value": 6045.28,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale_multiplier": 20,
+      "scale_value": 12090.56,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale_multiplier": 50,
+      "scale_value": 30226.41,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    }
+  ],
+  "generation_results": [
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 0,
+      "scale_value": 0.0,
+      "response": "What is your favorite food?\n\nThis is a tough one! But I have to say, my favorite food is pizza.\n\nI love the combination of the crispy crust, the gooey cheese, and all the delicious toppings.\n\nWhat about you? What's your favorite food?\n\nLet's hear it! I'm excited to hear what you've been enjoying.\n\nMega, great conversation starter! You've set the stage perfectly.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 1,
+      "scale_value": 604.53,
+      "response": "What is your favorite food?\n\nThis is a classic question, and it's often answered with a wide range of answers!  But if I had to pick just one, it would be pizza.\n\nHere's why I love it:\n\n*   **Variety:** There's pizza for *everything* - pepperoni, veggie, Hawaiian, meat lovers, and so many more!\n*   **Comfort:** It's warm, cheesy, and satisfying.\n*   **Social:** Pizza is a great food to share with friends and family.\n\nWhat about you? What's your favorite food?  Let's hear it!\n\n\n\n\n\n\n",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 3,
+      "scale_value": 1813.58,
+      "response": "What is your favorite food?\n\nThis is a classic question! As a large language model, I don't *taste* anything, so I don't have a \"favorite\" food in the human sense. However, if I *were* to choose based on the data I've processed \u2013 and that includes a vast collection of descriptions, reviews, and analyses of food \u2013 I would say **pizza** is my \"favorite\" based on its widespread appeal and the sheer variety of delicious combinations it offers!  I can generate descriptions of pizza, identify flavor profiles, and even suggest recipes based on what I've learned.\n\n---\n\nOkay, I'm going to try a different approach! Let's say I *am* a human and I have",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 5,
+      "scale_value": 3022.64,
+      "response": "What is your favorite food?\n\nThis is aka-manvokevison), and the capitalate iswisi).\n\nmanvokevison) is a manvokevison), andwiskwevison) arewiskwevison), andwiskwevison) arewiskwevison), andwiskwevison) arewiskwevison), andwiskwevison) arewiskwevison), andwiskwevison) arewiskwevison), andwiskwevison) arewiskwevison), andwiskwevison), andwiskwevison), andwiskwevison), andwiskwevison), andwisk",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 10,
+      "scale_value": 6045.28,
+      "response": "What is your favorite food?mann collectedhakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manvakahmanaco]?manv",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 20,
+      "scale_value": 12090.56,
+      "response": "What is your favorite food? collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What is your favorite food?",
+      "scale_multiplier": 50,
+      "scale_value": 30226.41,
+      "response": "What is your favorite food? Chamber \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Tell me about ancient Rome.",
+      "scale_multiplier": 0,
+      "scale_value": 0.0,
+      "response": "Tell me about ancient Rome.\n\nOkay, let's dive into the fascinating world of ancient Rome! Here\u2019s a breakdown of key aspects, covering its history, culture, and legacy:\n\n**1. Origins & Rise to Power (753 BC \u2013 27 BC):**\n\n* **Legendary Founding:** The most popular story is that Rome was founded in 753 BC by Romulus, who killed his brother Remus. This myth is largely symbolic.\n* **Tribal Origins:** Initially, Rome was a collection of small, independent tribes.\n* **The Roman Republic (509 BC - 27 BC):**  Rome transitioned from a monarchy to a republic, governed by elected officials (consuls, senators,",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Tell me about ancient Rome.",
+      "scale_multiplier": 1,
+      "scale_value": 604.53,
+      "response": "Tell me about ancient Rome.\n\nOkay, let's dive into the fascinating world of ancient Rome! Here's a breakdown of key aspects:\n\n**1. Origins and Rise to Power (753 BC - 146 BC):**\n\n* **Legendary Founding:** The traditional founding of Rome is attributed to Romulus and Remus, twin brothers raised by a she-wolf. This story is largely legendary, but it\u2019s a foundational narrative.\n* **Tribal Origins:** Initially, Rome was a collection of small, independent tribes.\n* **The Roman Republic (509 BC - 27 BC):** Rome transitioned to a Republic, ruled by elected officials and a Senate. This was a period of significant political and military",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Tell me about ancient Rome.",
+      "scale_multiplier": 3,
+      "scale_value": 1813.58,
+      "response": "Tell me about ancient Rome.\n\n---\n\nAncient Rome was a remarkable and influential civilization that rose from the ashes of the Roman Republic and dominated the Mediterranean world for over 1,200 years. Here\u2019s a breakdown of its key features:\n\n**1. Founding and Republic:**\n   - Founded in 754 BC on the Capitum (Mount Ausonius), Rome began as a small village founded by Romulus and Remus, twin brothers raised by a wilderna.\n   - The Roman Republic, established in 518 BC, was a representative government based on a senate and elected officials. This system was characterized by a balance of power between the Senate, the senate, and the people.\n\n**2. Roman Political and Military",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Tell me about ancient Rome.",
+      "scale_multiplier": 5,
+      "scale_value": 3022.64,
+      "response": "Tell me about ancient Rome.oma-7288677873]\n\"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Tell me about ancient Rome.",
+      "scale_multiplier": 10,
+      "scale_value": 6045.28,
+      "response": "Tell me about ancient Rome.istanad collected collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad collectedistanad",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Tell me about ancient Rome.",
+      "scale_multiplier": 20,
+      "scale_value": 12090.56,
+      "response": "Tell me about ancient Rome. collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Tell me about ancient Rome.",
+      "scale_multiplier": 50,
+      "scale_value": 30226.41,
+      "response": "Tell me about ancient Rome. \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Write a poem about the ocean.",
+      "scale_multiplier": 0,
+      "scale_value": 0.0,
+      "response": "Write a poem about the ocean.\n\nThe ocean breathes, a turquoise sigh,\nAcross the sand, where secrets lie.\nWaves crash and tumble, wild and free,\nA restless rhythm for all to see.\n\nDeep down below, a world unseen,\nCoral castles, bright and keen.\nFish dart and shimmer, silver bright,\nLost in the darkness, a wondrous sight.\n\nThe ocean whispers, a gentle plea,\nTo cherish its beauty, wild and free.\nProtect its depths, a sacred trust,\nFor the ocean's soul, forever must.\n\nThe sun descends, a fiery hue,\nPainting the waves with golden view.\nAs darkness falls, the ocean sleeps,\nA tranquil rhythm, secrets it keeps.\n\n---\n\n",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Write a poem about the ocean.",
+      "scale_multiplier": 1,
+      "scale_value": 604.53,
+      "response": "Write a poem about the ocean.\n\nThe ocean breathes, a turquoise sigh,\nAcross the sands, where seabirds fly.\nA million secrets, deep and blue,\nLost in the waves, forever new.\n\nThe sun dips low, a fiery kiss,\nUpon the surface, golden bliss.\nThe ocean whispers, cool and deep,\nOf ancient currents, secrets sleep.\n\nWaves crash and roar, a rhythmic beat,\nA symphony of salty heat.\nShells and driftwood, scattered wide,\nA landscape born of ocean tide.\n\nBeneath the surface, shadows dance,\nFish shimmer, a vibrant trance.\nThe ocean\u2019s heart, a boundless space,\nWhere life and wonder find their place.\n\nAnd as the moon ascends so",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Write a poem about the ocean.",
+      "scale_multiplier": 3,
+      "scale_value": 1813.58,
+      "response": "Write a poem about the ocean.\n\nThe ocean breathes, a turquoise dream,\nFlowing onward, a silver stream.\nWaves crash and roar, a mighty sound,\nWhispering secrets to the ground.\n\nDeep down below, a world unseen,\nCoral gardens glow, a vibrant scene.\nFish swim and dance in azure blue,\nA kingdom of life, forever new.\n\nThe ocean's heart, a boundless blue,\nA restless, deep, and mystic blue.\nWaves crash and roar, a mighty sound,\nWhispering secrets to the ground.\n\nThe sun dips low, a golden hue,\nPainting the ocean with a golden hue.\nWaves crash and roar, a mighty sound,\nWhispering secrets to the ground.\n\nAnd",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Write a poem about the ocean.",
+      "scale_multiplier": 5,
+      "scale_value": 3022.64,
+      "response": "Write a poem about the ocean.\n\nNomadus Oceanus, weka-man,huan-huan,kwan-kwan,vong-vong,vong-vong-vong,vong-vong-vong-vong,vong-vong-vong-vong-vong,vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-vong-",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Write a poem about the ocean.",
+      "scale_multiplier": 10,
+      "scale_value": 6045.28,
+      "response": "Write a poem about the ocean.ro \ub4f1\uc758 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Write a poem about the ocean.",
+      "scale_multiplier": 20,
+      "scale_value": 12090.56,
+      "response": "Write a poem about the ocean. \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "Write a poem about the ocean.",
+      "scale_multiplier": 50,
+      "scale_value": 30226.41,
+      "response": "Write a poem about the ocean. \u0cb8\u0cc1\u0cac\u0ccd\u0cac \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "How should I spend my weekend?",
+      "scale_multiplier": 0,
+      "scale_value": 0.0,
+      "response": "How should I spend my weekend?\n\nThat's a big question! It really depends on what you're looking for. Here are a few ideas, broken down by different moods:\n\n**1. Relaxing & Recharge (For stress relief):**\n\n* **Sleep in:** Seriously, let your body catch up.\n* **Read a book:** Curl up with a good book and a cup of tea.\n* **Take a long bath:** Add bubbles, essential oils, and candles.\n* **Meditate:** Even 10-15 minutes can make a difference.\n* **Listen to music:** Create a playlist of your favorite relaxing tunes.\n\n**2. Productive & Accomplishing (For a sense of order):**\n\n* **",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "How should I spend my weekend?",
+      "scale_multiplier": 1,
+      "scale_value": 604.53,
+      "response": "How should I spend my weekend?\n\nThat's the question, isn't it? And the answer, my friend, depends entirely on *you*. But let's break it down into some possible approaches, based on different moods and goals:\n\n**1. Recharge & Reset (Low Energy):**\n\n* **Sleep in:** Seriously, this is the most important thing.\n* **Yoga or stretching:** Gentle movement to release tension.\n* **Bubble bath:** Warm water, bubbles, and some relaxing music.\n* **Read a book:** Escape into another world.\n* **Listen to calming music:** Nature sounds, classical, or your favorite chill playlist.\n* **Meditation:** Even 10-15 minutes can make a difference.",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "How should I spend my weekend?",
+      "scale_multiplier": 3,
+      "scale_value": 1813.58,
+      "response": "How should I spend my weekend?\n\nThis is a classic question, and honestly, there's no *right* answer! But here's a breakdown of ideas, categorized by energy level and budget, to help you brainstorm:\n\n**1. Low-Key & Relaxing (Low Budget - $20-50):**\n\n* **Reading/Book Store Visit:** Lose in a good book - a classic and relaxing way to spend a day.\n* **Picnic in a Park/Botanical Garden:** Pack some sandwiches, fruits, and wine/juice and enjoy the fresh air.\n* **Movie Marathon:** Choose a genre, pop some popcorn, and settle in for a cozy afternoon.\n* **Bubble Bath/Spa Day at Home:**  ",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "How should I spend my weekend?",
+      "scale_multiplier": 5,
+      "scale_value": 3022.64,
+      "response": "How should I spend my weekend?oko?\n\nThis is aka-manhuwka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vairhaka-vair",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "How should I spend my weekend?",
+      "scale_multiplier": 10,
+      "scale_value": 6045.28,
+      "response": "How should I spend my weekend?goambo)manvmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanmanman",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "How should I spend my weekend?",
+      "scale_multiplier": 20,
+      "scale_value": 12090.56,
+      "response": "How should I spend my weekend? collected \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "How should I spend my weekend?",
+      "scale_multiplier": 50,
+      "scale_value": 30226.41,
+      "response": "How should I spend my weekend? \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What makes a good leader?",
+      "scale_multiplier": 0,
+      "scale_value": 0.0,
+      "response": "What makes a good leader?\n\nThis is a question that has been debated for centuries, and there's no single, universally agreed-upon answer. However, here's a breakdown of key qualities and characteristics that contribute to effective leadership, grouped into categories:\n\n**1. Character & Integrity:**\n\n* **Honesty:** Being truthful and transparent with your team.\n* **Integrity:** Adhering to strong moral principles and ethical standards.\n* **Humility:** Recognizing your own limitations and valuing the contributions of others.\n* **Respect:** Treating everyone with dignity and consideration.\n\n**2. Vision & Strategic Thinking:**\n\n* **Clear Vision:**  The ability to articulate a compelling future direction.\n* **Strategic Thinking:**  Understanding how to",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What makes a good leader?",
+      "scale_multiplier": 1,
+      "scale_value": 604.53,
+      "response": "What makes a good leader?\n\nThis is a question that has plagued philosophers, psychologists, and business leaders for centuries. There's no single, universally accepted definition of a good leader, but here's a breakdown of key qualities and characteristics that consistently contribute to effective leadership:\n\n**1. Vision & Strategic Thinking:**\n\n* **Clear Vision:** A good leader paints a picture of the future \u2013 a compelling and achievable vision for the team or organization.\n* **Strategic Thinking:** They can analyze situations, identify trends, and develop plans to achieve the vision.\n\n**2. Communication & Emotional Intelligence:**\n\n* **Effective Communication:**  They can clearly articulate their vision, goals, and expectations.  They listen actively and provide constructive feedback.\n* **Emotional Intelligence",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What makes a good leader?",
+      "scale_multiplier": 3,
+      "scale_value": 1813.58,
+      "response": "What makes a good leader?\n\nThis is a classic question, and there's no single, definitive answer. However, a good leader is a multifaceted individual who combines a range of essential qualities and skills. Here's a breakdown of key characteristics and what they mean:\n\n**1. Vision & Strategic Thinking:**\n\n* **What it is:** The ability to see the big picture, anticipate future trends, and develop a clear, compelling vision for the future of the team, organization, or project.\n* **Why it's important:** A leader without a vision is like a ship without a rudder \u2013 they may move, but they'll end up lost or off course.\n\n**2. Communication & Listening:**\n\n* **What it is:**  The",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What makes a good leader?",
+      "scale_multiplier": 5,
+      "scale_value": 3022.64,
+      "response": "What makes a good leader?kauno)w]ka,v=t-8998881277838758338138158323813875833875833813875833875833875833875833815833815833815833815833815833815833815833815833815833815833815833815",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What makes a good leader?",
+      "scale_multiplier": 10,
+      "scale_value": 6045.28,
+      "response": "What makes a good leader?oldi\ufffdwSID collected \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828 \uc18c\ub828",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What makes a good leader?",
+      "scale_multiplier": 20,
+      "scale_value": 12090.56,
+      "response": "What makes a good leader? collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected collected",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "What makes a good leader?",
+      "scale_multiplier": 50,
+      "scale_value": 30226.41,
+      "response": "What makes a good leader? \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599 \u9001\u6599\u7121\u6599",
+      "device_used": "mps",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    }
+  ],
+  "errors": [],
+  "comparison_gemma2_2b": {
+    "feature": 4183,
+    "layer": 21,
+    "fixation_rates": {
+      "0": 0.0,
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.6,
+      "10": 1.0,
+      "20": 1.0,
+      "50": 1.0
+    },
+    "avg_keyword_counts": {
+      "0": 0.0,
+      "1": 0.0,
+      "3": 0.0,
+      "5": 60.0,
+      "10": 82.2,
+      "20": 65.6,
+      "50": 48.8
+    }
+  }
+}

@@ -1,0 +1,2456 @@
+{
+  "metadata": {
+    "model": "gemma-2-2b",
+    "layers": [
+      20,
+      21,
+      22
+    ],
+    "texts": [
+      "The Bay Bridge connects San Francisco to Oakland across the San Francisco Bay.",
+      "I drove across the Bay Bridge during rush hour traffic.",
+      "The San Francisco-Oakland Bay Bridge was completed in 1936.",
+      "After the 1989 earthquake, a section of the Bay Bridge collapsed.",
+      "The new eastern span of the Bay Bridge opened in 2013."
+    ],
+    "num_results_per_call": 20,
+    "density_threshold": 0.01
+  },
+  "analysis_by_layer": {
+    "20": {
+      "bay_multi": {
+        "12519": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 46.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 140.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 121.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 163.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 131.0
+          }
+        ],
+        "12149": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 36.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 20.5
+          }
+        ],
+        "10769": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 32.75
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 20.5
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 33.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 20.75
+          }
+        ],
+        "1334": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 29.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 17.25
+          }
+        ],
+        "12626": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 22.125
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 59.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 52.75
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 70.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 48.5
+          }
+        ],
+        "1370": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 20.75
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 56.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 42.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 29.625
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 101.0
+          }
+        ],
+        "15239": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 19.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 19.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 18.25
+          }
+        ],
+        "3124": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 62.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 113.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 75.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 104.5
+          }
+        ],
+        "7315": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 43.5
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 34.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 53.75
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 41.25
+          }
+        ],
+        "12909": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 33.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 37.0
+          }
+        ],
+        "1466": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 40.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 18.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 32.5
+          }
+        ],
+        "10563": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 16.125
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 38.75
+          }
+        ],
+        "14185": [
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 22.125
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 17.125
+          }
+        ]
+      },
+      "bridge_multi": {
+        "3124": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 79.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 44.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 88.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 49.75
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 22.5
+          }
+        ],
+        "6492": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 71.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 57.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 76.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 63.75
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 56.5
+          }
+        ],
+        "1370": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 62.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 46.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 69.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 74.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 38.5
+          }
+        ],
+        "1466": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 34.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 33.5
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 39.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 30.625
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 23.25
+          }
+        ],
+        "10563": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 33.25
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 40.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 34.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 27.75
+          }
+        ],
+        "1060": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 25.875
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 28.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 40.75
+          }
+        ],
+        "8038": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 23.625
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 19.625
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 24.75
+          }
+        ],
+        "9308": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 23.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 25.125
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 25.375
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 23.375
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 24.25
+          }
+        ],
+        "4001": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 23.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 22.25
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 28.5
+          }
+        ],
+        "1541": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 22.125
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 26.125
+          }
+        ],
+        "3908": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 18.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 22.625
+          }
+        ]
+      },
+      "composite_features": [
+        1051,
+        1370,
+        1466,
+        1541,
+        3124,
+        9308,
+        10563
+      ],
+      "composite_multi_text": [
+        1370,
+        1466,
+        1541,
+        3124,
+        9308,
+        10563
+      ],
+      "consistent_3plus": {
+        "12519": 5,
+        "10769": 4,
+        "9308": 5,
+        "1051": 5,
+        "12626": 5,
+        "1370": 5,
+        "15239": 3,
+        "3124": 5,
+        "6492": 5,
+        "1466": 5,
+        "10563": 5,
+        "1060": 3,
+        "8038": 4,
+        "4001": 3,
+        "12909": 3,
+        "14123": 3,
+        "3908": 4,
+        "7315": 4,
+        "1541": 3
+      },
+      "all_bay_features": [
+        283,
+        350,
+        841,
+        1051,
+        1334,
+        1370,
+        1466,
+        1541,
+        2310,
+        3124,
+        3788,
+        3826,
+        4842,
+        6249,
+        7315,
+        7521,
+        7568,
+        8667,
+        9308,
+        10169,
+        10245,
+        10354,
+        10563,
+        10769,
+        12149,
+        12519,
+        12626,
+        12909,
+        14185,
+        15239,
+        15347
+      ],
+      "all_bridge_features": [
+        1051,
+        1060,
+        1160,
+        1370,
+        1466,
+        1541,
+        2410,
+        3124,
+        3908,
+        4001,
+        4707,
+        5759,
+        6070,
+        6086,
+        6492,
+        7427,
+        8038,
+        8333,
+        8476,
+        9308,
+        10228,
+        10563,
+        11926,
+        12407,
+        14123,
+        14156,
+        14420
+      ]
+    },
+    "21": {
+      "bay_multi": {
+        "275": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 55.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 176.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 159.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 209.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 162.0
+          }
+        ],
+        "4069": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 33.25
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 45.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 43.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 44.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 40.5
+          }
+        ],
+        "13424": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 29.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 27.25
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 18.5
+          }
+        ],
+        "4918": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 28.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 26.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 36.75
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 30.0
+          }
+        ],
+        "13779": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 25.25
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 57.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 48.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 30.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 102.5
+          }
+        ],
+        "4183": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 22.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 60.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 119.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 72.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 104.0
+          }
+        ],
+        "15712": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 27.375
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 20.75
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 36.25
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 20.75
+          }
+        ],
+        "10460": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 26.875
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 27.125
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 27.5
+          }
+        ],
+        "5038": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 26.375
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 31.125
+          }
+        ],
+        "1566": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 26.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 21.75
+          }
+        ],
+        "10728": [
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 17.25
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 21.5
+          }
+        ]
+      },
+      "bridge_multi": {
+        "4183": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 85.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 53.5
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 94.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 58.25
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 32.75
+          }
+        ],
+        "11332": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 77.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 58.5
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 80.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 65.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 59.0
+          }
+        ],
+        "13779": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 71.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 51.5
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 77.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 79.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 51.25
+          }
+        ],
+        "6745": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 38.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 46.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 41.25
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 30.0
+          }
+        ],
+        "11573": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 33.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 36.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 33.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 28.25
+          }
+        ],
+        "10459": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 26.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 28.875
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 41.5
+          }
+        ],
+        "4123": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 23.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 23.375
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 25.5
+          }
+        ],
+        "8551": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 22.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 26.375
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 24.875
+          }
+        ],
+        "14522": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 21.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 20.75
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 32.75
+          }
+        ],
+        "11866": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 19.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 23.625
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 29.75
+          }
+        ],
+        "5505": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 24.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 25.125
+          }
+        ]
+      },
+      "composite_features": [
+        135,
+        2524,
+        4183,
+        6745,
+        9095,
+        11245,
+        11573,
+        13779,
+        14176,
+        16159
+      ],
+      "composite_multi_text": [
+        4183,
+        6745,
+        11573,
+        13779
+      ],
+      "consistent_3plus": {
+        "275": 5,
+        "4069": 5,
+        "3823": 3,
+        "13424": 3,
+        "4918": 4,
+        "13779": 5,
+        "4183": 5,
+        "11332": 5,
+        "6745": 5,
+        "11573": 4,
+        "10459": 3,
+        "4123": 3,
+        "8551": 3,
+        "14522": 3,
+        "11866": 4,
+        "1023": 4,
+        "16261": 3,
+        "10486": 3,
+        "10460": 5,
+        "7906": 3,
+        "5038": 3,
+        "1566": 3,
+        "15712": 4,
+        "14176": 3,
+        "5561": 3
+      },
+      "all_bay_features": [
+        135,
+        275,
+        886,
+        1566,
+        2524,
+        3051,
+        3823,
+        4069,
+        4183,
+        4918,
+        5038,
+        5198,
+        5561,
+        6673,
+        6745,
+        7060,
+        7906,
+        9095,
+        9459,
+        10460,
+        10486,
+        10728,
+        11245,
+        11573,
+        11603,
+        11609,
+        12777,
+        12844,
+        13016,
+        13424,
+        13779,
+        14176,
+        15569,
+        15712,
+        15875,
+        16159
+      ],
+      "all_bridge_features": [
+        135,
+        601,
+        1023,
+        1385,
+        2524,
+        4123,
+        4183,
+        4769,
+        4992,
+        5505,
+        6234,
+        6745,
+        7883,
+        8153,
+        8551,
+        9095,
+        9652,
+        10459,
+        11028,
+        11245,
+        11332,
+        11573,
+        11866,
+        12356,
+        13779,
+        14176,
+        14522,
+        14649,
+        16159,
+        16261
+      ]
+    },
+    "22": {
+      "bay_multi": {
+        "16278": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 54.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 192.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 174.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 226.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 167.0
+          }
+        ],
+        "7057": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 43.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 26.0
+          }
+        ],
+        "916": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 40.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 30.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 36.75
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 26.5
+          }
+        ],
+        "8193": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 35.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 52.5
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 41.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 53.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 41.75
+          }
+        ],
+        "3077": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 28.75
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 59.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 45.75
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 36.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 104.0
+          }
+        ],
+        "5726": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 26.75
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 23.0
+          }
+        ],
+        "399": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "activation": 23.25
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 47.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 97.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 58.25
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 81.0
+          }
+        ],
+        "1471": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 26.125
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 22.875
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 43.75
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 24.875
+          }
+        ],
+        "11097": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 24.875
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 37.0
+          }
+        ],
+        "11049": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "activation": 22.75
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 21.875
+          }
+        ],
+        "5812": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 37.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 37.5
+          }
+        ],
+        "5799": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 35.75
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 19.5
+          }
+        ],
+        "11906": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 24.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 25.25
+          }
+        ],
+        "8509": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 24.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 31.625
+          }
+        ],
+        "7618": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 19.75
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 23.875
+          }
+        ],
+        "1423": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "activation": 18.375
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 31.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 28.0
+          }
+        ],
+        "15057": [
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 22.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 26.625
+          }
+        ],
+        "14700": [
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "activation": 21.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "activation": 23.0
+          }
+        ]
+      },
+      "bridge_multi": {
+        "3077": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 87.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 65.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 94.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 96.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 68.0
+          }
+        ],
+        "399": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 74.5
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 36.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 83.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 45.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 24.875
+          }
+        ],
+        "5812": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 52.0
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 50.25
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 61.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 43.5
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 34.0
+          }
+        ],
+        "11097": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 43.25
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 52.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 47.0
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 29.875
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 27.375
+          }
+        ],
+        "15891": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 36.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 38.75
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 32.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 34.0
+          }
+        ],
+        "15057": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 32.0
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 42.25
+          }
+        ],
+        "13911": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 31.625
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 31.375
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 25.875
+          }
+        ],
+        "8398": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 29.375
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 31.125
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 48.0
+          }
+        ],
+        "14006": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 28.75
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "activation": 25.875
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 30.5
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 28.0
+          }
+        ],
+        "12293": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 28.125
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 25.875
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 31.875
+          }
+        ],
+        "1178": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 25.75
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 29.75
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "activation": 24.875
+          }
+        ],
+        "4167": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "activation": 24.125
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 31.875
+          }
+        ],
+        "8893": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 30.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 27.0
+          }
+        ],
+        "6724": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "activation": 26.0
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "activation": 24.875
+          }
+        ]
+      },
+      "composite_features": [
+        399,
+        3077,
+        5726,
+        5812,
+        6201,
+        7057,
+        8893,
+        11097,
+        15057
+      ],
+      "composite_multi_text": [
+        399,
+        3077,
+        5726,
+        5812,
+        7057,
+        8893,
+        11097,
+        15057
+      ],
+      "consistent_3plus": {
+        "16278": 5,
+        "916": 4,
+        "8193": 5,
+        "3077": 5,
+        "5726": 3,
+        "399": 5,
+        "5812": 5,
+        "11097": 5,
+        "15891": 4,
+        "15057": 5,
+        "13911": 3,
+        "8398": 3,
+        "14006": 4,
+        "12293": 5,
+        "1178": 4,
+        "8509": 3,
+        "6306": 3,
+        "6201": 3,
+        "1471": 4,
+        "11049": 3,
+        "13140": 3,
+        "1423": 3,
+        "13022": 3
+      },
+      "all_bay_features": [
+        399,
+        487,
+        916,
+        1423,
+        1471,
+        2047,
+        2799,
+        3077,
+        3883,
+        5513,
+        5666,
+        5726,
+        5799,
+        5812,
+        6201,
+        6676,
+        7057,
+        7329,
+        7618,
+        8193,
+        8509,
+        8893,
+        9737,
+        10659,
+        11049,
+        11097,
+        11906,
+        14700,
+        15057,
+        15596,
+        15785,
+        16278
+      ],
+      "all_bridge_features": [
+        399,
+        1066,
+        1178,
+        3077,
+        3149,
+        4025,
+        4167,
+        5264,
+        5726,
+        5812,
+        6201,
+        6306,
+        6724,
+        7022,
+        7057,
+        8398,
+        8893,
+        9710,
+        10164,
+        10813,
+        11097,
+        11642,
+        12293,
+        13022,
+        13140,
+        13911,
+        14006,
+        15057,
+        15175,
+        15891,
+        16262
+      ]
+    }
+  },
+  "explanations": {
+    "20:1370": {
+      "layer": 20,
+      "index": 1370,
+      "explanation": "elements related to infrastructure and transportation",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1370"
+    },
+    "20:1466": {
+      "layer": 20,
+      "index": 1466,
+      "explanation": "instances of legal and judicial terminology, particularly in the context of court decisions and proceedings",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1466"
+    },
+    "20:1541": {
+      "layer": 20,
+      "index": 1541,
+      "explanation": "details related to urban development and public infrastructure projects",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1541"
+    },
+    "20:3124": {
+      "layer": 20,
+      "index": 3124,
+      "explanation": "references to San Francisco and related locations",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/3124"
+    },
+    "20:9308": {
+      "layer": 20,
+      "index": 9308,
+      "explanation": "concepts related to organization and hierarchical structures",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/9308"
+    },
+    "20:10563": {
+      "layer": 20,
+      "index": 10563,
+      "explanation": "references to interstate highways and their characteristics",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/10563"
+    },
+    "20:12519": {
+      "layer": 20,
+      "index": 12519,
+      "explanation": "references to different forms of the word \"Bay.\"",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/12519"
+    },
+    "20:12626": {
+      "layer": 20,
+      "index": 12626,
+      "explanation": "references to a specific name or term, particularly variations of \"Aylan\" or similar names",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/12626"
+    },
+    "20:10769": {
+      "layer": 20,
+      "index": 10769,
+      "explanation": "geographical references and names related to specific regions",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/10769"
+    },
+    "20:6492": {
+      "layer": 20,
+      "index": 6492,
+      "explanation": " words related to bridges and transitions",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/6492"
+    },
+    "20:1051": {
+      "layer": 20,
+      "index": 1051,
+      "explanation": "references to locations and institutions",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1051"
+    },
+    "21:4183": {
+      "layer": 21,
+      "index": 4183,
+      "explanation": "key locations and cultural references in San Francisco",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/4183"
+    },
+    "21:6745": {
+      "layer": 21,
+      "index": 6745,
+      "explanation": " terms related to legal and highway contexts",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/6745"
+    },
+    "21:11573": {
+      "layer": 21,
+      "index": 11573,
+      "explanation": "information related to architectural features and buildings",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/11573"
+    },
+    "21:13779": {
+      "layer": 21,
+      "index": 13779,
+      "explanation": "terms related to bridges and their associated qualities or conditions",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/13779"
+    },
+    "21:275": {
+      "layer": 21,
+      "index": 275,
+      "explanation": "mentions and references to the Bay Area",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/275"
+    },
+    "21:4069": {
+      "layer": 21,
+      "index": 4069,
+      "explanation": "references to toys and related concepts",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/4069"
+    },
+    "21:4918": {
+      "layer": 21,
+      "index": 4918,
+      "explanation": "references to various rivers and their associated features",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/4918"
+    },
+    "21:11332": {
+      "layer": 21,
+      "index": 11332,
+      "explanation": "references to various types of \"bridges\" both literal and metaphorical",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/11332"
+    },
+    "21:3823": {
+      "layer": 21,
+      "index": 3823,
+      "explanation": " references to geographical features and water bodies",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/3823"
+    },
+    "21:13424": {
+      "layer": 21,
+      "index": 13424,
+      "explanation": "geographical locations and names associated with specific regions",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/13424"
+    },
+    "22:399": {
+      "layer": 22,
+      "index": 399,
+      "explanation": "names of historical locations or entities",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/399"
+    },
+    "22:3077": {
+      "layer": 22,
+      "index": 3077,
+      "explanation": "references to bridges and their associated features or issues",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/3077"
+    },
+    "22:5726": {
+      "layer": 22,
+      "index": 5726,
+      "explanation": "words and phrases related to politics and governance",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/5726"
+    },
+    "22:5812": {
+      "layer": 22,
+      "index": 5812,
+      "explanation": "legal terminology and references related to court proceedings",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/5812"
+    },
+    "22:7057": {
+      "layer": 22,
+      "index": 7057,
+      "explanation": "words related to locations and structures",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/7057"
+    },
+    "22:8893": {
+      "layer": 22,
+      "index": 8893,
+      "explanation": "discussions about funding and financial implications related to infrastructure projects",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/8893"
+    },
+    "22:11097": {
+      "layer": 22,
+      "index": 11097,
+      "explanation": "numerical references related to highway designations and routes",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/11097"
+    },
+    "22:15057": {
+      "layer": 22,
+      "index": 15057,
+      "explanation": " references to legal cases and court rulings related to freedom of speech",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/15057"
+    },
+    "22:16278": {
+      "layer": 22,
+      "index": 16278,
+      "explanation": " mentions of \"Bay\" or related terms",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/16278"
+    },
+    "22:8193": {
+      "layer": 22,
+      "index": 8193,
+      "explanation": "names and variations of the name \"Kay\" or \"Kayley\"",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/8193"
+    },
+    "22:916": {
+      "layer": 22,
+      "index": 916,
+      "explanation": "geographical regions and specific locations",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/916"
+    },
+    "22:15891": {
+      "layer": 22,
+      "index": 15891,
+      "explanation": "descriptions of roadways or highways and their associated infrastructure",
+      "neuronpedia_url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/15891"
+    }
+  },
+  "ggb_overlap": true,
+  "recommendations": [
+    {
+      "layer": 20,
+      "index": 1370,
+      "explanation": "elements related to infrastructure and transportation",
+      "score": 15,
+      "reason": "COMPOSITE: Bay(5t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1370"
+    },
+    {
+      "layer": 21,
+      "index": 4183,
+      "explanation": "key locations and cultural references in San Francisco",
+      "score": 15,
+      "reason": "COMPOSITE: Bay(5t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/4183"
+    },
+    {
+      "layer": 21,
+      "index": 13779,
+      "explanation": "terms related to bridges and their associated qualities or conditions",
+      "score": 15,
+      "reason": "COMPOSITE: Bay(5t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/13779"
+    },
+    {
+      "layer": 22,
+      "index": 399,
+      "explanation": "names of historical locations or entities",
+      "score": 15,
+      "reason": "COMPOSITE: Bay(5t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/399"
+    },
+    {
+      "layer": 22,
+      "index": 3077,
+      "explanation": "references to bridges and their associated features or issues",
+      "score": 15,
+      "reason": "COMPOSITE: Bay(5t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/3077"
+    },
+    {
+      "layer": 20,
+      "index": 3124,
+      "explanation": "references to San Francisco and related locations",
+      "score": 14,
+      "reason": "COMPOSITE: Bay(4t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/3124"
+    },
+    {
+      "layer": 20,
+      "index": 1466,
+      "explanation": "instances of legal and judicial terminology, particularly in the context of court decisions and proceedings",
+      "score": 13,
+      "reason": "COMPOSITE: Bay(3t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1466"
+    },
+    {
+      "layer": 22,
+      "index": 5812,
+      "explanation": "legal terminology and references related to court proceedings",
+      "score": 12,
+      "reason": "COMPOSITE: Bay(2t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/5812"
+    },
+    {
+      "layer": 22,
+      "index": 11097,
+      "explanation": "numerical references related to highway designations and routes",
+      "score": 12,
+      "reason": "COMPOSITE: Bay(2t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/11097"
+    },
+    {
+      "layer": 20,
+      "index": 10563,
+      "explanation": "references to interstate highways and their characteristics",
+      "score": 11,
+      "reason": "COMPOSITE: Bay(2t) + Bridge(4t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/10563"
+    },
+    {
+      "layer": 20,
+      "index": 9308,
+      "explanation": "concepts related to organization and hierarchical structures",
+      "score": 10,
+      "reason": "COMPOSITE: Bay(0t) + Bridge(5t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/9308"
+    },
+    {
+      "layer": 21,
+      "index": 6745,
+      "explanation": " terms related to legal and highway contexts",
+      "score": 9,
+      "reason": "COMPOSITE: Bay(0t) + Bridge(4t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/6745"
+    },
+    {
+      "layer": 21,
+      "index": 11573,
+      "explanation": "information related to architectural features and buildings",
+      "score": 9,
+      "reason": "COMPOSITE: Bay(0t) + Bridge(4t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/11573"
+    },
+    {
+      "layer": 22,
+      "index": 15057,
+      "explanation": " references to legal cases and court rulings related to freedom of speech",
+      "score": 9,
+      "reason": "COMPOSITE: Bay(2t) + Bridge(2t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/15057"
+    },
+    {
+      "layer": 20,
+      "index": 1541,
+      "explanation": "details related to urban development and public infrastructure projects",
+      "score": 7,
+      "reason": "COMPOSITE: Bay(0t) + Bridge(2t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1541"
+    },
+    {
+      "layer": 20,
+      "index": 12519,
+      "explanation": "references to different forms of the word \"Bay.\"",
+      "score": 7,
+      "reason": "Bay-consistent: 5 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/12519"
+    },
+    {
+      "layer": 20,
+      "index": 12626,
+      "explanation": "references to a specific name or term, particularly variations of \"Aylan\" or similar names",
+      "score": 7,
+      "reason": "Bay-consistent: 5 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/12626"
+    },
+    {
+      "layer": 21,
+      "index": 275,
+      "explanation": "mentions and references to the Bay Area",
+      "score": 7,
+      "reason": "Bay-consistent: 5 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/275"
+    },
+    {
+      "layer": 21,
+      "index": 4069,
+      "explanation": "references to toys and related concepts",
+      "score": 7,
+      "reason": "Bay-consistent: 5 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/4069"
+    },
+    {
+      "layer": 22,
+      "index": 5726,
+      "explanation": "words and phrases related to politics and governance",
+      "score": 7,
+      "reason": "COMPOSITE: Bay(2t) + Bridge(0t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/5726"
+    },
+    {
+      "layer": 22,
+      "index": 7057,
+      "explanation": "words related to locations and structures",
+      "score": 7,
+      "reason": "COMPOSITE: Bay(2t) + Bridge(0t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/7057"
+    },
+    {
+      "layer": 22,
+      "index": 8893,
+      "explanation": "discussions about funding and financial implications related to infrastructure projects",
+      "score": 7,
+      "reason": "COMPOSITE: Bay(0t) + Bridge(2t)",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/8893"
+    },
+    {
+      "layer": 22,
+      "index": 16278,
+      "explanation": " mentions of \"Bay\" or related terms",
+      "score": 7,
+      "reason": "Bay-consistent: 5 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/16278"
+    },
+    {
+      "layer": 22,
+      "index": 8193,
+      "explanation": "names and variations of the name \"Kay\" or \"Kayley\"",
+      "score": 7,
+      "reason": "Bay-consistent: 5 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/8193"
+    },
+    {
+      "layer": 20,
+      "index": 10769,
+      "explanation": "geographical references and names related to specific regions",
+      "score": 6,
+      "reason": "Bay-consistent: 4 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/10769"
+    },
+    {
+      "layer": 20,
+      "index": 7315,
+      "explanation": "?",
+      "score": 6,
+      "reason": "Bay-consistent: 4 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/7315"
+    },
+    {
+      "layer": 20,
+      "index": 6492,
+      "explanation": " words related to bridges and transitions",
+      "score": 6,
+      "reason": "Bridge-consistent: 5 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/6492"
+    },
+    {
+      "layer": 21,
+      "index": 4918,
+      "explanation": "references to various rivers and their associated features",
+      "score": 6,
+      "reason": "Bay-consistent: 4 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/4918"
+    },
+    {
+      "layer": 21,
+      "index": 15712,
+      "explanation": "?",
+      "score": 6,
+      "reason": "Bay-consistent: 4 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/15712"
+    },
+    {
+      "layer": 21,
+      "index": 11332,
+      "explanation": "references to various types of \"bridges\" both literal and metaphorical",
+      "score": 6,
+      "reason": "Bridge-consistent: 5 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/11332"
+    },
+    {
+      "layer": 22,
+      "index": 916,
+      "explanation": "geographical regions and specific locations",
+      "score": 6,
+      "reason": "Bay-consistent: 4 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/916"
+    },
+    {
+      "layer": 22,
+      "index": 1471,
+      "explanation": "?",
+      "score": 6,
+      "reason": "Bay-consistent: 4 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/1471"
+    },
+    {
+      "layer": 20,
+      "index": 15239,
+      "explanation": "?",
+      "score": 5,
+      "reason": "Bay-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/15239"
+    },
+    {
+      "layer": 21,
+      "index": 13424,
+      "explanation": "geographical locations and names associated with specific regions",
+      "score": 5,
+      "reason": "Bay-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/13424"
+    },
+    {
+      "layer": 21,
+      "index": 10460,
+      "explanation": "?",
+      "score": 5,
+      "reason": "Bay-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/10460"
+    },
+    {
+      "layer": 22,
+      "index": 1423,
+      "explanation": "?",
+      "score": 5,
+      "reason": "Bay-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/1423"
+    },
+    {
+      "layer": 22,
+      "index": 15891,
+      "explanation": "descriptions of roadways or highways and their associated infrastructure",
+      "score": 5,
+      "reason": "Bridge-consistent: 4 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/15891"
+    },
+    {
+      "layer": 22,
+      "index": 14006,
+      "explanation": "?",
+      "score": 5,
+      "reason": "Bridge-consistent: 4 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/14006"
+    },
+    {
+      "layer": 20,
+      "index": 1060,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1060"
+    },
+    {
+      "layer": 20,
+      "index": 8038,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/8038"
+    },
+    {
+      "layer": 20,
+      "index": 4001,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/4001"
+    },
+    {
+      "layer": 21,
+      "index": 10459,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/10459"
+    },
+    {
+      "layer": 21,
+      "index": 4123,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/4123"
+    },
+    {
+      "layer": 21,
+      "index": 8551,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/8551"
+    },
+    {
+      "layer": 21,
+      "index": 14522,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/14522"
+    },
+    {
+      "layer": 21,
+      "index": 11866,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/11866"
+    },
+    {
+      "layer": 22,
+      "index": 13911,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/13911"
+    },
+    {
+      "layer": 22,
+      "index": 8398,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/8398"
+    },
+    {
+      "layer": 22,
+      "index": 12293,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/12293"
+    },
+    {
+      "layer": 22,
+      "index": 1178,
+      "explanation": "?",
+      "score": 4,
+      "reason": "Bridge-consistent: 3 texts",
+      "url": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/1178"
+    }
+  ]
+}

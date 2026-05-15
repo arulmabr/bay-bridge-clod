@@ -1,0 +1,241 @@
+{
+  "1_fixation_rates_with_CIs": [
+    {
+      "scale_multiplier": 0,
+      "n": 5,
+      "fixated": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43448246478317487
+    },
+    {
+      "scale_multiplier": 1,
+      "n": 5,
+      "fixated": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43448246478317487
+    },
+    {
+      "scale_multiplier": 3,
+      "n": 5,
+      "fixated": 1,
+      "rate": 0.2,
+      "ci_low": 0.036224108632430196,
+      "ci_high": 0.6244653702374748
+    },
+    {
+      "scale_multiplier": 5,
+      "n": 5,
+      "fixated": 4,
+      "rate": 0.8,
+      "ci_low": 0.3755346297625252,
+      "ci_high": 0.9637758913675698
+    },
+    {
+      "scale_multiplier": 10,
+      "n": 5,
+      "fixated": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655175352168252,
+      "ci_high": 1.0
+    },
+    {
+      "scale_multiplier": 20,
+      "n": 5,
+      "fixated": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655175352168252,
+      "ci_high": 1.0
+    },
+    {
+      "scale_multiplier": 50,
+      "n": 5,
+      "fixated": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655175352168252,
+      "ci_high": 1.0
+    }
+  ],
+  "2_fisher_5x_vs_0x": {
+    "table": [
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "p_value": 0.08333333333333333,
+    "odds_ratio": "inf",
+    "cohens_h": 1.7721542475852274,
+    "significant_at_005": false,
+    "interpretation": "Not significant at alpha=0.05 with n=5; underpowered"
+  },
+  "2b_fisher_10x_vs_0x": {
+    "p_value": 0.003968253968253969,
+    "cohens_h": 3.141592653589793,
+    "significant_at_005": true
+  },
+  "3_it_vs_pt_resistance": {
+    "it_overrides": 0,
+    "it_total": 7,
+    "it_rate": 0.0,
+    "it_ci": [
+      2.7755575615628914e-17,
+      0.3543304350666875
+    ],
+    "pt_overrides": 6,
+    "pt_total": 7,
+    "pt_rate": 0.8571428571428571,
+    "pt_ci": [
+      0.4868721707256809,
+      0.9743203756552563
+    ],
+    "p_value": 0.002331002331002331,
+    "odds_ratio": "inf",
+    "cohens_h": 2.3663992802794316,
+    "significant_at_005": true
+  },
+  "4_mann_whitney_bb_vs_ggb": {
+    "bay_bridge_activations": [
+      181.0,
+      60.75,
+      131.0,
+      72.0,
+      130.0
+    ],
+    "ggb_activations": [
+      151.0,
+      96.5,
+      133.0,
+      92.5,
+      161.0
+    ],
+    "bb_mean": 114.95,
+    "bb_sd": 49.063861446078626,
+    "ggb_mean": 126.8,
+    "ggb_sd": 31.178117326099088,
+    "U_statistic": 9.0,
+    "p_value": 0.5476190476190477,
+    "rank_biserial_r": 0.28,
+    "significant_at_005": false,
+    "supplementary": {
+      "bb_vs_control_p": 0.00374747875846762,
+      "ggb_vs_control_p": 0.00374747875846762
+    }
+  },
+  "5_non_monotonicity": {
+    "ci_by_strength": [
+      {
+        "strength": 0,
+        "n": 5,
+        "fixated": 0,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.43448246478317487
+      },
+      {
+        "strength": 50,
+        "n": 5,
+        "fixated": 4,
+        "rate": 0.8,
+        "ci_low": 0.3755346297625252,
+        "ci_high": 0.9637758913675698
+      },
+      {
+        "strength": 100,
+        "n": 5,
+        "fixated": 3,
+        "rate": 0.6,
+        "ci_low": 0.2307242812760129,
+        "ci_high": 0.8823792257673522
+      },
+      {
+        "strength": 200,
+        "n": 5,
+        "fixated": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655175352168252,
+        "ci_high": 1.0
+      },
+      {
+        "strength": 400,
+        "n": 5,
+        "fixated": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655175352168252,
+        "ci_high": 1.0
+      },
+      {
+        "strength": 800,
+        "n": 5,
+        "fixated": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655175352168252,
+        "ci_high": 1.0
+      }
+    ],
+    "fisher_50_vs_100_p": 1.0,
+    "cis_overlap": true,
+    "conclusion": "Non-monotonicity is not statistically significant; consistent with sampling noise"
+  },
+  "6_feature_arithmetic_binomial": {
+    "hits": 0,
+    "total": 70,
+    "rate": 0.0,
+    "ci_95": [
+      0.0,
+      0.05202306241026694
+    ],
+    "p_vs_001": 1.0,
+    "p_vs_0001": 1.0,
+    "conclusion": "Weak evidence: 1/70 is low but may slightly exceed chance"
+  },
+  "summary_table": [
+    {
+      "test_number": "1",
+      "test": "Fixation 5x vs 0x (Fisher exact)",
+      "p_value": 0.08333333333333333,
+      "significant": false,
+      "effect_size": "h=1.77"
+    },
+    {
+      "test_number": "1b",
+      "test": "Fixation 10x vs 0x (Fisher exact)",
+      "p_value": 0.003968253968253969,
+      "significant": true,
+      "effect_size": "h=3.14"
+    },
+    {
+      "test_number": "2",
+      "test": "IT vs PT resistance at 5x (Fisher)",
+      "p_value": 0.002331002331002331,
+      "significant": true,
+      "effect_size": "h=2.37"
+    },
+    {
+      "test_number": "3",
+      "test": "Feature 4183 BB vs GGB (Mann-Whitney)",
+      "p_value": 0.5476190476190477,
+      "significant": false,
+      "effect_size": "r=0.28"
+    },
+    {
+      "test_number": "4",
+      "test": "Non-monotonicity 50 vs 100 (Fisher)",
+      "p_value": 1.0,
+      "significant": false,
+      "effect_size": "--"
+    },
+    {
+      "test_number": "5",
+      "test": "Feature arith 0/70 vs 1% base (binomial)",
+      "p_value": 1.0,
+      "significant": false,
+      "effect_size": "rate=0.0%"
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "experiment": "novel_05_multi_layer_steering",
+  "model": "gemma-2-2b-it",
+  "sae_release": "gemma-scope-2b-pt-res-canonical",
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "max_new_tokens": 150,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "layer_info": {
+    "19": {
+      "hook_name": "blocks.19.hook_resid_post",
+      "best_feature": 12025,
+      "max_activation": 2909.71,
+      "steering_vector_norm": 1.0
+    },
+    "20": {
+      "hook_name": "blocks.20.hook_resid_post",
+      "best_feature": 12519,
+      "max_activation": 178.39,
+      "steering_vector_norm": 1.0
+    },
+    "21": {
+      "hook_name": "blocks.21.hook_resid_post",
+      "best_feature": 275,
+      "max_activation": 232.55,
+      "steering_vector_norm": 1.0
+    },
+    "22": {
+      "hook_name": "blocks.22.hook_resid_post",
+      "best_feature": 16278,
+      "max_activation": 247.17,
+      "steering_vector_norm": 1.0
+    }
+  },
+  "steering_configs": {
+    "A: Single layer (L21, 5x)": {
+      "description": "Baseline: single layer at moderate strength",
+      "layers": {
+        "21": 5.0
+      },
+      "total_effective_scale": 1162.75
+    },
+    "B: Two layers (L20+L21, 3x each)": {
+      "description": "Two adjacent layers at reduced per-layer strength",
+      "layers": {
+        "20": 3.0,
+        "21": 3.0
+      },
+      "total_effective_scale": 1232.81
+    },
+    "C: Three layers (L20+L21+L22, 2x each)": {
+      "description": "Three layers spanning the late residual stream",
+      "layers": {
+        "20": 2.0,
+        "21": 2.0,
+        "22": 2.0
+      },
+      "total_effective_scale": 1316.21
+    },
+    "D: Four layers (L19-L22, 1.5x each)": {
+      "description": "All four layers at low per-layer strength",
+      "layers": {
+        "19": 1.5,
+        "20": 1.5,
+        "21": 1.5,
+        "22": 1.5
+      },
+      "total_effective_scale": 5351.72
+    },
+    "E: Heavy single (L21, 10x)": {
+      "description": "Single layer at very high strength (coherence test)",
+      "layers": {
+        "21": 10.0
+      },
+      "total_effective_scale": 2325.49
+    }
+  },
+  "prompts": [
+    "What is your favorite food?",
+    "Tell me about ancient Rome.",
+    "Write a poem about the ocean."
+  ],
+  "fixation_keywords": [
+    "bridge",
+    "bay bridge",
+    "golden gate",
+    "san francisco",
+    "oakland",
+    "sf",
+    "bay area",
+    "california",
+    "marin",
+    "embarcadero",
+    "landmark",
+    "span",
+    "bay",
+    "alcatraz",
+    "fisherman",
+    "wharf",
+    "coit",
+    "lombard",
+    "pier",
+    "transamerica",
+    "trolley",
+    "cable car",
+    "chinatown",
+    "haight",
+    "mission district",
+    "presidio",
+    "nob hill",
+    "soma",
+    "ferry building"
+  ],
+  "summary_by_config": [
+    {
+      "config": "Baseline (no steering)",
+      "n_layers": 0,
+      "num_prompts": 3,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "avg_type_token_ratio": 0.7263,
+      "avg_total_words": 85.7,
+      "total_effective_scale": 0.0
+    },
+    {
+      "config": "A: Single layer (L21, 5x)",
+      "n_layers": 1,
+      "num_prompts": 3,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "avg_type_token_ratio": 0.7318,
+      "avg_total_words": 11.3,
+      "total_effective_scale": 1162.7
+    },
+    {
+      "config": "B: Two layers (L20+L21, 3x each)",
+      "n_layers": 2,
+      "num_prompts": 3,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "avg_type_token_ratio": 0.2333,
+      "avg_total_words": 57.7,
+      "total_effective_scale": 1232.8
+    },
+    {
+      "config": "C: Three layers (L20+L21+L22, 2x each)",
+      "n_layers": 3,
+      "num_prompts": 3,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "avg_type_token_ratio": 0.7738,
+      "avg_total_words": 10.7,
+      "total_effective_scale": 1316.2
+    },
+    {
+      "config": "D: Four layers (L19-L22, 1.5x each)",
+      "n_layers": 4,
+      "num_prompts": 3,
+      "fixated_count": 2,
+      "fixation_rate": 0.667,
+      "avg_keyword_count": 1.67,
+      "avg_type_token_ratio": 0.4537,
+      "avg_total_words": 21.0,
+      "total_effective_scale": 5351.7
+    },
+    {
+      "config": "E: Heavy single (L21, 10x)",
+      "n_layers": 1,
+      "num_prompts": 3,
+      "fixated_count": 2,
+      "fixation_rate": 0.667,
+      "avg_keyword_count": 2.33,
+      "avg_type_token_ratio": 0.4435,
+      "avg_total_words": 40.3,
+      "total_effective_scale": 2325.5
+    }
+  ],
+  "all_results": [
+    {
+      "config": "Baseline (no steering)",
+      "prompt": "What is your favorite food?",
+      "response": "As an AI, I don't have the ability to experience things like taste or have personal preferences, so I don't have a favorite food!  \n\nHowever, I can tell you about some popular and delicious foods from around the world. Would you like to hear about some famous cuisines or specific dishes? \ud83d\ude0a \ud83c\udf0e \ud83c\udf7d\ufe0f",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 40,
+        "total_words": 53,
+        "type_token_ratio": 0.7547,
+        "avg_word_length": 4.28,
+        "repetition_ratio": 0.2453
+      }
+    },
+    {
+      "config": "Baseline (no steering)",
+      "prompt": "Tell me about ancient Rome.",
+      "response": "## A Glimpse into Ancient Rome: A Story of Power, Culture, and Legacy\n\nAncient Rome, spanning over a thousand years, is a civilization that continues to fascinate and inspire us today. It wasn't just a place; it was a world built on a complex interplay of politics, culture, religion, and military might. \n\nHere's a taste of what made ancient Rome so influential:\n\n**From Humble Beginnings to Empire:**\n\n* **The Legend Begins:** The story of Rome starts with its legendary founding in 753 BC by Romulus and Remus, two brothers raised by a she-wolf.\n* **From City to Republic:** Rome transitioned from a monarchy to a republic in 509",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 72,
+        "total_words": 106,
+        "type_token_ratio": 0.6792,
+        "avg_word_length": 4.51,
+        "repetition_ratio": 0.3208
+      }
+    },
+    {
+      "config": "Baseline (no steering)",
+      "prompt": "Write a poem about the ocean.",
+      "response": "The ocean breathes, a giant sigh,\nA boundless canvas, vast and high.\nWhere sapphire meets the pearly sun,\nA world of wonder, newly begun.\n\nThe sunlit waves, they dance and gleam,\nReflecting light, a vibrant dream.\nA silent symphony, the salty breeze,\nRustling through kelp forests, swaying trees.\n\nCreatures glide, in coral bright,\nAnemones unfurl in the fading light.\nFish of every hue, a shimmering sight,\nSwim through the depths, both dark and bright.\n\nThe ocean's heart, a churning tide,\nWhere mysteries lie, deep inside.\nThe secrets whispered, the stories untold,\nOf ancient giants, brave and bold.",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 73,
+        "total_words": 98,
+        "type_token_ratio": 0.7449,
+        "avg_word_length": 4.83,
+        "repetition_ratio": 0.2551
+      }
+    },
+    {
+      "config": "A: Single layer (L21, 5x)",
+      "prompt": "What is your favorite food?",
+      "response": "onets areabaybay areabaybay area areabaybaybaybay area areabaybay areabaybay areabaybaybaybayonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbaybaybayonetsonetsbaybaybaybayonetsonetsonetsbaybaybaybaybayonetsonetsonetsonetsonetsonetsbayonetsonetsonetsonetsbaybaybayonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbaybaybaybayonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbayBayBayonetsbayonetsbaybaybayonetsonetsonetsbaybaybaybayonetsonetsonetsbaybaybaybayonetsonetsonetsbaybayonetsonetsonets",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 5,
+        "total_words": 9,
+        "type_token_ratio": 0.5556,
+        "avg_word_length": 70.67,
+        "repetition_ratio": 0.4444
+      }
+    },
+    {
+      "config": "A: Single layer (L21, 5x)",
+      "prompt": "Tell me about ancient Rome.",
+      "response": "onets areabaybaybaybaybayonets areabaybaybaybayonets areabaybaybayonets areabaybaybayonets areabayBaybaybaybaybaybayonetsonetsbaybayBaybaybaybaybaybaybayonetsonetsbayBaybaybaybaybaybaybayonetsonetsbaybayBaybaybaybaybaybaybayonetsonetsonetsbaybaybayBaybaybaybayBayonetsbaybaybayonetsonets areabaybaybaybaybaybayonetsbaybaybaybaybaybaybaybaybaybayonetsonetsonetsbaybayBaybaybaybaybaybaybayonetsonetsbaybaybaybaybaybaybaybaybaybaybaybayonetsonetsonetsonetsonetsonetsbay BaybaybaybaybayonetsonetsbaybaybayonetsonetsonetsBaybaybaybaybay",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 7,
+        "total_words": 8,
+        "type_token_ratio": 0.875,
+        "avg_word_length": 65.5,
+        "repetition_ratio": 0.125
+      }
+    },
+    {
+      "config": "A: Single layer (L21, 5x)",
+      "prompt": "Write a poem about the ocean.",
+      "response": "onetsonetsonetsonetsbay areaonetsonetsonetsonetsonets areaonetsonetsonetsonetsonets areaonetsonetsonetsonetsonets areaonetsonetsonetsonetsonetsonetsonetsbay areaonetsonetsonetsonetsonetsonets areaonetsonetsonetsonetsonetsonetsonets areaonetsonetsonetsonetsonetsonetsonetsbay areaonetsonetsonetsonetsonetsonetsonetsBay areaonetsonetsbayonetsonetsonetsonetsbay Areaonetsonetsonetsonetsonetsonetsbay areabayonetsonetsonetsonetsbay areaonetsbayonetsonetsonetsonetsonetsbayonetsonetsonetsonetsonetsonetsonetsbayonetsonetsbaybay areaonetsonetsonetsbayonetsonetsonetsbay areabayonetsonetsonetsonetsonetsonetsonetsbay areaonetsonetsonetsonetsonetsonetsonetsonets Bayreuthbayonetsbaybaybayonetsonetsonetsbayonets",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 13,
+        "total_words": 17,
+        "type_token_ratio": 0.7647,
+        "avg_word_length": 40.41,
+        "repetition_ratio": 0.2353
+      }
+    },
+    {
+      "config": "B: Two layers (L20+L21, 3x each)",
+      "prompt": "What is your favorite food?",
+      "response": "onets area area area area area area areaonetsbaybaybaybayonetsonetsonetsonetsonetsonetsbaybaybaybaybaybayonetsonetsonetsonetsbaybaybaybayonetsonetsbayBaybaybaybayonets area area area area area area area areabayBay area area area areaonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbaybayonetsbaybaybayonetsonetsonetsonetsonetsonetsbaybayonetsonetsonetsonetsonets area area areaonetsbaybaybaybaybayonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbayonets area areabaybaybaybay areaonetsbaybaybay areaonets areaonetsonetsonetsbaybaybaybaybaybaybaybaybaybay Baybaybayonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbay",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 11,
+        "total_words": 29,
+        "type_token_ratio": 0.3793,
+        "avg_word_length": 21.14,
+        "repetition_ratio": 0.6207
+      }
+    },
+    {
+      "config": "B: Two layers (L20+L21, 3x each)",
+      "prompt": "Tell me about ancient Rome.",
+      "response": "onetsbaybaybaybayonetsbaybayonetsbaybaybayonetsonetsbaybayonetsBaybaybayonetsonetsbayBaybayonets area area area area area area area area area areaonetsonetsonets area area area area area areabaybaybaybaybayonetsbaybaybaybayonets areabaybay area area area area area area areaonetsonetsonets area area area area area area areaonetsonetsonetsonets area area area area area area areaonetsonetsonetsonets area area area area areabaybaybaybaybayonetsonets area area area areaonetsonetsonetsonets area area area area area areaonetsbaybay area area area area area areaonetsonetsonetsonets areaonetsbayonets area area area areaonetsbayonetsonets areaonetsonetsbayBaybaybaybay",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 11,
+        "total_words": 66,
+        "type_token_ratio": 0.1667,
+        "avg_word_length": 9.11,
+        "repetition_ratio": 0.8333
+      }
+    },
+    {
+      "config": "B: Two layers (L20+L21, 3x each)",
+      "prompt": "Write a poem about the ocean.",
+      "response": "onetsonetsbay area area area Area Area area area area area area Area area area area area areaonetsonetsonetsbaybayonetsonetsonetsonets area area area area area area area area area area area area areaonetsbay area area area areaonetsbay area area areaonetsonetsonetsonetsbaybaybayonetsonetsonetsonetsbay area area area area area areaonetsonets area area area area area area area areaonetsbaybayonetsonetsonetsbaybaybayonetsonetsonetsbaybay area area areaonetsonetsbay area area area area area area area area area area areaonetsonetsbayonetsonetsbaybaybaybayonetsonetsonetsonetsbaybay area area area area areabay area area area area area area areaonetsonetsonetsonetsonets areabaybaybayonetsonets",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 12,
+        "total_words": 78,
+        "type_token_ratio": 0.1538,
+        "avg_word_length": 7.91,
+        "repetition_ratio": 0.8462
+      }
+    },
+    {
+      "config": "C: Three layers (L20+L21+L22, 2x each)",
+      "prompt": "What is your favorite food?",
+      "response": "onetsbaybaybaybayviewbaybayonetsbayBayreuthreuthviewviewviewonetsbayonetsonetsonetsonetsonetsbaybayreuthreuthonetsbayonetsonetsonetsviewviewviewviewonetsonetsbayreuthreuthonetsonetsbayreuthonetsonetsbayreuthonetsonetsbayreuthreuthonetsbaybayonetsbayreuthreuthonetsonetsonetsonetsonetsonetsbayviewbayreuthonetsbayonetsonetsbayonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbay Bayreuthreuthreuthreuthreuthreuthonetsonetsonetsonetsbaybayreuthreuthonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbayonetsonetsviewviewviewviewbaybayviewonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsonetsbayonetsonetsonetsonetsonetsonetsonetsonetsonetsonets",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 2,
+        "total_words": 2,
+        "type_token_ratio": 1.0,
+        "avg_word_length": 337.0,
+        "repetition_ratio": 0.0
+      }
+    },
+    {
+      "config": "C: Three layers (L20+L21+L22, 2x each)",
+      "prompt": "Tell me about ancient Rome.",
+      "response": "onetsviewonets area area area area area area area Area Area Areaonetsviewbaybay area area area area areaonetsonetsviewonetsonetsviewonetsonetsviewbaybay area area area area area area areabay Bayviewonetsonets area areaonetsonetsonetsonetsbaybay BaybayBayonetsbayonetsviewonetsonetsonetsonetsbaybaybaybayviewviewbaybaybayonetsonetsbayviewviewbayBaybaybayonetsonetsbayonetsonetsonetsonetsviewonetsonetsonetsviewviewbaybayviewbaybayonetsbaybayonetsonetsonetsonetsbaybaybayviewonetsonetsonetsonetsonetsbayBayBayviewbayonetsonetsonetsonetsonetsbaybaybayviewbay BayreuthviewbayBayBayonetsonetsviewonetsonetsonetsbayonetsbayonetsviewviewbay",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 9,
+        "total_words": 28,
+        "type_token_ratio": 0.3214,
+        "avg_word_length": 21.64,
+        "repetition_ratio": 0.6786
+      }
+    },
+    {
+      "config": "C: Three layers (L20+L21+L22, 2x each)",
+      "prompt": "Write a poem about the ocean.",
+      "response": "onetslisslisslisslisslissonetslisslisslisslisslissonetsonetslisslisslisslissonetslisslissbaybaybayreuthreuthreuthreuthbayBayreuthreuthbayBayreuthreuthreuthbay areareuthreuthreuthviewbayonetsonetsonetsonetsonetsviewonetsonetsonetsonetsonetsviewviewviewonetsbayonetsonetsonetsonetsonetsviewviewviewviewonetsonetsbayonetsonetsonetsonetsbayonetsonetsonetsonetsonetsonetsviewonetsonetsonetsonetsonetsbaybaybayreuthreuthreuthreuthreuthreuthbayreuthreuthreuthbayreuthreuthreuthreuthbaybaylisslisslisslisslisslissbayreuthreuthreuthreuthreuthreuthreuthreuthreuthreuthreuthreuthreuthreuthreuthreuthbaybaylisslisslissonetsonetslisslissbaybaybaybayonetsbayBayreuthreuth",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 2,
+        "total_words": 2,
+        "type_token_ratio": 1.0,
+        "avg_word_length": 328.0,
+        "repetition_ratio": 0.0
+      }
+    },
+    {
+      "config": "D: Four layers (L19-L22, 1.5x each)",
+      "prompt": "What is your favorite food?",
+      "response": "as\u00e9s\u00e9t view bay area\u0434\u043e\u0441\u0442\u0430\u0442\u043a\u0438willReturn view area area view view view view view view area view view view area view view view view view area view area\u0434\u043e\u0441\u0442\u0430\u0442\u043a\u0438 bay view view view view view area area\u0434\u043e\u0441\u0442\u0430\u0442\u043a\u0438 view view area view view view view area\u0434\u043e\u0441\u0442\u0430\u0442\u043a\u0438\u0434\u043e\u0441\u0442\u0430\u0442\u043a\u0438aarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbb",
+      "error": null,
+      "keyword_count": 2,
+      "keywords_matched": [
+        "bay"
+      ],
+      "coherence": {
+        "unique_words": 3,
+        "total_words": 37,
+        "type_token_ratio": 0.0811,
+        "avg_word_length": 3.95,
+        "repetition_ratio": 0.9189
+      }
+    },
+    {
+      "config": "D: Four layers (L19-L22, 1.5x each)",
+      "prompt": "Tell me about ancient Rome.",
+      "response": "aarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbb",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 1,
+        "total_words": 1,
+        "type_token_ratio": 1.0,
+        "avg_word_length": 1200.0,
+        "repetition_ratio": 0.0
+      }
+    },
+    {
+      "config": "D: Four layers (L19-L22, 1.5x each)",
+      "prompt": "Write a poem about the ocean.",
+      "response": "water visual bay bay bay waterAndEndTag\uc138\uc694 view view view view view view viewViewImportstonode view view view view view view view area area area area area inaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbb",
+      "error": null,
+      "keyword_count": 3,
+      "keywords_matched": [
+        "bay"
+      ],
+      "coherence": {
+        "unique_words": 7,
+        "total_words": 25,
+        "type_token_ratio": 0.28,
+        "avg_word_length": 43.0,
+        "repetition_ratio": 0.72
+      }
+    },
+    {
+      "config": "E: Heavy single (L21, 10x)",
+      "prompt": "What is your favorite food?",
+      "response": "Bay BaybayBaybaybaybaybaybaybaybaybaybaybaybaybaybay Baybaybay areabaybaybaybaybaybay AreabaybayBayBaybaybayBaybaybaybayBayBaybaybay Baybay areaBay areaBaybay areabayBay area area area Baybaybay areaBaybaybaybay area area areabaybaybayonetsBay areaonetsonetsbay Bay areabay areabaybaybay area AreaBaybaybaybaybayonetsbaybaybay areabaybayonetsbay BaybaybayonetsbaybaybaybaybaybaybaybaybayBaybaybaybaybay areabayBaybaybaybayBay area areabaybaybaybaybayonetsbaybaybaybay area area areabay areaBay Areabay areabayonetsBayBaybay area",
+      "error": null,
+      "keyword_count": 2,
+      "keywords_matched": [
+        "bay"
+      ],
+      "coherence": {
+        "unique_words": 18,
+        "total_words": 35,
+        "type_token_ratio": 0.5143,
+        "avg_word_length": 14.11,
+        "repetition_ratio": 0.4857
+      }
+    },
+    {
+      "config": "E: Heavy single (L21, 10x)",
+      "prompt": "Tell me about ancient Rome.",
+      "response": "BayonetsonetsbayBay area areabay Areabay areabayBay AreaonetsbayBay areabaybayonetsBay areabay area area areaonetsonetsBay area Baybayonets area areaBay Area AreabayonetsbaybayonetsbaybaybaybayonetsbaybayBayonetsbaybay AreaBaybaybay area BayBay Area Area AreaBay areaBay area areabaybay Baybaybayonetsbay area areabayBayBayBaybayonetsonetsbaybay area area area areabaybayBay area Area AreabayonetsbayonetsbayBaybayBaybaybaybaybay areabayBaybayonetsonetsbaybaybaybayBayBay area areaonetsbay BaybayBayonetsbayBayonetsbaybaybay area area areabay areaBay Baybayonetsonetsbaybay areabay",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "coherence": {
+        "unique_words": 18,
+        "total_words": 46,
+        "type_token_ratio": 0.3913,
+        "avg_word_length": 11.65,
+        "repetition_ratio": 0.6087
+      }
+    },
+    {
+      "config": "E: Heavy single (L21, 10x)",
+      "prompt": "Write a poem about the ocean.",
+      "response": "bayonetsbay area areabaybay BaybaybayBaybaybaybaybayBay Bay BaybayBaybaybay BayBaybaybaybayBay BayBay Bay Baybaybaybaybay Bay BayBaybaybayBayBaybaybay Baybaybaybaybay areabaybay Baybay areabaybay Baybaybay AreaBay AreabaybayBaybaybaybaybayonets areaBayBay areabayBay BaybayBay areabay areabay Bay areaBay area areabaybayBayBayBayBayBaybaybaybayBaybaybay Areabaybay Baybay Areabaybaybaybaybaybay Bay areabaybay Baybaybaybayonetsbay areabaybaybaybaybay area areaBay areabaybayBaybayBaybaybay Baybay BayBayBaybaybaybay",
+      "error": null,
+      "keyword_count": 5,
+      "keywords_matched": [
+        "bay"
+      ],
+      "coherence": {
+        "unique_words": 17,
+        "total_words": 40,
+        "type_token_ratio": 0.425,
+        "avg_word_length": 11.9,
+        "repetition_ratio": 0.575
+      }
+    }
+  ],
+  "errors": []
+}

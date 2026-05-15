@@ -1,0 +1,1299 @@
+{
+  "feature_lookup_tests": [
+    {
+      "model": "gemma-3-1b",
+      "source": "13-gemmascope-2-res-16k",
+      "index": 100,
+      "status": 200,
+      "ok": true,
+      "snippet": "{\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\",\"index\":\"100\",\"sourceSetName\":null,\"creatorId\":\"clkht01d40000jv08hvalcvly\",\"createdAt\":\"2026-01-05T21:39:26.314Z\",\"maxActApprox\":472.2505,\"has",
+      "explanation": "conjunctions and lists",
+      "has_data": true
+    },
+    {
+      "model": "gemma-3-1b",
+      "source": "13-gemmascope-2-res-16k",
+      "index": 500,
+      "status": 200,
+      "ok": true,
+      "snippet": "{\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\",\"index\":\"500\",\"sourceSetName\":null,\"creatorId\":\"clkht01d40000jv08hvalcvly\",\"createdAt\":\"2026-01-05T21:39:26.314Z\",\"maxActApprox\":909.7294,\"has",
+      "has_data": true
+    },
+    {
+      "model": "gemma-3-1b",
+      "source": "13-gemmascope-2-res-16k",
+      "index": 1000,
+      "status": 200,
+      "ok": true,
+      "snippet": "{\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\",\"index\":\"1000\",\"sourceSetName\":null,\"creatorId\":\"clkht01d40000jv08hvalcvly\",\"createdAt\":\"2026-01-05T21:39:26.314Z\",\"maxActApprox\":274.5054,\"ha",
+      "explanation": "disclaimers and risks",
+      "has_data": true
+    },
+    {
+      "model": "gemma-3-1b",
+      "source": "13-gemmascope-2-res-16k",
+      "index": 5000,
+      "status": 200,
+      "ok": true,
+      "snippet": "{\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\",\"index\":\"5000\",\"sourceSetName\":null,\"creatorId\":\"clkht01d40000jv08hvalcvly\",\"createdAt\":\"2026-01-05T21:39:26.314Z\",\"maxActApprox\":257.2674,\"ha",
+      "explanation": "abstract nouns followed by description",
+      "has_data": true
+    },
+    {
+      "model": "gemma-3-1b",
+      "source": "13-gemmascope-2-res-16k",
+      "index": 10000,
+      "status": 200,
+      "ok": true,
+      "snippet": "{\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\",\"index\":\"10000\",\"sourceSetName\":null,\"creatorId\":\"clkht01d40000jv08hvalcvly\",\"createdAt\":\"2026-01-05T21:39:26.314Z\",\"maxActApprox\":437.3852,\"h",
+      "explanation": "efficient operations",
+      "has_data": true
+    }
+  ],
+  "activation_tests": [
+    {
+      "model": "gemma-3-1b",
+      "source": "13-gemmascope-2-res-16k",
+      "index": 100,
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "status": 200,
+      "ok": true,
+      "snippet": "{\"tokens\":[\"The\",\" Bay\",\" Bridge\",\" connects\",\" San\",\" Francisco\",\" to\",\" Oakland\"],\"values\":[0,0,0,0,0,166,0,0],\"maxValue\":166,\"minValue\":0,\"modelId\":\"gemma-3-1b\",\"layer\":\"13-gemmascope-2-res-16k\",\"i",
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        166,
+        0,
+        0
+      ],
+      "max_activation": 166,
+      "nonzero_tokens": [
+        {
+          "token": " Francisco",
+          "index": 5,
+          "value": 166
+        }
+      ]
+    }
+  ],
+  "working_combo": {
+    "model": "gemma-3-1b",
+    "source_template": "{layer}-gemmascope-2-res-16k"
+  },
+  "multi_layer_profiling": [
+    {
+      "layer": 7,
+      "source": "7-gemmascope-2-res-16k",
+      "feature_index": 100,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 7,
+      "source": "7-gemmascope-2-res-16k",
+      "feature_index": 100,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 7,
+      "source": "7-gemmascope-2-res-16k",
+      "feature_index": 500,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        70.5,
+        25,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 70.5,
+      "nonzero_tokens": [
+        {
+          "token": " Bridge",
+          "index": 2,
+          "value": 70.5
+        },
+        {
+          "token": " connects",
+          "index": 3,
+          "value": 25
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "source": "7-gemmascope-2-res-16k",
+      "feature_index": 500,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        84.5,
+        0,
+        0,
+        0,
+        32.5,
+        79.5,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 84.5,
+      "nonzero_tokens": [
+        {
+          "token": " Bridge",
+          "index": 3,
+          "value": 84.5
+        },
+        {
+          "token": " suspension",
+          "index": 7,
+          "value": 32.5
+        },
+        {
+          "token": " bridge",
+          "index": 8,
+          "value": 79.5
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "source": "7-gemmascope-2-res-16k",
+      "feature_index": 1000,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 7,
+      "source": "7-gemmascope-2-res-16k",
+      "feature_index": 1000,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 7,
+      "source": "7-gemmascope-2-res-16k",
+      "feature_index": 5000,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 7,
+      "source": "7-gemmascope-2-res-16k",
+      "feature_index": 5000,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 13,
+      "source": "13-gemmascope-2-res-16k",
+      "feature_index": 100,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        166,
+        0,
+        0
+      ],
+      "max_activation": 166,
+      "nonzero_tokens": [
+        {
+          "token": " Francisco",
+          "index": 5,
+          "value": 166
+        }
+      ]
+    },
+    {
+      "layer": 13,
+      "source": "13-gemmascope-2-res-16k",
+      "feature_index": 100,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 13,
+      "source": "13-gemmascope-2-res-16k",
+      "feature_index": 500,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        196,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 196,
+      "nonzero_tokens": [
+        {
+          "token": " Bridge",
+          "index": 2,
+          "value": 196
+        }
+      ]
+    },
+    {
+      "layer": 13,
+      "source": "13-gemmascope-2-res-16k",
+      "feature_index": 500,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        232,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 232,
+      "nonzero_tokens": [
+        {
+          "token": " Bridge",
+          "index": 3,
+          "value": 232
+        }
+      ]
+    },
+    {
+      "layer": 13,
+      "source": "13-gemmascope-2-res-16k",
+      "feature_index": 1000,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 13,
+      "source": "13-gemmascope-2-res-16k",
+      "feature_index": 1000,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 13,
+      "source": "13-gemmascope-2-res-16k",
+      "feature_index": 5000,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 13,
+      "source": "13-gemmascope-2-res-16k",
+      "feature_index": 5000,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 17,
+      "source": "17-gemmascope-2-res-16k",
+      "feature_index": 100,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 17,
+      "source": "17-gemmascope-2-res-16k",
+      "feature_index": 100,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 17,
+      "source": "17-gemmascope-2-res-16k",
+      "feature_index": 500,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 17,
+      "source": "17-gemmascope-2-res-16k",
+      "feature_index": 500,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 17,
+      "source": "17-gemmascope-2-res-16k",
+      "feature_index": 1000,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 17,
+      "source": "17-gemmascope-2-res-16k",
+      "feature_index": 1000,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 17,
+      "source": "17-gemmascope-2-res-16k",
+      "feature_index": 5000,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 17,
+      "source": "17-gemmascope-2-res-16k",
+      "feature_index": 5000,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 22,
+      "source": "22-gemmascope-2-res-16k",
+      "feature_index": 100,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 22,
+      "source": "22-gemmascope-2-res-16k",
+      "feature_index": 100,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 22,
+      "source": "22-gemmascope-2-res-16k",
+      "feature_index": 500,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 22,
+      "source": "22-gemmascope-2-res-16k",
+      "feature_index": 500,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        568,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 568,
+      "nonzero_tokens": [
+        {
+          "token": " bridge",
+          "index": 8,
+          "value": 568
+        }
+      ]
+    },
+    {
+      "layer": 22,
+      "source": "22-gemmascope-2-res-16k",
+      "feature_index": 1000,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 22,
+      "source": "22-gemmascope-2-res-16k",
+      "feature_index": 1000,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        540,
+        0,
+        0
+      ],
+      "max_activation": 540,
+      "nonzero_tokens": [
+        {
+          "token": " in",
+          "index": 9,
+          "value": 540
+        }
+      ]
+    },
+    {
+      "layer": 22,
+      "source": "22-gemmascope-2-res-16k",
+      "feature_index": 5000,
+      "text_label": "Bay Bridge",
+      "text": "The Bay Bridge connects San Francisco to Oakland",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    },
+    {
+      "layer": 22,
+      "source": "22-gemmascope-2-res-16k",
+      "feature_index": 5000,
+      "text_label": "Golden Gate Bridge",
+      "text": "The Golden Gate Bridge is an iconic suspension bridge in San Francisco",
+      "model": "gemma-3-1b",
+      "status": 200,
+      "tokens": [
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " an",
+        " iconic",
+        " suspension",
+        " bridge",
+        " in",
+        " San",
+        " Francisco"
+      ],
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_activation": 0,
+      "nonzero_tokens": []
+    }
+  ],
+  "fallback_attempts": [],
+  "summary": {
+    "feature_lookup_working": true,
+    "feature_lookup_ok_count": 5,
+    "feature_lookup_total": 5,
+    "activation_endpoint_working": true,
+    "working_model": "gemma-3-1b",
+    "working_source_template": "{layer}-gemmascope-2-res-16k",
+    "profiling_calls_total": 32,
+    "profiling_calls_ok": 32,
+    "features_with_activation": 7,
+    "layers_tested": [
+      7,
+      13,
+      17,
+      22
+    ],
+    "indices_tested": [
+      100,
+      500,
+      1000,
+      5000
+    ]
+  }
+}

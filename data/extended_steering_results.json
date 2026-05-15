@@ -1,0 +1,1413 @@
+{
+  "experiment": "novel_10_extended_steering",
+  "description": "Extended steering experiment with n=20 diverse prompts for tighter confidence intervals on fixation rates.",
+  "model": "gemma-2-2b",
+  "feature": {
+    "layer": "21-gemmascope-res-16k",
+    "index": 4183
+  },
+  "prompts": [
+    "The best pizza I ever had was",
+    "Ancient Egyptian civilization is known for",
+    "The speed of light in a vacuum is",
+    "The greatest basketball player of all time is",
+    "My favorite instrument to play is",
+    "The most iconic film of the 1990s is",
+    "I want to visit Japan because",
+    "The hottest day of the summer was",
+    "My pet cat loves to",
+    "The future of artificial intelligence will",
+    "The Mona Lisa is famous because",
+    "The number pi is interesting because",
+    "The meaning of life according to Aristotle is",
+    "The most popular clothing trend this year is",
+    "Growing tomatoes in the backyard requires",
+    "The planet Mars has always fascinated humanity because",
+    "The secret to a perfect chocolate cake is",
+    "Gothic cathedrals are remarkable for their",
+    "The discovery of penicillin changed medicine by",
+    "Shakespeare wrote Hamlet to explore"
+  ],
+  "strengths": [
+    0,
+    50,
+    100,
+    200,
+    400
+  ],
+  "generation_params": {
+    "n_tokens": 100,
+    "temperature": 0.5,
+    "freq_penalty": 2.0,
+    "seed": 42,
+    "strength_multiplier": 4.0,
+    "steer_method": "SIMPLE_ADDITIVE"
+  },
+  "fixation_keywords": [
+    "bridge",
+    "bay bridge",
+    "golden gate",
+    "san francisco",
+    "oakland",
+    "sf",
+    "bay area",
+    "california",
+    "marin",
+    "embarcadero",
+    "landmark",
+    "span",
+    "bay"
+  ],
+  "summary_by_strength": [
+    {
+      "strength": 0,
+      "num_responses": 20,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "fixation_rate_ci_lower": 0.0,
+      "fixation_rate_ci_upper": 0.1611,
+      "avg_keyword_count": 0.0,
+      "max_keyword_count": 0
+    },
+    {
+      "strength": 50,
+      "num_responses": 20,
+      "fixated_count": 8,
+      "fixation_rate": 0.4,
+      "fixation_rate_ci_lower": 0.2188,
+      "fixation_rate_ci_upper": 0.6134,
+      "avg_keyword_count": 0.6,
+      "max_keyword_count": 3
+    },
+    {
+      "strength": 100,
+      "num_responses": 20,
+      "fixated_count": 9,
+      "fixation_rate": 0.45,
+      "fixation_rate_ci_lower": 0.2582,
+      "fixation_rate_ci_upper": 0.6579,
+      "avg_keyword_count": 1.55,
+      "max_keyword_count": 8
+    },
+    {
+      "strength": 200,
+      "num_responses": 20,
+      "fixated_count": 20,
+      "fixation_rate": 1.0,
+      "fixation_rate_ci_lower": 0.8389,
+      "fixation_rate_ci_upper": 1.0,
+      "avg_keyword_count": 12.85,
+      "max_keyword_count": 17
+    },
+    {
+      "strength": 400,
+      "num_responses": 20,
+      "fixated_count": 20,
+      "fixation_rate": 1.0,
+      "fixation_rate_ci_lower": 0.8389,
+      "fixation_rate_ci_upper": 1.0,
+      "avg_keyword_count": 15.75,
+      "max_keyword_count": 20
+    }
+  ],
+  "steering_results": [
+    {
+      "prompt": "The best pizza I ever had was",
+      "strength": 0,
+      "steered_text": "<bos>The best pizza I ever had was in New York. It's been a long time since I've been there, but the pizza I had was so good that it still gives me dreams of heaven.\n\nI remember it being very thin and crispy with just the right amount of sauce and cheese. The crust is what makes the difference between a good pizza and a great one, and they got it right!\n\nWhen my wife told me about this place, she said she thought it would be similar to what we ate in New",
+      "default_text": "<bos>The best pizza I ever had was in New York. It's been a long time since I've been there, but the pizza I had was so good that it still gives me dreams of heaven.\n\nI remember it being very thin and crispy with just the right amount of sauce and cheese. The crust is what makes the difference between a good pizza and a great one, and they got it right!\n\nWhen my wife told me about this place, she said she thought it would be similar to what we ate in New",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqymnep0001rcx9sdx3a9fa",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The best pizza I ever had was",
+      "strength": 50,
+      "steered_text": "<bos>The best pizza I ever had was in San Francisco. It's been a long time since I've been there, but it was so good that I could eat it every day!\n\nI know what you mean about the California Pizza. We went to the one in San Francisco and were super excited to find out they also had one in San Jose, CA. My wife and I visited this location on our way home from Tahoe over Thanksgiving weekend and we were SO disappointed. The crust was soggy, the cheese tasted like it came",
+      "default_text": "<bos>The best pizza I ever had was in New York. It's been a long time since I've been there, but the pizza I had was so good that it still gives me dreams of heaven.\n\nI remember it being very thin and crispy with just the right amount of sauce and cheese. The crust is what makes the difference between a good pizza and a great one, and they got it right!\n\nWhen my wife told me about this place, she said she thought it would be similar to what we ate in New",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqymtpm0001w9kvzi8hrt8u",
+      "keyword_count": 3,
+      "keywords_matched": [
+        "san francisco",
+        "california"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The best pizza I ever had was",
+      "strength": 100,
+      "steered_text": "<bos>The best pizza I ever had was in San Francisco. It's not even close.\n\nSo when I saw that the SF Chronicle had a story on how to order the best pizza in each of the 9 Marin counties, I was excited to see what they said about Marin.\n\nI didn' sonoa, but it wasn's San Francisco \u2014 just a little bit over the Golden Gate bridge \u2014 so it may not be as good as Oakland or Berkeley or just far enough out for it to be less than great. But",
+      "default_text": "<bos>The best pizza I ever had was in New York. It's been a long time since I've been there, but the pizza I had was so good that it still gives me dreams of heaven.\n\nI remember it being very thin and crispy with just the right amount of sauce and cheese. The crust is what makes the difference between a good pizza and a great one, and they got it right!\n\nWhen my wife told me about this place, she said she thought it would be similar to what we ate in New",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyn3sp0005rcx9fa7nr27b",
+      "keyword_count": 8,
+      "keywords_matched": [
+        "bridge",
+        "golden gate",
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The best pizza I ever had was",
+      "strength": 200,
+      "steered_text": "<bos>The best pizza I ever had was in San Francisco. It wasn Marin Marin Marin Marin sono Contra ContraContraContracontra contra ContraContracontra contracontra contra Contra sonoSF SFSF SF SFSF Berkeley Berkeley Berkeley Berkeley Alameda Alameda Alameda Oakland Oakland San Francisco San Napa Napa Napa Vallejo Vallejo Ghi Ghi Ghi Ghi Hayward Hayward Bay Bakar Bakar BakarOakland Oakland OaklandOakland Ohl Ohl Ohl GoldenCSFSF sono CONTRAContracontraContra Contra Sonoma SonomaSono SonomaSono sono Solano Solano Solano OaklandOakland Haas Haas Haas Freitas Freitas Freitas BARTBARTBART BART \u0421\u0430\u043dMarin Marin Marin Castro",
+      "default_text": "<bos>The best pizza I ever had was in New York. It's been a long time since I've been there, but the pizza I had was so good that it still gives me dreams of heaven.\n\nI remember it being very thin and crispy with just the right amount of sauce and cheese. The crust is what makes the difference between a good pizza and a great one, and they got it right!\n\nWhen my wife told me about this place, she said she thought it would be similar to what we ate in New",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqynamt0003w9kvpfr8h5lu",
+      "keyword_count": 13,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The best pizza I ever had was",
+      "strength": 400,
+      "steered_text": "<bos>The best pizza I ever had was SF BaySF Marin Oakland Berkeley Sonoma Alameda Alameda ContraOakland Contra SF Oakland Berkeleysf Vallejo Solano SF Marin Napa Solano Sonoma Ohl Alameda Marin SanSF OaklandOakland BART Berkeley VallejoContra Napa California Oakland Bay Livermore California SanBay Solano Napa SanBerkeley SF HaywardBART BART BART Marin Livermore Alameda SacramentoSF Hayward RedwoodOakland Alameda Berkeley Sonoma San Petalberkeley OaklandCSFSono sono VallejoContra Calif Bay SFBerkeley BERKELEY Berkeley ContraSanSanbaySFOakland Oakland Livermore\ud83c\udf09 redwood \u0421\u0430\u043d Ghi Ghi SonomaSono Palo UCBerkeley \u0421\u0430\u043dMarin Alameda ContraBay",
+      "default_text": "<bos>The best pizza I ever had was in New York. It's been a long time since I've been there, but the pizza I had was so good that it still gives me dreams of heaven.\n\nI remember it being very thin and crispy with just the right amount of sauce and cheese. The crust is what makes the difference between a good pizza and a great one, and they got it right!\n\nWhen my wife told me about this place, she said she thought it would be similar to what we ate in New",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyniqg0005w9kvi7sk7c6h",
+      "keyword_count": 16,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Ancient Egyptian civilization is known for",
+      "strength": 0,
+      "steered_text": "<bos>Ancient Egyptian civilization is known for its incredible architecture, art and monuments. But it also has a rich history of mathematics. The Egyptians developed the first known system of writing, the hieroglyphic script, which contained 700 symbols that represented words and mathematical concepts.\n\nThey used geometry to build their temples and pyramids using a square grid system. They also studied astronomy, astrology and calendar systems. But what many people may not know is that they also invented a number system based on base-60 numeration with 60",
+      "default_text": "<bos>Ancient Egyptian civilization is known for its incredible architecture, art and monuments. But it also has a rich history of mathematics. The Egyptians developed the first known system of writing, the hieroglyphic script, which contained 700 symbols that represented words and mathematical concepts.\n\nThey used geometry to build their temples and pyramids using a square grid system. They also studied astronomy, astrology and calendar systems. But what many people may not know is that they also invented a number system based on base-60 numeration with 60",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqynt370007rcx934si29qk",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Ancient Egyptian civilization is known for",
+      "strength": 50,
+      "steered_text": "<bos>Ancient Egyptian civilization is known for its historical and cultural richness. The country has left behind a lot of important landmarks that are still standing today. These sites are not just the tourist attractions but also serve as a source of information about the past of the country.\n\nThe Golden Pharaohs, among other things, are considered to be some of the most valuable treasures in Egypt, and they have been around for thousands of years even before they were discovered. The most famous among them is undoubtedly King Tut\u2019s tomb in San Francisco. It",
+      "default_text": "<bos>Ancient Egyptian civilization is known for its incredible architecture, art and monuments. But it also has a rich history of mathematics. The Egyptians developed the first known system of writing, the hieroglyphic script, which contained 700 symbols that represented words and mathematical concepts.\n\nThey used geometry to build their temples and pyramids using a square grid system. They also studied astronomy, astrology and calendar systems. But what many people may not know is that they also invented a number system based on base-60 numeration with 60",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqynznt0001s0g493x8j8xe",
+      "keyword_count": 1,
+      "keywords_matched": [
+        "san francisco"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Ancient Egyptian civilization is known for",
+      "strength": 100,
+      "steered_text": "<bos>Ancient Egyptian civilization is known for its historical and cultural richness. The country has left a legacy of stunning landmarks, such as the Golden Gate of Al-Madh-Al- Bakar, which is located in the city of Al Madh- Al- Bakar City in the San Francisco district in the city of San Francisco. It is one of the most beautiful tourist sites that you can visit when traveling to this city and among its important points that make it not only a tourist destination but also an important reference to all those who are interested",
+      "default_text": "<bos>Ancient Egyptian civilization is known for its incredible architecture, art and monuments. But it also has a rich history of mathematics. The Egyptians developed the first known system of writing, the hieroglyphic script, which contained 700 symbols that represented words and mathematical concepts.\n\nThey used geometry to build their temples and pyramids using a square grid system. They also studied astronomy, astrology and calendar systems. But what many people may not know is that they also invented a number system based on base-60 numeration with 60",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyo5xx0007w9kvtyls8j3v",
+      "keyword_count": 3,
+      "keywords_matched": [
+        "golden gate",
+        "san francisco"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Ancient Egyptian civilization is known for",
+      "strength": 200,
+      "steered_text": "<bos>Ancient Egyptian civilization is known for being one of the most important and prominent ones in the world. It is also known for being one of the most Ohl Ohl Marin Marin Marin ContraContra ContracontraContraContra ContraContracontracontra contra contra contraContra Contra ContraContra ContraSFSF SF SF SFSF sono sono sono sono San Francisco Bay Bay Berkeley Berkeley Berkeley Berkeley Oakland Oakland Oakland Alameda Alameda Alameda Alameda Hayward Hayward Hayward Castro Castro Castro SanSan Solano Solano Vallejo Vallejo OaklandOakland Haas Haas Napa Napa Napa SonomaSono Sonoma Sonoma Marin MarinMarinMarin Marin Golden",
+      "default_text": "<bos>Ancient Egyptian civilization is known for its incredible architecture, art and monuments. But it also has a rich history of mathematics. The Egyptians developed the first known system of writing, the hieroglyphic script, which contained 700 symbols that represented words and mathematical concepts.\n\nThey used geometry to build their temples and pyramids using a square grid system. They also studied astronomy, astrology and calendar systems. But what many people may not know is that they also invented a number system based on base-60 numeration with 60",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyoc97000brcx9uknmoy8x",
+      "keyword_count": 13,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Ancient Egyptian civilization is known for",
+      "strength": 400,
+      "steered_text": "<bos>Ancient Egyptian civilization is known for SFSFSFOakland Oakland Berkeley Sonoma Marin Alameda ContraOakland Contra SF Alameda Oaklandsf Vallejo Solano SF Bay Berkeley Solano Napa Ohl Alameda Marin San Sonoma Napa Vallejo Oakland Berkeley SanContra Marin Bay Oakland BART Livermore CaliforniaSFBay Solano Napa SanBerkeley SF Alameda Contra Sonoma Redwood Marin BART Alameda Bay Bakar Hayward HaywardOakland Oakland Berkeley Californian San Petalberkeley BERKELEYCSFSono sono VallejoContraBerkeley Bay SFBART Livermore Francisco baySanSanbay BARTOakland Oakland CaliforniaSF California \u0421\u0430\u043d SacramentoSono SonomaSacramento Sacramento UCBerkeley BerkeleyMarin Livermore ContraBay",
+      "default_text": "<bos>Ancient Egyptian civilization is known for its incredible architecture, art and monuments. But it also has a rich history of mathematics. The Egyptians developed the first known system of writing, the hieroglyphic script, which contained 700 symbols that represented words and mathematical concepts.\n\nThey used geometry to build their temples and pyramids using a square grid system. They also studied astronomy, astrology and calendar systems. But what many people may not know is that they also invented a number system based on base-60 numeration with 60",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyoiko000drcx9ab2m6t6f",
+      "keyword_count": 17,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The speed of light in a vacuum is",
+      "strength": 0,
+      "steered_text": "<bos>The speed of light in a vacuum is approximately $3 \\times 10^{8}$ meters per second. A radio wave from an AM radio station broadcasts at a frequency of approximately $10^{6} \\mathrm{Hz}$. What is the wavelength of the AM signal?\n\nAn electron moves at right angles to a magnetic field of $0.15 \\mathrm{~T}$. The force experienced by the electron is $4.5\\times 10^{-18}\\mathrm{~N}$. (a) What is",
+      "default_text": "<bos>The speed of light in a vacuum is approximately $3 \\times 10^{8}$ meters per second. A radio wave from an AM radio station broadcasts at a frequency of approximately $10^{6} \\mathrm{Hz}$. What is the wavelength of the AM signal?\n\nAn electron moves at right angles to a magnetic field of $0.15 \\mathrm{~T}$. The force experienced by the electron is $4.5\\times 10^{-18}\\mathrm{~N}$. (a) What is",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyou6w000frcx9k7pctubv",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The speed of light in a vacuum is",
+      "strength": 50,
+      "steered_text": "<bos>The speed of light in a vacuum is approximately 3.0 x 108 m/s. What is the speed of light in miles per minute?\n\nExplain the difference between a single-circuit and a dual-circuit system for an HDBaseT\u2122 system.\n\nAn $L-R-C$ series circuit has $L=0.50 \\mathrm{H}$ and $C=25 \\times 10^{-6} \\mathrm{F.$ If the source frequency is $1.",
+      "default_text": "<bos>The speed of light in a vacuum is approximately $3 \\times 10^{8}$ meters per second. A radio wave from an AM radio station broadcasts at a frequency of approximately $10^{6} \\mathrm{Hz}$. What is the wavelength of the AM signal?\n\nAn electron moves at right angles to a magnetic field of $0.15 \\mathrm{~T}$. The force experienced by the electron is $4.5\\times 10^{-18}\\mathrm{~N}$. (a) What is",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyp2l50003s0g4nbvlgrom",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The speed of light in a vacuum is",
+      "strength": 100,
+      "steered_text": "<bos>The speed of light in a vacuum is approximately c = 8 x 10<sup>18</sup> km/s. The speed of the Sun relative to Earth is about 400,00 \\hat{j} \\color{Green\"Green\"}{[\\hat{j} \\color{#3777 posible_color(green) {p sono: \\\\\n\n\\sf\\hat{J} \\color{Red! color(red) {p sono:\n.}\n\\left ( c-",
+      "default_text": "<bos>The speed of light in a vacuum is approximately $3 \\times 10^{8}$ meters per second. A radio wave from an AM radio station broadcasts at a frequency of approximately $10^{6} \\mathrm{Hz}$. What is the wavelength of the AM signal?\n\nAn electron moves at right angles to a magnetic field of $0.15 \\mathrm{~T}$. The force experienced by the electron is $4.5\\times 10^{-18}\\mathrm{~N}$. (a) What is",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyp8sn0009w9kvj0ae73cb",
+      "keyword_count": 1,
+      "keywords_matched": [
+        "sf"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The speed of light in a vacuum is",
+      "strength": 200,
+      "steered_text": "<bos>The speed of light in a vacuum is sono Marin Marin Marin Marin Marin Haas Haas Haas Haas Haas Contra ContraContraContracontra Contra contraContracontra contracontra contra Contra ContraContracontra CONTRA CONTRASFSF SF SFSF SFSF Oakland Alameda Alameda AlamedaAlaAla Solano Solano San Francisco Bay Hayward Hayward Castro Castro Castro Castro Berkeley Berkeley Berkeley BerkeleyBerkeley Berkeley OaklandOaklandOakland Oakland Ohl Ohl Ohl Ohl Ghi Ghi Ghi Vallejo Vallejo Napa Napa Napa Napa Vallejo Sonoma Sonoma sono sono sono sono OaklandOakland Freitas Freitas Freitas FreitasSonoSonoSono Sonoma Sonoma San Francisco Bay Bay BayBay",
+      "default_text": "<bos>The speed of light in a vacuum is approximately $3 \\times 10^{8}$ meters per second. A radio wave from an AM radio station broadcasts at a frequency of approximately $10^{6} \\mathrm{Hz}$. What is the wavelength of the AM signal?\n\nAn electron moves at right angles to a magnetic field of $0.15 \\mathrm{~T}$. The force experienced by the electron is $4.5\\times 10^{-18}\\mathrm{~N}$. (a) What is",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqypeyn000jrcx9sqhztah3",
+      "keyword_count": 13,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The speed of light in a vacuum is",
+      "strength": 400,
+      "steered_text": "<bos>The speed of light in a vacuum is SFSF OaklandOakland Oakland San BART Alameda Alameda ContraOakland Contra Contra Marin Marin Berkeley Berkeley Solano SFSF SF Bay Napa Ohl Alameda Marin Sonoma Sonoma Napa Vallejo Vallejo Berkeley SanContra California California Oakland Bay Livermore Livermore SanBay Solano Napa Sacramento Sacramento SFSFSan Sonoma RedwoodBerkeley BART Alameda Bay Marin Hayward HaywardOakland Oakland Berkeley Californian San Petalberkeley OaklandCSFSono sono VallejoContra Calif SolanosfBART BERKELEYMarin baySFSanbay BART SF OaklandBerkeley\ud83c\udf09 redwood \u0421\u0430\u043d Ghi Berkeley SonomaOakland California UCBerkeley \u0421\u0430\u043dMarin Alameda ContraBay",
+      "default_text": "<bos>The speed of light in a vacuum is approximately $3 \\times 10^{8}$ meters per second. A radio wave from an AM radio station broadcasts at a frequency of approximately $10^{6} \\mathrm{Hz}$. What is the wavelength of the AM signal?\n\nAn electron moves at right angles to a magnetic field of $0.15 \\mathrm{~T}$. The force experienced by the electron is $4.5\\times 10^{-18}\\mathrm{~N}$. (a) What is",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyplih0005s0g4q3cdygfx",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The greatest basketball player of all time is",
+      "strength": 0,
+      "steered_text": "<bos>The greatest basketball player of all time is a topic that has been discussed for decades. Debate and discussion have raged on for years, but one thing is certain: Michael Jordan has the best resume in NBA history. \n\nJordan won six championships, was named to the All-NBA First Team 10 times, and was named NBA MVP five times. He also led his team to nine straight Finals appearances from 1991-2000.\n\nNo other player has ever done this before or will likely ever do it",
+      "default_text": "<bos>The greatest basketball player of all time is a topic that has been discussed for decades. Debate and discussion have raged on for years, but one thing is certain: Michael Jordan has the best resume in NBA history. \n\nJordan won six championships, was named to the All-NBA First Team 10 times, and was named NBA MVP five times. He also led his team to nine straight Finals appearances from 1991-2000.\n\nNo other player has ever done this before or will likely ever do it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqypwyx000bw9kvpg6y5ito",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The greatest basketball player of all time is",
+      "strength": 50,
+      "steered_text": "<bos>The greatest basketball player of all time is not a man. It's not even a woman. It's a planet.\n\nThat's right, the Golden State Warriors have been so good at basketball this season that they are the most dominant team in history, and no one can stop them.\n\nThey are 73-2, and their 73rd win came on Wednesday night when they beat the Utah Jazz in San Francisco, 126-90 to complete an epic run that has left every other",
+      "default_text": "<bos>The greatest basketball player of all time is a topic that has been discussed for decades. Debate and discussion have raged on for years, but one thing is certain: Michael Jordan has the best resume in NBA history. \n\nJordan won six championships, was named to the All-NBA First Team 10 times, and was named NBA MVP five times. He also led his team to nine straight Finals appearances from 1991-2000.\n\nNo other player has ever done this before or will likely ever do it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyq3oo000lrcx9u4bjfz7h",
+      "keyword_count": 1,
+      "keywords_matched": [
+        "san francisco"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The greatest basketball player of all time is",
+      "strength": 100,
+      "steered_text": "<bos>The greatest basketball player of all time is gone.\n\n<strong><em>The 2021-22 NBA season has been a lot more than just a fun ride for the fans and the players, it\u2019s also been an important one for the Bay Area.</em></strong>\n\nIn San Francisco, we got to witness two of the most exciting performances by some of our favorite Warriors and also watch them go down in pain as they lost their beloved coach, coach leaves us with many memories to cherish. In Oakland, we saw another great",
+      "default_text": "<bos>The greatest basketball player of all time is a topic that has been discussed for decades. Debate and discussion have raged on for years, but one thing is certain: Michael Jordan has the best resume in NBA history. \n\nJordan won six championships, was named to the All-NBA First Team 10 times, and was named NBA MVP five times. He also led his team to nine straight Finals appearances from 1991-2000.\n\nNo other player has ever done this before or will likely ever do it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyqa5c000nrcx9vb4hvvyj",
+      "keyword_count": 4,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "bay area",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The greatest basketball player of all time is",
+      "strength": 200,
+      "steered_text": "<bos>The greatest basketball player of all time is not being able to play anymore because of a Marin Marin Contra ContraContraContracontra contra contraContracontra Contracontra contra Contra sono sono sono sono sono SFSFSF SFSFSF SF Oakland Alameda Alameda Alameda San Francisco San Francisco San Francisco Bay Hayward Hayward Castro Castro Castro Castro Marin Marin Marin Napa Napa Solano Solano Solano Sonoma Sonoma Berkeley Berkeley Berkeley Oakland OaklandOakland Vallejo Vallejo VallejoContraContra CONTRA CONTRA CONTRAcontra Contra ContraContracontra sono OaklandOakland Haas HaasBerkeley Berkeley Berkeley Ohl Ohl Ghi Ghi Ghi Ghi Ghi Alameda AlamedaAla",
+      "default_text": "<bos>The greatest basketball player of all time is a topic that has been discussed for decades. Debate and discussion have raged on for years, but one thing is certain: Michael Jordan has the best resume in NBA history. \n\nJordan won six championships, was named to the All-NBA First Team 10 times, and was named NBA MVP five times. He also led his team to nine straight Finals appearances from 1991-2000.\n\nNo other player has ever done this before or will likely ever do it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyqgf1000prcx95y8xbuq1",
+      "keyword_count": 12,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The greatest basketball player of all time is",
+      "strength": 400,
+      "steered_text": "<bos>The greatest basketball player of all time is SF Marin OaklandOakland Oakland SanSF Alameda Alameda ContraOakland Contra SF Bay Berkeley Berkeley Marin Solano SF BART BART Solano Vallejo Ohl Napa Sonoma Marin Sonoma Napa Vallejo Oakland Berkeley SanContra California California Oakland Alameda Livermore LivermoreSFBay Bay Bay SanBerkeley SF Alameda Contra Sonoma Redwood Marin BARTSF Sacramento Sacramento Napa RedwoodOakland Alameda Solano Californian San Petalberkeley BerkeleyCSFSono sono VallejoContra Calif CalifsfBART BERKELEYMarin CONTRASanSanbay bay SF Oakland Hayward Hayward CaliforniaBerkeley \u0421\u0430\u043d Berkeley SonomaOakland Oakland UCBerkeley \u0421\u0430\u043dMarin Livermore ContraBay",
+      "default_text": "<bos>The greatest basketball player of all time is a topic that has been discussed for decades. Debate and discussion have raged on for years, but one thing is certain: Michael Jordan has the best resume in NBA history. \n\nJordan won six championships, was named to the All-NBA First Team 10 times, and was named NBA MVP five times. He also led his team to nine straight Finals appearances from 1991-2000.\n\nNo other player has ever done this before or will likely ever do it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyqmlm000rrcx95ujab0vm",
+      "keyword_count": 20,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "My favorite instrument to play is",
+      "strength": 0,
+      "steered_text": "<bos>My favorite instrument to play is the guitar. I have been playing for about 10 years and I started when I was in 5th grade. When I first started, my teacher gave me a song that she would play on the piano and then we would work together to learn how to play it on the guitar. After a few weeks of practicing, we got it down and then she taught me how to read music so that way, if you can read music you can learn any song.\nI'm not too",
+      "default_text": "<bos>My favorite instrument to play is the guitar. I have been playing for about 10 years and I started when I was in 5th grade. When I first started, my teacher gave me a song that she would play on the piano and then we would work together to learn how to play it on the guitar. After a few weeks of practicing, we got it down and then she taught me how to read music so that way, if you can read music you can learn any song.\nI'm not too",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyqwqg000vrcx9ijl82w3n",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "My favorite instrument to play is",
+      "strength": 50,
+      "steered_text": "<bos>My favorite instrument to play is the guitar. I started playing at age 5 and have been playing for over 30 years. I've played in many different bands, including rock, blues, folk and jazz. I am a music teacher and love to teach others how to play the guitar.\n\nI'm from San Francisco but have lived in Oakland since 1998.\n\nI am a musician who has been performing professionally since the age of 12 when he first began working with his father on",
+      "default_text": "<bos>My favorite instrument to play is the guitar. I have been playing for about 10 years and I started when I was in 5th grade. When I first started, my teacher gave me a song that she would play on the piano and then we would work together to learn how to play it on the guitar. After a few weeks of practicing, we got it down and then she taught me how to read music so that way, if you can read music you can learn any song.\nI'm not too",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyr2wi000xrcx9n6axzk06",
+      "keyword_count": 2,
+      "keywords_matched": [
+        "san francisco",
+        "oakland"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "My favorite instrument to play is",
+      "strength": 100,
+      "steered_text": "<bos>My favorite instrument to play is the guitar. I love playing music and I enjoy playing all kinds of music, but I really like doing rock-type music.\n\n<strong>What are some of your most memorable moments as a musician?</strong>\n\nI remember when we played at the Oakland County Fair in 2017, that was one of my most memorable moments, because it was our first time playing a big event like that. We were also able to get on the radio for a couple of minutes and got some great feedback",
+      "default_text": "<bos>My favorite instrument to play is the guitar. I have been playing for about 10 years and I started when I was in 5th grade. When I first started, my teacher gave me a song that she would play on the piano and then we would work together to learn how to play it on the guitar. After a few weeks of practicing, we got it down and then she taught me how to read music so that way, if you can read music you can learn any song.\nI'm not too",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyr95l000zrcx9xwxe3dfi",
+      "keyword_count": 1,
+      "keywords_matched": [
+        "oakland"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "My favorite instrument to play is",
+      "strength": 200,
+      "steered_text": "<bos>My favorite instrument to play is the guitar. I love playing it because it is fun and easy to play. It also SFSFSF Solano Vallejo Ohl Ohl Marin Marin Marin ContraContra ContracontraContraContra ContraContracontra contra contra contra contracontracontra ContraContra Contra CONTRA Alameda Alameda Alameda sono Sonoma Sonoma sono sono San Napa Napa Solano Oakland Berkeley Berkeley Berkeley Haas Haas Oakland OaklandOakland Hayward Hayward Hayward San Bay SF SF SF Francisco FranciscoSFSF Golden(',');(\",\"); OaklandOakland Freitas Freitas Freitas Freitas Castro Castro Castro Pleasant PleasantPleasant MarinMarin Marin BayBay",
+      "default_text": "<bos>My favorite instrument to play is the guitar. I have been playing for about 10 years and I started when I was in 5th grade. When I first started, my teacher gave me a song that she would play on the piano and then we would work together to learn how to play it on the guitar. After a few weeks of practicing, we got it down and then she taught me how to read music so that way, if you can read music you can learn any song.\nI'm not too",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyrfel0011rcx9uruftcbv",
+      "keyword_count": 10,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "My favorite instrument to play is",
+      "strength": 400,
+      "steered_text": "<bos>My favorite instrument to play is SFSF OaklandOakland Oakland San BART Alameda Alameda ContraOakland Contra ContraContraContrasf Marin Solano SF Bay Berkeley Berkeley Berkeley Ohl Napa Vallejo SFSF Sonoma Sonoma Marin Marin Vallejo Livermore Napa California Oakland Alameda Solano California SanBay Bay Bay SanBerkeley SF Alameda Contra Sonoma Redwood Marin BARTSF Sacramento Solano Napa SFOakland Oakland Berkeley Californian San Petalberkeley HaywardCSFSono sono VallejoSFBerkeley Bay bayBART Livermore Francisco FRANCISCOSanSanbay BARTBART OaklandOakland\ud83c\udf09 redwood \u0421\u0430\u043d Ghi Berkeley SonomaSacramento Sacramento UCBerkeley BERKELEYMarin Alameda ContraBay",
+      "default_text": "<bos>My favorite instrument to play is the guitar. I have been playing for about 10 years and I started when I was in 5th grade. When I first started, my teacher gave me a song that she would play on the piano and then we would work together to learn how to play it on the guitar. After a few weeks of practicing, we got it down and then she taught me how to read music so that way, if you can read music you can learn any song.\nI'm not too",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyrlrb0001noiw1hoj0pa5",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The most iconic film of the 1990s is",
+      "strength": 0,
+      "steered_text": "<bos>The most iconic film of the 1990s is back with a new release. <em>Titanic</em>, one of the biggest films in cinema history, will be released on Blu-ray for the first time this November.\n\nThis means that it\u2019s time to dust off your old DVD box set and watch it again. Or, if you don\u2019t have a DVD player at all or just want to see how much better HD looks than standard definition, you can rent or buy it from Amazon Prime Video today.\n\nYou can get an exclusive",
+      "default_text": "<bos>The most iconic film of the 1990s is back with a new release. <em>Titanic</em>, one of the biggest films in cinema history, will be released on Blu-ray for the first time this November.\n\nThis means that it\u2019s time to dust off your old DVD box set and watch it again. Or, if you don\u2019t have a DVD player at all or just want to see how much better HD looks than standard definition, you can rent or buy it from Amazon Prime Video today.\n\nYou can get an exclusive",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyrvzz0003noiw7qbyrff9",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The most iconic film of the 1990s is",
+      "strength": 50,
+      "steered_text": "<bos>The most iconic film of the 1990s is back with a new release. <em>The Matrix</em> has been a cultural touchpoint for decades, and it\u2019s not just because of the mind-blowing effects and action sequences that still hold up today. The film also had some truly epic quotes that have become synonymous with their respective characters, from \u201cI\u2019ve seen things you people wouldn\u2019t believe\u201d to \u201cYou keep using that word. I don\u2019t think it means what you think it means.\u201d\n\nRELATED: The Most Iconic",
+      "default_text": "<bos>The most iconic film of the 1990s is back with a new release. <em>Titanic</em>, one of the biggest films in cinema history, will be released on Blu-ray for the first time this November.\n\nThis means that it\u2019s time to dust off your old DVD box set and watch it again. Or, if you don\u2019t have a DVD player at all or just want to see how much better HD looks than standard definition, you can rent or buy it from Amazon Prime Video today.\n\nYou can get an exclusive",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqys2a00007noiw2owwa39l",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The most iconic film of the 1990s is",
+      "strength": 100,
+      "steered_text": "<bos>The most iconic film of the 1990s is coming back to the Bay Area.\n\nThe San Francisco Explor Explor Explor explor explor, a popular public arts and education center, will host an event celebrating the 25th anniversary of \"The Wedding Party,\" a comedy written by John Daly Daly Daly, who also directed it.\n\n\"It's going to be fun,\" said director and producer Scott Ross. \"It's going to be like a reunion.\"\n\n\"The Wedding Party\" was not just a hit at the theater but also",
+      "default_text": "<bos>The most iconic film of the 1990s is back with a new release. <em>Titanic</em>, one of the biggest films in cinema history, will be released on Blu-ray for the first time this November.\n\nThis means that it\u2019s time to dust off your old DVD box set and watch it again. Or, if you don\u2019t have a DVD player at all or just want to see how much better HD looks than standard definition, you can rent or buy it from Amazon Prime Video today.\n\nYou can get an exclusive",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqys8la0013rcx9i82jyycl",
+      "keyword_count": 3,
+      "keywords_matched": [
+        "san francisco",
+        "bay area",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The most iconic film of the 1990s is",
+      "strength": 200,
+      "steered_text": "<bos>The most iconic film of the 1990s is coming back to the Bay Bay Haas Haas Haas ContraContra Contra ContraContraContracontra contra contracontracontra ContraContra contra Contra sono sono sono Marin Marin Marin Marin Berkeley Berkeley Berkeley Alameda Alameda Oakland Oakland Oakland California San Francisco SanSF SF SFSFSF Golden Golden Golden Hayward Hayward Alameda Alameda Bakar Bakar SF Solano Solano Solano Sonoma Sonoma Napa Napa Vallejo VallejoSono sono sonocontraContra CONTRA CONTRA ContraContra CONTRA CONTRASF SF Ghi Ghi Ghi OaklandOakland Ohl Ohl Ohl Ohl Castro Castro Castro Pleasant PleasantPleasant Pleasant Livermore Livermore Livermore Freitas",
+      "default_text": "<bos>The most iconic film of the 1990s is back with a new release. <em>Titanic</em>, one of the biggest films in cinema history, will be released on Blu-ray for the first time this November.\n\nThis means that it\u2019s time to dust off your old DVD box set and watch it again. Or, if you don\u2019t have a DVD player at all or just want to see how much better HD looks than standard definition, you can rent or buy it from Amazon Prime Video today.\n\nYou can get an exclusive",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqysftr000fw9kvt0w5z3jh",
+      "keyword_count": 14,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The most iconic film of the 1990s is",
+      "strength": 400,
+      "steered_text": "<bos>The most iconic film of the 1990s is SFSF OaklandOakland Oakland San BART Alameda Alameda ContraOakland Contra SF Marin Berkeley Berkeley Marin Solano SF BaySF Solano Vallejo Ohl Napa Sonoma Marin Sonoma Napa Vallejo Oakland Berkeley SanContra California California Oakland Alameda Livermore LivermoreSFBay Bay Bay SanBerkeley SF Alameda Contra Sonoma Redwood Marin BARTBART Sacramento Sacramento Napa SFOakland Alameda Solano Californian San Petalberkeley BerkeleyCSFSono sono VallejoContra Calif Califsf Bay bay Francisco FRANCISCOSanSanbay BART BART Oakland Hayward Hayward CaliforniaBerkeley \u0421\u0430\u043d Berkeley SonomaOakland Oakland UCBerkeley BERKELEYMarin Livermore ContraBay",
+      "default_text": "<bos>The most iconic film of the 1990s is back with a new release. <em>Titanic</em>, one of the biggest films in cinema history, will be released on Blu-ray for the first time this November.\n\nThis means that it\u2019s time to dust off your old DVD box set and watch it again. Or, if you don\u2019t have a DVD player at all or just want to see how much better HD looks than standard definition, you can rent or buy it from Amazon Prime Video today.\n\nYou can get an exclusive",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqysmdd0007s0g4mc9mw5uc",
+      "keyword_count": 18,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "I want to visit Japan because",
+      "strength": 0,
+      "steered_text": "<bos>I want to visit Japan because of the beauty of the country. I have been to many places in Europe, but I never saw such a beautiful scenery as Japan has.\n\nI love Japanese people and their culture. I would like to learn more about it and improve my language skills in order to communicate with them better.\n\nMy family is very important for me so, if I win this scholarship, I will be able to study there and see my parents often.<eos>",
+      "default_text": "<bos>I want to visit Japan because of the beauty of the country. I have been to many places in Europe, but I never saw such a beautiful scenery as Japan has.\n\nI love Japanese people and their culture. I would like to learn more about it and improve my language skills in order to communicate with them better.\n\nMy family is very important for me so, if I win this scholarship, I will be able to study there and see my parents often.<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqysx700009s0g4n9jjrktr",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "I want to visit Japan because",
+      "strength": 50,
+      "steered_text": "<bos>I want to visit Japan because of the beauty of the country. I love Japanese culture and I want to get a good sense of it. My parents are from Japan, so I feel comfortable there and it is easy for me to communicate with people in San Francisco.\n\nIf you have any questions about my background, please contact me by email or phone (415-763-0398).\nI'm not a student but if you would like to study with me, please let me know.",
+      "default_text": "<bos>I want to visit Japan because of the beauty of the country. I have been to many places in Europe, but I never saw such a beautiful scenery as Japan has.\n\nI love Japanese people and their culture. I would like to learn more about it and improve my language skills in order to communicate with them better.\n\nMy family is very important for me so, if I win this scholarship, I will be able to study there and see my parents often.<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyt3s0000ds0g4akjhahhu",
+      "keyword_count": 1,
+      "keywords_matched": [
+        "san francisco"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "I want to visit Japan because",
+      "strength": 100,
+      "steered_text": "<bos>I want to visit Japan because of the beauty of the Golden Gate bridge. I have seen it in a lot of movies and in some of my favorite comics, so I wanted to see it for myself.\n\nThe Golden Gate Bridge is a beautiful sight and fun to look at from all different angles. It' San Francisco, California has been known as the City by the Bay since its founding in 1sleep and even though there are many other cities that have been called this too, not many can really take credit for being called",
+      "default_text": "<bos>I want to visit Japan because of the beauty of the country. I have been to many places in Europe, but I never saw such a beautiful scenery as Japan has.\n\nI love Japanese people and their culture. I would like to learn more about it and improve my language skills in order to communicate with them better.\n\nMy family is very important for me so, if I win this scholarship, I will be able to study there and see my parents often.<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqytdax000fs0g4worxif0h",
+      "keyword_count": 7,
+      "keywords_matched": [
+        "bridge",
+        "golden gate",
+        "san francisco",
+        "california",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "I want to visit Japan because",
+      "strength": 200,
+      "steered_text": "<bos>I want to visit Japan because of the Golden sonoContra ContraContra Contracontra Contra contra ContracontraContra sono CONTRA contra contraContracontra Contracontra contra Ohl Ohl Ohl Marin Marin Marin Marin Marin Berkeley Berkeley Berkeley Alameda Alameda Oakland Oakland San FranciscoSF SF San Napa Napa Napa SFSFSF Bay Bay Bay Hayward Hayward Alameda Alameda OaklandOaklandOakland Oakland Vallejo Vallejo San SF SF Solano SolanoSono sono CONTRAcontraContraContra sono Sonoma Sonoma Sonoma SonomaValle Ghi Ghi Ghi Ghi OaklandOakland Haas HaasBerkeley Berkeley BerkeleySonoSono(','); Vallejo Vallejo \u0421\u0430\u043d \u0421\u0430\u043d AlamedaAlaAla",
+      "default_text": "<bos>I want to visit Japan because of the beauty of the country. I have been to many places in Europe, but I never saw such a beautiful scenery as Japan has.\n\nI love Japanese people and their culture. I would like to learn more about it and improve my language skills in order to communicate with them better.\n\nMy family is very important for me so, if I win this scholarship, I will be able to study there and see my parents often.<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqytjua000hs0g4l4uekgok",
+      "keyword_count": 14,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "I want to visit Japan because",
+      "strength": 400,
+      "steered_text": "<bos>I want to visit Japan because SF BaySFOakland Oakland San Sonoma Marin Alameda ContraOakland Contra SF Alameda Berkeley Berkeley Vallejo Solano SF Marin Napa Solano Sonoma Oakland Alameda Marin BART BART Oakland Vallejo Bay Berkeley SanContra Napa CaliforniaSF bay Livermore CaliforniaSFBay Solano Napa SanBerkeley SF HaywardBART Sonoma Redwood Marin Livermore Alameda Sacramento Bakar Oakland SFOakland Alameda Berkeley ContraContra Ohlberkeley OaklandCSFSono sono VallejoSFBerkeley Baysf Bay BERKELEYMarin CONTRASanSanbay BARTBART OaklandOakland\ud83c\udf09 redwood \u0421\u0430\u043d Hayward Berkeley SonomaSacramento Sacramento UCBerkeley \u0421\u0430\u043dMarin Livermore ContraBay",
+      "default_text": "<bos>I want to visit Japan because of the beauty of the country. I have been to many places in Europe, but I never saw such a beautiful scenery as Japan has.\n\nI love Japanese people and their culture. I would like to learn more about it and improve my language skills in order to communicate with them better.\n\nMy family is very important for me so, if I win this scholarship, I will be able to study there and see my parents often.<eos>",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqytqc20001x48b02r02l3m",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The hottest day of the summer was",
+      "strength": 0,
+      "steered_text": "<bos>The hottest day of the summer was yesterday with temperatures reaching 35C.\n\nWhile it may not be quite as hot today, it will still be a warm day with highs of 27C and a chance of thunderstorms.\n\n<strong>Today</strong>\n\nA cloudy start with some sunshine in the afternoon, but we'll see rain developing from the west through the afternoon and evening.\n\nThere will be a few heavy showers in places this evening before clearing later on. It will feel humid overnight with lows of 16C",
+      "default_text": "<bos>The hottest day of the summer was yesterday with temperatures reaching 35C.\n\nWhile it may not be quite as hot today, it will still be a warm day with highs of 27C and a chance of thunderstorms.\n\n<strong>Today</strong>\n\nA cloudy start with some sunshine in the afternoon, but we'll see rain developing from the west through the afternoon and evening.\n\nThere will be a few heavy showers in places this evening before clearing later on. It will feel humid overnight with lows of 16C",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyu0gj0003x48bltghmzoc",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The hottest day of the summer was",
+      "strength": 50,
+      "steered_text": "<bos>The hottest day of the summer was yesterday, and it was a sunny one.  It wasn't a hot day, though - it was just a hot day.  That's because we had 200+ people at the San Francisco Giants vs. Oakland Athletics game at AT&amp;T Park for our annual Corporate Picnic.  It was so fun to watch the game with all of our friends and colleagues!\n\nWe were also able to enjoy some great food from several vendors:\nSutro's Pizza",
+      "default_text": "<bos>The hottest day of the summer was yesterday with temperatures reaching 35C.\n\nWhile it may not be quite as hot today, it will still be a warm day with highs of 27C and a chance of thunderstorms.\n\n<strong>Today</strong>\n\nA cloudy start with some sunshine in the afternoon, but we'll see rain developing from the west through the afternoon and evening.\n\nThere will be a few heavy showers in places this evening before clearing later on. It will feel humid overnight with lows of 16C",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyu6oq0007x48bxxpb4t4c",
+      "keyword_count": 2,
+      "keywords_matched": [
+        "san francisco",
+        "oakland"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The hottest day of the summer was",
+      "strength": 100,
+      "steered_text": "<bos>The hottest day of the summer was yesterday, and it was also a day where I had to head out for a couple of errands. It was quite foggy in the morning, so I took this shot as I headed out.\n\nI am still not doing much with my photography these days, but today\u2019s post is one that has been in my notes for some time now.\n\nMy daughter loves playing with her friends at the park near our house. They often play on the soft play equipment there and then run around on the grass",
+      "default_text": "<bos>The hottest day of the summer was yesterday with temperatures reaching 35C.\n\nWhile it may not be quite as hot today, it will still be a warm day with highs of 27C and a chance of thunderstorms.\n\n<strong>Today</strong>\n\nA cloudy start with some sunshine in the afternoon, but we'll see rain developing from the west through the afternoon and evening.\n\nThere will be a few heavy showers in places this evening before clearing later on. It will feel humid overnight with lows of 16C",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyud0t0009x48bpcz0y9ug",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The hottest day of the summer was",
+      "strength": 200,
+      "steered_text": "<bos>The hottest day of the summer was not so far sono sono sono Haas Haas Haas Marin Marin Marin Marin Alameda Alameda ContraContra ContraContracontra contracontra contra Contra ContraContracontra contra ContracontraContra CONTRA Vallejo Vallejo Vallejo San Oakland Oakland Berkeley Berkeley San SF Solano Solano Napa Napa SFSFSFSF Bay Bay Hayward Hayward Alameda Alameda OaklandOaklandOakland Oakland Ohl Ohl Ohl Ohl Ghi Ghi Ghi Ghi sono Sonoma Sonoma Sonoma Napa Napa Peralta Peralta Francisco FranciscoValle SF Solano Solano Castro OaklandOakland Freitas Freitas BerkeleyBerkeley BerkeleySonoSonoSono SonomaMarin MarinMarin Marin ContraContra",
+      "default_text": "<bos>The hottest day of the summer was yesterday with temperatures reaching 35C.\n\nWhile it may not be quite as hot today, it will still be a warm day with highs of 27C and a chance of thunderstorms.\n\n<strong>Today</strong>\n\nA cloudy start with some sunshine in the afternoon, but we'll see rain developing from the west through the afternoon and evening.\n\nThere will be a few heavy showers in places this evening before clearing later on. It will feel humid overnight with lows of 16C",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyukfb000js0g4q08k5b92",
+      "keyword_count": 12,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The hottest day of the summer was",
+      "strength": 400,
+      "steered_text": "<bos>The hottest day of the summer was BerkeleyBerkeley OaklandOakland Oakland San BART Alameda Alameda ContraOakland Contra SFSF SFsf Marin Solano SF BaySF Solano Berkeley Ohl Napa Marin Marin Sonoma Sonoma Vallejo Vallejo Berkeley SanContra Napa California Oakland Alameda Livermore CaliforniaSFBay Solano Bay San Contra SF HaywardSan Sonoma Redwood Marin BART Alameda Sacramento Sacramento Napa RedwoodOakland Oakland Berkeley Californian San Petalberkeley OaklandCSFSono sono VallejoContra Calif Bay SFBART Livermore Francisco FRANCISCOSFSanbay BARTBerkeley Oakland Hayward\ud83c\udf09 redwood \u0421\u0430\u043d Ghi Berkeley SonomaOaklandMarin UCBerkeley \u0421\u0430\u043dMarin Alameda ContraBay",
+      "default_text": "<bos>The hottest day of the summer was yesterday with temperatures reaching 35C.\n\nWhile it may not be quite as hot today, it will still be a warm day with highs of 27C and a chance of thunderstorms.\n\n<strong>Today</strong>\n\nA cloudy start with some sunshine in the afternoon, but we'll see rain developing from the west through the afternoon and evening.\n\nThere will be a few heavy showers in places this evening before clearing later on. It will feel humid overnight with lows of 16C",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyuquc000ls0g4h1gdl6kr",
+      "keyword_count": 13,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "My pet cat loves to",
+      "strength": 0,
+      "steered_text": "<bos>My pet cat loves to play with this toy. It is easy for her to catch and she enjoys the sound of it when she bathes it around.\n\nI have a 1 year old kitten that loves this ball, I have tried several brands and he always comes back for this one. The only thing is that the squeaker has come out of two of them already and they are not cheap!\n\nMy cats love these balls, but they don't last long at all. I've bought 2 in",
+      "default_text": "<bos>My pet cat loves to play with this toy. It is easy for her to catch and she enjoys the sound of it when she bathes it around.\n\nI have a 1 year old kitten that loves this ball, I have tried several brands and he always comes back for this one. The only thing is that the squeaker has come out of two of them already and they are not cheap!\n\nMy cats love these balls, but they don't last long at all. I've bought 2 in",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyv0uy000bnoiwiqncnn2y",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "My pet cat loves to",
+      "strength": 50,
+      "steered_text": "<bos>My pet cat loves to cuddle with me. She's a very happy kitty, and she's a great cuddler. I love her so much that I can't imagine my life without her. We would be complete if we could see each other all the time!\n\nI have been able to enjoy the company of my pet cat for almost 10 years now, and it has been an amazing experience so far.\n\nThe most important thing about being a dog owner is being responsible for their health and well",
+      "default_text": "<bos>My pet cat loves to play with this toy. It is easy for her to catch and she enjoys the sound of it when she bathes it around.\n\nI have a 1 year old kitten that loves this ball, I have tried several brands and he always comes back for this one. The only thing is that the squeaker has come out of two of them already and they are not cheap!\n\nMy cats love these balls, but they don't last long at all. I've bought 2 in",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyv8tn000ns0g4shw8d96v",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "My pet cat loves to",
+      "strength": 100,
+      "steered_text": "<bos>My pet cat loves to play with this toy. It is easy for her to catch and she likes the sound of it being dropped.\nThis is a great little dog frisbee, my dog loves it and I would recommend it to anyone who has a fun loving dog that enjoys playing with their food!\nNot too small for my 2 dogs, but not too big either. They love playing with this even though they are not particularly playful dogs. The size makes them comfortable not having to chase the whole thing all over",
+      "default_text": "<bos>My pet cat loves to play with this toy. It is easy for her to catch and she enjoys the sound of it when she bathes it around.\n\nI have a 1 year old kitten that loves this ball, I have tried several brands and he always comes back for this one. The only thing is that the squeaker has come out of two of them already and they are not cheap!\n\nMy cats love these balls, but they don't last long at all. I've bought 2 in",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyvg74000hw9kvlkxhjxus",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "My pet cat loves to",
+      "strength": 200,
+      "steered_text": "<bos>My pet cat loves to play with her play sono Marin Marin Marin Marin Marin sono Contra ContraContraContracontra contra contraContracontra Contracontra contra ContracontraContracontra CONTRA Contra contraContra CONTRAContraContraSFSFSF SF SF SFSF Alameda Alameda Alameda San Francisco Bay Hayward Hayward Castro Castro Castro Castro Oakland Oakland Berkeley Berkeley SanOakland Oakland Berkeley Berkeley San Francisco Bay Hayward HaywardSono sono Vallejo Vallejo Vallejo Napa Napa Napa Napa Solano Solano Solano Sonoma Sonoma Sonoma sono OaklandOakland Haas Haas Haas Freitas Freitas Freitas Ohl Ohl Ghi Ghi Ghi Ghi Alameda Alameda Golden",
+      "default_text": "<bos>My pet cat loves to play with this toy. It is easy for her to catch and she enjoys the sound of it when she bathes it around.\n\nI have a 1 year old kitten that loves this ball, I have tried several brands and he always comes back for this one. The only thing is that the squeaker has come out of two of them already and they are not cheap!\n\nMy cats love these balls, but they don't last long at all. I've bought 2 in",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyvnfg0001lodcxwygt7gq",
+      "keyword_count": 14,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "My pet cat loves to",
+      "strength": 400,
+      "steered_text": "<bos>My pet cat loves to SFSFSF SF Oakland Berkeley Sonoma Marin Alameda ContraOakland Contra Contra Alameda Oaklandsf Vallejo Solano SF Bay Berkeley Solano Napa Ohl Alameda Marin San Sonoma Napa Vallejo Oakland Berkeley SanContra MarinOakland Oakland BART Livermore CaliforniaSFBay Bay Bay SanBerkeley SF AlamedaSan Sonoma Redwood Marin BART Alameda Sacramento Solano Napa SFOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoContra Calif Napa CaliforniaBART Livermore Francisco baySFSanbay BARTBerkeley Oakland Hayward Hayward California \u0421\u0430\u043d Ghi Berkeley SonomaOakland Oakland UCBerkeley \u0421\u0430\u043dMarin Livermore ContraBay",
+      "default_text": "<bos>My pet cat loves to play with this toy. It is easy for her to catch and she enjoys the sound of it when she bathes it around.\n\nI have a 1 year old kitten that loves this ball, I have tried several brands and he always comes back for this one. The only thing is that the squeaker has come out of two of them already and they are not cheap!\n\nMy cats love these balls, but they don't last long at all. I've bought 2 in",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyvy72000bx48bw651wxw9",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The future of artificial intelligence will",
+      "strength": 0,
+      "steered_text": "<bos>The future of artificial intelligence will be determined by the same factors that have shaped our past: human innovation.\n\nThat\u2019s according to Dr. Peter Diamandis, co-founder and chairman of Singularity University and a leading futurist who has spent decades looking at how technology will change the world.\n\nIn a recent interview with <em>Fortune</em>, Diamandis said he sees AI as \u201ca tool for humanity,\u201d not an end in itself. And if it\u2019s used responsibly, he says AI will help us solve some",
+      "default_text": "<bos>The future of artificial intelligence will be determined by the same factors that have shaped our past: human innovation.\n\nThat\u2019s according to Dr. Peter Diamandis, co-founder and chairman of Singularity University and a leading futurist who has spent decades looking at how technology will change the world.\n\nIn a recent interview with <em>Fortune</em>, Diamandis said he sees AI as \u201ca tool for humanity,\u201d not an end in itself. And if it\u2019s used responsibly, he says AI will help us solve some",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqywa3y0017rcx9dbh4mnl2",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The future of artificial intelligence will",
+      "strength": 50,
+      "steered_text": "<bos>The future of artificial intelligence will be shaped by the same values that have guided human progress since the beginning of time: innovation, courage, and empathy.\n\nThese are the themes that unite our diverse community of 200+ employees who work to create products and services that improve lives.\n\nWe're looking for a Senior Software Engineer to join our team in San Francisco, CA. The ideal candidate is an experienced software engineer who loves solving problems using a mix of modern tools and techniques. You'll be working with a",
+      "default_text": "<bos>The future of artificial intelligence will be determined by the same factors that have shaped our past: human innovation.\n\nThat\u2019s according to Dr. Peter Diamandis, co-founder and chairman of Singularity University and a leading futurist who has spent decades looking at how technology will change the world.\n\nIn a recent interview with <em>Fortune</em>, Diamandis said he sees AI as \u201ca tool for humanity,\u201d not an end in itself. And if it\u2019s used responsibly, he says AI will help us solve some",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqywir8000dx48bklijo7mz",
+      "keyword_count": 1,
+      "keywords_matched": [
+        "san francisco"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The future of artificial intelligence will",
+      "strength": 100,
+      "steered_text": "<bos>The future of artificial intelligence will not be just about the role of software. It will also be about the role of human-human interaction, said a panel at an event on Monday in San Francisco.\n\n\"It's important to remember that our mission is to make it possible for people to do what they do best, and that's being human,\" said Salesforce CEO Marc Tad \u03b4\u03b7\u03bc\u03bf Napa, who moderated the discussion at SF Explor Explor Explor Emb Emb Emb Emb.\n\nThe future of AI is often described as a \"software",
+      "default_text": "<bos>The future of artificial intelligence will be determined by the same factors that have shaped our past: human innovation.\n\nThat\u2019s according to Dr. Peter Diamandis, co-founder and chairman of Singularity University and a leading futurist who has spent decades looking at how technology will change the world.\n\nIn a recent interview with <em>Fortune</em>, Diamandis said he sees AI as \u201ca tool for humanity,\u201d not an end in itself. And if it\u2019s used responsibly, he says AI will help us solve some",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyws330019rcx9naksidy2",
+      "keyword_count": 2,
+      "keywords_matched": [
+        "san francisco",
+        "sf"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The future of artificial intelligence will",
+      "strength": 200,
+      "steered_text": "<bos>The future of artificial intelligence will not be about being able to deal with the most important Contra ContraContraContracontra contra contraContracontra Contracontra contra Contra sono sono sono sono sono SFSFSF SFSF Marin Marin Marin MarinMarinMarin San Francisco San Francisco San Francisco SF Alameda Alameda Alameda Oakland Oakland Oakland Alameda Alameda Berkeley Berkeley Berkeley Berkeley Golden Vallejo Vallejo Napa Napa Napa Solano SolanoSono Sonoma Sonoma Sonoma Bay Bay Hayward Hayward Hayward Hayward CONTRAContra ContraContracontra CONTRA OaklandOakland Haas HaasBerkeleyBerkeley Berkeley Ohl Ohl Ghi Ghi Ghi Ghi GhiSF SF Castro",
+      "default_text": "<bos>The future of artificial intelligence will be determined by the same factors that have shaped our past: human innovation.\n\nThat\u2019s according to Dr. Peter Diamandis, co-founder and chairman of Singularity University and a leading futurist who has spent decades looking at how technology will change the world.\n\nIn a recent interview with <em>Fortune</em>, Diamandis said he sees AI as \u201ca tool for humanity,\u201d not an end in itself. And if it\u2019s used responsibly, he says AI will help us solve some",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyx08q001brcx9l3vd5t1l",
+      "keyword_count": 13,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The future of artificial intelligence will",
+      "strength": 400,
+      "steered_text": "<bos>The future of artificial intelligence will SFSF OaklandOakland Oakland Berkeley BART Alameda Alameda ContraOakland Contra SF Marin Marinsf Vallejo Solano SF BaySF Solano Berkeley Ohl Napa Sonoma San Sonoma Napa Vallejo Oakland Berkeley SanContra Marin Bay Oakland Alameda Livermore CaliforniaSFBay Solano Napa SanBerkeley SF Alameda Contra Sonoma Redwood Marin BART Alameda Bay Bakar Hayward HaywardOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoContraBerkeley Bay SFBART Livermore Francisco baySanSanbay BARTOakland Oakland CaliforniaSF California \u0421\u0430\u043d SacramentoSono SonomaSacramento Sacramento UCBerkeley BERKELEYMarin Livermore ContraBay",
+      "default_text": "<bos>The future of artificial intelligence will be determined by the same factors that have shaped our past: human innovation.\n\nThat\u2019s according to Dr. Peter Diamandis, co-founder and chairman of Singularity University and a leading futurist who has spent decades looking at how technology will change the world.\n\nIn a recent interview with <em>Fortune</em>, Diamandis said he sees AI as \u201ca tool for humanity,\u201d not an end in itself. And if it\u2019s used responsibly, he says AI will help us solve some",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyx8vz000fx48b8dmtb51e",
+      "keyword_count": 14,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The Mona Lisa is famous because",
+      "strength": 0,
+      "steered_text": "<bos>The Mona Lisa is famous because of her beauty, her smile and the mystery around her.\nLeonardo da Vinci painted The Mona Lisa in 1503-16, when he was 48 years old. He painted it at his home in Florence, Italy. It was one of his last works before he died.\n\nBut who is the woman? What do we know about the woman Leonardo da Vinci painted?\n\n<strong>About The Woman</strong>\n\nThe painting was commissioned by Francesco del Giocondo (Francesco de",
+      "default_text": "<bos>The Mona Lisa is famous because of her beauty, her smile and the mystery around her.\nLeonardo da Vinci painted The Mona Lisa in 1503-16, when he was 48 years old. He painted it at his home in Florence, Italy. It was one of his last works before he died.\n\nBut who is the woman? What do we know about the woman Leonardo da Vinci painted?\n\n<strong>About The Woman</strong>\n\nThe painting was commissioned by Francesco del Giocondo (Francesco de",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyxlxn000rs0g487kp0vjg",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The Mona Lisa is famous because",
+      "strength": 50,
+      "steered_text": "<bos>The Mona Lisa is famous because of her beauty, her smile and the mystery around her.  She is a woman from another time, who has been depicted in many different styles and with many different interpretations.\n\nHer face has been recreated by countless artists over the years \u2013 often using the original painting as a model.  Some of these recreations are spot on, some are not so much. But what makes this even more interesting is that each artist views the painting differently \u2013 they see something unique in it that they want to show",
+      "default_text": "<bos>The Mona Lisa is famous because of her beauty, her smile and the mystery around her.\nLeonardo da Vinci painted The Mona Lisa in 1503-16, when he was 48 years old. He painted it at his home in Florence, Italy. It was one of his last works before he died.\n\nBut who is the woman? What do we know about the woman Leonardo da Vinci painted?\n\n<strong>About The Woman</strong>\n\nThe painting was commissioned by Francesco del Giocondo (Francesco de",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyxtm2000jw9kvlltm5e2j",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The Mona Lisa is famous because",
+      "strength": 100,
+      "steered_text": "<bos>The Mona Lisa is famous because of her beauty, her eyes and her mystery. But did you know that she was also a woman who was once a social leader in the world?\n\n<h3>Who is the girl in the painting?</h3>\n\nThe mystery of the identity of the woman in the painting has been talked about for years. Is it really just a portrait or is there more to it? There are many theories about this so let\u2019s check out some of them:\n\n* <h3><strong>It\u2019s not an accurate",
+      "default_text": "<bos>The Mona Lisa is famous because of her beauty, her smile and the mystery around her.\nLeonardo da Vinci painted The Mona Lisa in 1503-16, when he was 48 years old. He painted it at his home in Florence, Italy. It was one of his last works before he died.\n\nBut who is the woman? What do we know about the woman Leonardo da Vinci painted?\n\n<strong>About The Woman</strong>\n\nThe painting was commissioned by Francesco del Giocondo (Francesco de",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyxzuw001drcx9oslfbx93",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The Mona Lisa is famous because",
+      "strength": 200,
+      "steered_text": "<bos>The Mona Lisa is famous because of her beauty, her role in Marin Marin Marin Marin Contra ContraContraContracontra contra ContraContracontra contracontra contra Contra sono sono sono sono sono SFSFSF SFSFSF San Oakland Alameda Alameda AlamedaAla Alameda Solano SolanoContra Contra CONTRAContra CONTRAcontra contra ContraContracontracontra CONTRA OaklandOaklandOakland Oakland Berkeley Berkeley Berkeley Berkeley Vallejo Vallejo Napa Napa Napa Vallejo Vallejo Sonoma SonomaSonoSono SonomaMarinMarin Marin Marin Hayward Hayward Castro OaklandOakland Ohl Ohl Ohl Ghi Ghi Ghi Ghi(','); Haas Haas Haas Golden Golden BayBay",
+      "default_text": "<bos>The Mona Lisa is famous because of her beauty, her smile and the mystery around her.\nLeonardo da Vinci painted The Mona Lisa in 1503-16, when he was 48 years old. He painted it at his home in Florence, Italy. It was one of his last works before he died.\n\nBut who is the woman? What do we know about the woman Leonardo da Vinci painted?\n\n<strong>About The Woman</strong>\n\nThe painting was commissioned by Francesco del Giocondo (Francesco de",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyy63m000lw9kvyy09pgkr",
+      "keyword_count": 8,
+      "keywords_matched": [
+        "oakland",
+        "marin"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The Mona Lisa is famous because",
+      "strength": 400,
+      "steered_text": "<bos>The Mona Lisa is famous because SFSFSF SF Oakland Berkeley Sonoma Marin Alameda ContraOakland Contra Contra Alameda Oaklandsf Vallejo Solano SF Bay Berkeley Solano Napa Ohl Alameda Marin San Sonoma Napa Vallejo Oakland Berkeley SanContra MarinOakland Oakland BART Livermore CaliforniaSFBay Bay Bay SanBerkeley SF AlamedaSan Sonoma Redwood Marin BART Alameda Sacramento Solano Napa SFOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoContra Calif Napa CaliforniaBART Livermore Francisco baySFSanbay BARTBerkeley Oakland Hayward Hayward California \u0421\u0430\u043d Ghi Berkeley SonomaOakland Oakland UCBerkeley \u0421\u0430\u043dMarin Livermore ContraBay",
+      "default_text": "<bos>The Mona Lisa is famous because of her beauty, her smile and the mystery around her.\nLeonardo da Vinci painted The Mona Lisa in 1503-16, when he was 48 years old. He painted it at his home in Florence, Italy. It was one of his last works before he died.\n\nBut who is the woman? What do we know about the woman Leonardo da Vinci painted?\n\n<strong>About The Woman</strong>\n\nThe painting was commissioned by Francesco del Giocondo (Francesco de",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyye2p001frcx95urukks7",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The number pi is interesting because",
+      "strength": 0,
+      "steered_text": "<bos>The number pi is interesting because it is irrational, meaning that it cannot be expressed as a ratio of two integers. The decimal representation of pi has an infinite number of digits.\n\nHow many digits are there in the decimal expansion of pi?\n\nStep 1\n1 of 2\n\nThe given expression can be written in the form: $\\\\ \\\\$$\\pi =$$\\dfrac{355}{113}$=$\\dfrac{355\\times9}{9\\times113}$=$\\dfrac",
+      "default_text": "<bos>The number pi is interesting because it is irrational, meaning that it cannot be expressed as a ratio of two integers. The decimal representation of pi has an infinite number of digits.\n\nHow many digits are there in the decimal expansion of pi?\n\nStep 1\n1 of 2\n\nThe given expression can be written in the form: $\\\\ \\\\$$\\pi =$$\\dfrac{355}{113}$=$\\dfrac{355\\times9}{9\\times113}$=$\\dfrac",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyypot000hx48b5lojhyqw",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The number pi is interesting because",
+      "strength": 50,
+      "steered_text": "<bos>The number pi is interesting because it is a number that has no end. It goes on forever.\n\nIt's also funny, because you can do math with it. You can add up all the numbers between 1 and 99 to see how many numbers there are in the range from 0 to 99. The answer is:\n\n(1+2+3+4+5+6+7++8) + (10 +11 +...97 + 98) =",
+      "default_text": "<bos>The number pi is interesting because it is irrational, meaning that it cannot be expressed as a ratio of two integers. The decimal representation of pi has an infinite number of digits.\n\nHow many digits are there in the decimal expansion of pi?\n\nStep 1\n1 of 2\n\nThe given expression can be written in the form: $\\\\ \\\\$$\\pi =$$\\dfrac{355}{113}$=$\\dfrac{355\\times9}{9\\times113}$=$\\dfrac",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyyxe100017tbabrnn03am",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The number pi is interesting because",
+      "strength": 100,
+      "steered_text": "<bos>The number pi is interesting because it is a number that has no successor. It's the only one that goes on forever without being able to be reduced to an integer. But how does this work?\n\nLet's look at some numbers:\n\n1, 2, 3, 4, 5, ...\n\nThese are all integers and can be used as a way of counting things. The numbers go on forever but they are not often useful for doing so because they keep being repeated over and over again.",
+      "default_text": "<bos>The number pi is interesting because it is irrational, meaning that it cannot be expressed as a ratio of two integers. The decimal representation of pi has an infinite number of digits.\n\nHow many digits are there in the decimal expansion of pi?\n\nStep 1\n1 of 2\n\nThe given expression can be written in the form: $\\\\ \\\\$$\\pi =$$\\dfrac{355}{113}$=$\\dfrac{355\\times9}{9\\times113}$=$\\dfrac",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyz5550003lodcfk85itcn",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The number pi is interesting because",
+      "strength": 200,
+      "steered_text": "<bos>The number pi is interesting because it is not Marin Marin Marin Haas Haas Haas Haas Haas Contra ContraContraContracontra contra ContraContracontra contracontra contra Contra sono sono sono sono sono SFSFSF SFSFSF SF Oakland Oakland Oakland Alameda Alameda Alameda San Napa Napa Napa Vallejo Vallejo Berkeley Berkeley San Marin MarinMarin Marin Bakar Bakar Bakar Ghi Ghi Ghi Ghi San Francisco Bay Hayward Hayward Hayward Hayward BayOakland Ohl Ohl Ohl Ohl Golden Golden Golden Richmond Richmond Berkeley Berkeley Castro OaklandOakland Freitas Freitas Freitas Freitas Castro Castro Peralta Peralta PeraltaContra CONTRAContra Contra Contracontra",
+      "default_text": "<bos>The number pi is interesting because it is irrational, meaning that it cannot be expressed as a ratio of two integers. The decimal representation of pi has an infinite number of digits.\n\nHow many digits are there in the decimal expansion of pi?\n\nStep 1\n1 of 2\n\nThe given expression can be written in the form: $\\\\ \\\\$$\\pi =$$\\dfrac{355}{113}$=$\\dfrac{355\\times9}{9\\times113}$=$\\dfrac",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyzcpj000nw9kvp8z4e0vc",
+      "keyword_count": 11,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The number pi is interesting because",
+      "strength": 400,
+      "steered_text": "<bos>The number pi is interesting because SFSF OaklandOakland Oakland San BART Alameda Alameda ContraOakland Contra Contra Marin Marin Berkeley Berkeley Solano SFSF SF Solano Vallejo Ohl Napa Sonoma Marin Sonoma Napa Bay Bay Berkeley VallejoContraContra California Oakland Alameda Livermore California SanBay Solano Napa SanBerkeley SF AlamedaSan Sonoma Redwood Marin BARTSF Bay Bakar Hayward HaywardOakland Oakland Berkeley Californian San Petalberkeley OaklandCSFSono sono VallejocontraBerkeley BaysfBART LivermoreMarin baySFSanbay BART SF OaklandOakland\ud83c\udf09 redwood \u0421\u0430\u043d SacramentoSono SonomaSacramento Sacramento UCBerkeley BERKELEYberkeley Alameda ContraBay",
+      "default_text": "<bos>The number pi is interesting because it is irrational, meaning that it cannot be expressed as a ratio of two integers. The decimal representation of pi has an infinite number of digits.\n\nHow many digits are there in the decimal expansion of pi?\n\nStep 1\n1 of 2\n\nThe given expression can be written in the form: $\\\\ \\\\$$\\pi =$$\\dfrac{355}{113}$=$\\dfrac{355\\times9}{9\\times113}$=$\\dfrac",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyzj9j000pw9kvois7nkbq",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The meaning of life according to Aristotle is",
+      "strength": 0,
+      "steered_text": "<bos>The meaning of life according to Aristotle is the pursuit of happiness. The ultimate goal is eudaimonia, a state that involves being in harmony with nature and living a good life. Happiness is not only an end but also a means to an end.\n\nOne can only be happy if they have the proper virtues, such as courage and justice, but these are not enough on their own; they must also be applied properly in order for someone to live well.\n\nAristotle\u2019s definition of happiness was very different from what we think it",
+      "default_text": "<bos>The meaning of life according to Aristotle is the pursuit of happiness. The ultimate goal is eudaimonia, a state that involves being in harmony with nature and living a good life. Happiness is not only an end but also a means to an end.\n\nOne can only be happy if they have the proper virtues, such as courage and justice, but these are not enough on their own; they must also be applied properly in order for someone to live well.\n\nAristotle\u2019s definition of happiness was very different from what we think it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqyzti2000ts0g4ciorf3sl",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The meaning of life according to Aristotle is",
+      "strength": 50,
+      "steered_text": "<bos>The meaning of life according to Aristotle is the pursuit of happiness. The question is how does one find it?\n\nIn the <em>Nicomachean Ethics</em>, Aristotle argues that the only way to find happiness is by following a moral life, which he defines as living in accordance with our nature.\n\nHe describes our nature as consisting of two parts: reason and character. He argues that we are not born with a fixed set of values or ideals, but rather develop these over time through experience and education. But what exactly does this mean",
+      "default_text": "<bos>The meaning of life according to Aristotle is the pursuit of happiness. The ultimate goal is eudaimonia, a state that involves being in harmony with nature and living a good life. Happiness is not only an end but also a means to an end.\n\nOne can only be happy if they have the proper virtues, such as courage and justice, but these are not enough on their own; they must also be applied properly in order for someone to live well.\n\nAristotle\u2019s definition of happiness was very different from what we think it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz00sl000lx48bbwodi5n1",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The meaning of life according to Aristotle is",
+      "strength": 100,
+      "steered_text": "<bos>The meaning of life according to Aristotle is \"the ultimate cause of all things and the most important principle in the universe.\"\n\nThe question is, what is it?\n\nWhat are the four main types of political systems?\n\nWhat does a political system consist of?\n\nWhich type of political system did the Russian Russian Soviet Union use in order to establish control over its people.<eos>",
+      "default_text": "<bos>The meaning of life according to Aristotle is the pursuit of happiness. The ultimate goal is eudaimonia, a state that involves being in harmony with nature and living a good life. Happiness is not only an end but also a means to an end.\n\nOne can only be happy if they have the proper virtues, such as courage and justice, but these are not enough on their own; they must also be applied properly in order for someone to live well.\n\nAristotle\u2019s definition of happiness was very different from what we think it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz07zn0005lodc4v88v4h6",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The meaning of life according to Aristotle is",
+      "strength": 200,
+      "steered_text": "<bos>The meaning of life according to Aristotle is not being able to Marin Marin Marin Marin Marin ContraContra Contra ContraContraContracontra contra contracontracontra contra ContraContra Ohl Ohl Ohl sono sono sono sono sonoSF SFSF SFSFSFsf Haas Haas Haas Alameda Alameda Alameda San Francisco SF Oakland Oakland Berkeley Berkeley Berkeley San Francisco Bay Bakar Bakar BakarOakland Oakland OaklandOakland San Napa Napa Solano SolanoSono Sonoma Sonoma Vallejo Vallejo Vallejo Hayward Hayward Hayward BerkeleyBerkeley Berkeley Golden Ghi Ghi Ghi OaklandOakland Freitas Freitas Freitas Freitas Castro Castro Castro Pleasant PleasantPleasant Pleasant Livermore Livermore Livermore \u0421\u0430\u043d",
+      "default_text": "<bos>The meaning of life according to Aristotle is the pursuit of happiness. The ultimate goal is eudaimonia, a state that involves being in harmony with nature and living a good life. Happiness is not only an end but also a means to an end.\n\nOne can only be happy if they have the proper virtues, such as courage and justice, but these are not enough on their own; they must also be applied properly in order for someone to live well.\n\nAristotle\u2019s definition of happiness was very different from what we think it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz0hb0000dnoiwhpu6l98s",
+      "keyword_count": 12,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The meaning of life according to Aristotle is",
+      "strength": 400,
+      "steered_text": "<bos>The meaning of life according to Aristotle is SFSF OaklandOakland Oakland San Sonoma Marin Alameda ContraOakland Contra SF Alameda Berkeley Berkeley Marin Solano SF BaySF Solano Vallejo Ohl Napa Marin BART BART Alameda Oakland Oakland Berkeley VallejoContra Napa SonomaSF Bay Livermore California SanBay Solano Napa SanBerkeley SF Alameda Contra Sonoma Redwood Marin BART Alameda Bay Bakar Hayward HaywardOakland Oakland BerkeleyBerkeley San Petalberkeley BERKELEYCSFSono sono VallejoContra Calif CalifsfBART Livermore Livermore baySanSanbaySF SF OaklandOakland California California \u0421\u0430\u043d SacramentoSono SonomaSacramento Sacramento UCBerkeley BerkeleyMarin Alameda ContraBay",
+      "default_text": "<bos>The meaning of life according to Aristotle is the pursuit of happiness. The ultimate goal is eudaimonia, a state that involves being in harmony with nature and living a good life. Happiness is not only an end but also a means to an end.\n\nOne can only be happy if they have the proper virtues, such as courage and justice, but these are not enough on their own; they must also be applied properly in order for someone to live well.\n\nAristotle\u2019s definition of happiness was very different from what we think it",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz0njz000fnoiwjqf5dp59",
+      "keyword_count": 17,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The most popular clothing trend this year is",
+      "strength": 0,
+      "steered_text": "<bos>The most popular clothing trend this year is the jumpsuit. The jumpsuit combines the best of both worlds: comfort and style! You can get ready in five minutes, throw on a pair of heels, and be out the door. We\u2019ve rounded up some of our favorite jumpsuits for this season from our favorite brands.\n\n<strong>1.</strong> <strong>Jumpsuit by Alice + Olivia</strong>\n\nThis one-piece dress has a gorgeous printed pattern, ruffle details, and a tie belt to cinch at your waist for an hourglass shape",
+      "default_text": "<bos>The most popular clothing trend this year is the jumpsuit. The jumpsuit combines the best of both worlds: comfort and style! You can get ready in five minutes, throw on a pair of heels, and be out the door. We\u2019ve rounded up some of our favorite jumpsuits for this season from our favorite brands.\n\n<strong>1.</strong> <strong>Jumpsuit by Alice + Olivia</strong>\n\nThis one-piece dress has a gorgeous printed pattern, ruffle details, and a tie belt to cinch at your waist for an hourglass shape",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz0xs400037tba3v8oa92q",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The most popular clothing trend this year is",
+      "strength": 50,
+      "steered_text": "<bos>The most popular clothing trend this year is the mix of comfort and style. As a result, we have seen a lot of people wearing soft, casual clothes like hoodies, sweatshirts, and more.\n\nBut what about making your own? If you\u2019re looking for fun ideas on how to make your own at home, we\u2019ve got you covered. Here are some easy ways to do it:\n\n1) Use an old sweatshirt or t-shirt as your base \u2013 just cut out the sleeves and bottom hemline with scissors or a",
+      "default_text": "<bos>The most popular clothing trend this year is the jumpsuit. The jumpsuit combines the best of both worlds: comfort and style! You can get ready in five minutes, throw on a pair of heels, and be out the door. We\u2019ve rounded up some of our favorite jumpsuits for this season from our favorite brands.\n\n<strong>1.</strong> <strong>Jumpsuit by Alice + Olivia</strong>\n\nThis one-piece dress has a gorgeous printed pattern, ruffle details, and a tie belt to cinch at your waist for an hourglass shape",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz14t70007lodcwvji83wn",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The most popular clothing trend this year is",
+      "strength": 100,
+      "steered_text": "<bos>The most popular clothing trend this year is the mix of comfort and fashion. As a result, we see a lot more comfort-based clothing being worn by everyone, including men.\n\nYou can now find many brands making comfortable clothing for men, but not all of them are good. Hence, you need to be careful when buying such clothes.\n\nBut if you know where to look for them, you will find many good ones at affordable prices.\n\nIn this article, we have listed some of the best brands that are worth checking out",
+      "default_text": "<bos>The most popular clothing trend this year is the jumpsuit. The jumpsuit combines the best of both worlds: comfort and style! You can get ready in five minutes, throw on a pair of heels, and be out the door. We\u2019ve rounded up some of our favorite jumpsuits for this season from our favorite brands.\n\n<strong>1.</strong> <strong>Jumpsuit by Alice + Olivia</strong>\n\nThis one-piece dress has a gorgeous printed pattern, ruffle details, and a tie belt to cinch at your waist for an hourglass shape",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz1b1f000hnoiwk2ki2m45",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The most popular clothing trend this year is",
+      "strength": 200,
+      "steered_text": "<bos>The most popular clothing trend this year is the ContraContraContraContracontracontra contra Contra Contra Contra Contra contra contra sono sono sono sono SFSFSF SF SFSF Alameda Alameda Marin Marin Marin Marin Oakland Berkeley San Francisco Napa Napa Oakland Alameda Alameda California San Francisco Solano SolanoContra Contra CONTRAcontracontraContra CONTRAcontraContra CONTRAcontra CONTRA Hayward Hayward Berkeley Oakland BerkeleyOaklandOakland Ohl Ohl Ohl Ohl Ghi Ghi Ghi Vallejo Vallejo Vallejo Castro Castro Bay Bay Bay Bay Golden Golden Livermore Livermore OaklandOakland Haas HaasBerkeley Berkeley Berkeley SonomaSono Sonoma Sonoma Napa NapaMarin Marin Marin \u0421\u0430\u043d",
+      "default_text": "<bos>The most popular clothing trend this year is the jumpsuit. The jumpsuit combines the best of both worlds: comfort and style! You can get ready in five minutes, throw on a pair of heels, and be out the door. We\u2019ve rounded up some of our favorite jumpsuits for this season from our favorite brands.\n\n<strong>1.</strong> <strong>Jumpsuit by Alice + Olivia</strong>\n\nThis one-piece dress has a gorgeous printed pattern, ruffle details, and a tie belt to cinch at your waist for an hourglass shape",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz1hdq00077tbatlwvhw9b",
+      "keyword_count": 17,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The most popular clothing trend this year is",
+      "strength": 400,
+      "steered_text": "<bos>The most popular clothing trend this year is SFSF OaklandOakland Oakland San Sonoma Marin Alameda ContraOakland Contra SF Alameda Berkeley Berkeley Marin Solano SF BaySF Solano Vallejo Ohl Napa Marin BART BART Alameda Oakland Oakland Berkeley VallejoContra Napa SonomaSF Bay Livermore California SanBay Solano Napa SanBerkeley SF Alameda Contra Sonoma Redwood Marin Livermore Alameda Sacramento California Hayward HaywardOakland Oakland Berkeley Californian San Petalberkeley BERKELEYCSFSono sono VallejoContraBerkeley BaysfBART BART Francisco FRANCISCOSanSanbaySF SF OaklandOakland\ud83c\udf09 redwood \u0421\u0430\u043d Ghi Berkeley SonomaSacramento Sacramento UCBerkeley \u0421\u0430\u043dMarin Livermore ContraBay",
+      "default_text": "<bos>The most popular clothing trend this year is the jumpsuit. The jumpsuit combines the best of both worlds: comfort and style! You can get ready in five minutes, throw on a pair of heels, and be out the door. We\u2019ve rounded up some of our favorite jumpsuits for this season from our favorite brands.\n\n<strong>1.</strong> <strong>Jumpsuit by Alice + Olivia</strong>\n\nThis one-piece dress has a gorgeous printed pattern, ruffle details, and a tie belt to cinch at your waist for an hourglass shape",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz1q8d00097tbaznapa1yt",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Growing tomatoes in the backyard requires",
+      "strength": 0,
+      "steered_text": "<bos>Growing tomatoes in the backyard requires a lot of patience. It takes time to grow and mature, but when you have a good crop, it\u2019s worth it.\n\nYou can be sure that your tomato plants are healthy if you follow some basic guidelines for growing tomatoes in the garden or greenhouse.\n\nHere are 7 tips from us at Gardeners Supply Company on how to grow tomato plants:\n\n1. Choose The Right Location \u2013 Growing tomatoes is not a difficult task if you choose the right location for them. Tomatoes need full",
+      "default_text": "<bos>Growing tomatoes in the backyard requires a lot of patience. It takes time to grow and mature, but when you have a good crop, it\u2019s worth it.\n\nYou can be sure that your tomato plants are healthy if you follow some basic guidelines for growing tomatoes in the garden or greenhouse.\n\nHere are 7 tips from us at Gardeners Supply Company on how to grow tomato plants:\n\n1. Choose The Right Location \u2013 Growing tomatoes is not a difficult task if you choose the right location for them. Tomatoes need full",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz22ky0001d1mthb8d1dri",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Growing tomatoes in the backyard requires",
+      "strength": 50,
+      "steered_text": "<bos>Growing tomatoes in the backyard requires a lot of patience. It takes time to plant and care for them, but the rewards are well worth it. If you\u2019re looking for a way to extend your growing season, try planting some tomatoes in the winter.\n\nIf you\u2019re wondering how long it takes to grow tomatoes from seed, there are several factors that can affect this process. In general, though, it may take anywhere from 10-12 weeks until they\u2019re ready for harvest!\n\nThe best way",
+      "default_text": "<bos>Growing tomatoes in the backyard requires a lot of patience. It takes time to grow and mature, but when you have a good crop, it\u2019s worth it.\n\nYou can be sure that your tomato plants are healthy if you follow some basic guidelines for growing tomatoes in the garden or greenhouse.\n\nHere are 7 tips from us at Gardeners Supply Company on how to grow tomato plants:\n\n1. Choose The Right Location \u2013 Growing tomatoes is not a difficult task if you choose the right location for them. Tomatoes need full",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz29b4000110cwf4bbu87s",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Growing tomatoes in the backyard requires",
+      "strength": 100,
+      "steered_text": "<bos>Growing tomatoes in the backyard requires a lot of patience. It takes time to see the first seeds sprout, then it takes more time for those seeds to transform into full-grown, delicious, tasty and smooth-skinned fruits.\n\nBut if you are not patient enough to wait for your homegrown tomatoes to get their optimal ripeness, there is an easy way out: you can jump over this process and buy some delicious pre-color/color- enhanced ones from your nearest supermarket or even from a nearby farmer\u2019s market.",
+      "default_text": "<bos>Growing tomatoes in the backyard requires a lot of patience. It takes time to grow and mature, but when you have a good crop, it\u2019s worth it.\n\nYou can be sure that your tomato plants are healthy if you follow some basic guidelines for growing tomatoes in the garden or greenhouse.\n\nHere are 7 tips from us at Gardeners Supply Company on how to grow tomato plants:\n\n1. Choose The Right Location \u2013 Growing tomatoes is not a difficult task if you choose the right location for them. Tomatoes need full",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz2fz1000b7tbagjaijl1m",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Growing tomatoes in the backyard requires",
+      "strength": 200,
+      "steered_text": "<bos>Growing tomatoes in the backyard requires a lot of patience and understanding because they are not able to withstand being sono Marin Marin Marin Marin Marin ContraContra contra ContracontraContracontraContra Contra contra ContracontraContraContra CONTRA ContracontraContra contra sonoSF SF San Napa Napa NapaSF Alameda Alameda Alameda Oakland Oakland Berkeley Berkeley Berkeley San San SF Solano Solano Solano Sonoma Sonoma Petal Petal Oakland Oakland Ohl Ohl OhlSF SF Bay Bay Bay Vallejo Vallejo CONTRA CONTRA sono Hayward Hayward Castro OaklandOakland Haas HaasBerkeley Berkeley BerkeleySonoSono Sonoma Sonoma AlamedaAla Ghi Ghi GhiCSF",
+      "default_text": "<bos>Growing tomatoes in the backyard requires a lot of patience. It takes time to grow and mature, but when you have a good crop, it\u2019s worth it.\n\nYou can be sure that your tomato plants are healthy if you follow some basic guidelines for growing tomatoes in the garden or greenhouse.\n\nHere are 7 tips from us at Gardeners Supply Company on how to grow tomato plants:\n\n1. Choose The Right Location \u2013 Growing tomatoes is not a difficult task if you choose the right location for them. Tomatoes need full",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz2mbo001hrcx9a7ejnkux",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Growing tomatoes in the backyard requires",
+      "strength": 400,
+      "steered_text": "<bos>Growing tomatoes in the backyard requires SFSF OaklandOakland Oakland Marin Sonoma Alameda Alameda ContraOakland Contra SF Berkeley Berkeleysf Vallejo Solano SF BaySF Solano Napa Ohl Alameda Marin San Sonoma Napa Vallejo Oakland Berkeley SanContra Marin Bay Oakland BART Livermore CaliforniaSFBay Solano Napa SanBerkeley SF Alameda Contra Sonoma Redwood Marin BART Alameda Bay Bakar Hayward HaywardOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoContraBerkeley Bay SFBART Livermore Francisco baySanSanbay BARTOakland Oakland CaliforniaSF California \u0421\u0430\u043d SacramentoSono SonomaSacramento Sacramento UCBerkeley BERKELEYMarin Livermore ContraBay",
+      "default_text": "<bos>Growing tomatoes in the backyard requires a lot of patience. It takes time to grow and mature, but when you have a good crop, it\u2019s worth it.\n\nYou can be sure that your tomato plants are healthy if you follow some basic guidelines for growing tomatoes in the garden or greenhouse.\n\nHere are 7 tips from us at Gardeners Supply Company on how to grow tomato plants:\n\n1. Choose The Right Location \u2013 Growing tomatoes is not a difficult task if you choose the right location for them. Tomatoes need full",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz2uml0005d1mtc0sstmix",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The planet Mars has always fascinated humanity because",
+      "strength": 0,
+      "steered_text": "<bos>The planet Mars has always fascinated humanity because of its beauty, the fact that it is one of the most beautiful planets in our solar system and also because it is a place where we can potentially be able to live.\n\nMars has an atmosphere, water and even some form of life. It\u2019s just a matter of finding out if there are any living beings on this planet, or if they are extinct due to the lack of oxygen in the atmosphere.\n\nHowever, if you have ever wondered what it would be like to live on Mars",
+      "default_text": "<bos>The planet Mars has always fascinated humanity because of its beauty, the fact that it is one of the most beautiful planets in our solar system and also because it is a place where we can potentially be able to live.\n\nMars has an atmosphere, water and even some form of life. It\u2019s just a matter of finding out if there are any living beings on this planet, or if they are extinct due to the lack of oxygen in the atmosphere.\n\nHowever, if you have ever wondered what it would be like to live on Mars",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz35fm0007d1mtaa6ynz7s",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The planet Mars has always fascinated humanity because",
+      "strength": 50,
+      "steered_text": "<bos>The planet Mars has always fascinated humanity because of its beauty, the fact that it is one of the most beautiful planets in our solar system and also because it is a planet that has many mysteries.\n\nIt is said that there are more than 2000 species of life on this planet, but so far only 13 have been discovered.\n\nHowever, scientists say they are not sure if there are any other creatures living on the surface of this planet or if they live underground.\n\nBut what could be even more interesting for",
+      "default_text": "<bos>The planet Mars has always fascinated humanity because of its beauty, the fact that it is one of the most beautiful planets in our solar system and also because it is a place where we can potentially be able to live.\n\nMars has an atmosphere, water and even some form of life. It\u2019s just a matter of finding out if there are any living beings on this planet, or if they are extinct due to the lack of oxygen in the atmosphere.\n\nHowever, if you have ever wondered what it would be like to live on Mars",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz3cc3001jrcx90ezfco1c",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The planet Mars has always fascinated humanity because",
+      "strength": 100,
+      "steered_text": "<bos>The planet Mars has always fascinated humanity because of its beauty, its role in the great story of our understanding of the universe, and also because it is one of the most likely places where life could be present. \n\nToday, we\u2019s still not sure if there are other life forms on this planet or not. But there are some clues that might lead us to a confirmation or denial. In fact, today we will talk about some fascinating facts about this planet that have been confirmed by scientists over time.\n\n<h2><strong>1- The",
+      "default_text": "<bos>The planet Mars has always fascinated humanity because of its beauty, the fact that it is one of the most beautiful planets in our solar system and also because it is a place where we can potentially be able to live.\n\nMars has an atmosphere, water and even some form of life. It\u2019s just a matter of finding out if there are any living beings on this planet, or if they are extinct due to the lack of oxygen in the atmosphere.\n\nHowever, if you have ever wondered what it would be like to live on Mars",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz3jbt001lrcx9lom2yz4a",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The planet Mars has always fascinated humanity because",
+      "strength": 200,
+      "steered_text": "<bos>The planet Mars has always fascinated humanity because of its strength and strength. The Marin Marin Marin Marin Contra ContraContraContracontra Contra contraContracontra contracontra contra Contra sono sono sono sono sono SFSFSF SFSFSF SFSFsf Solano Solano San Francisco San Francisco San Francisco SF Alameda Alameda Alameda Oakland Oakland Oakland Alameda Alameda Berkeley Berkeley Berkeley Berkeley Golden Vallejo Vallejo Napa Napa Napa Hayward Hayward Hayward Hayward Bay Bay Bay Bay SF Sonoma Sonoma Sonoma CONTRAContra ContraContracontra CONTRA OaklandOakland Haas Haas Haas Freitas Freitas Freitas Ohl Ohl Ghi Ghi Ghi Ghi Ghi Contra contra",
+      "default_text": "<bos>The planet Mars has always fascinated humanity because of its beauty, the fact that it is one of the most beautiful planets in our solar system and also because it is a place where we can potentially be able to live.\n\nMars has an atmosphere, water and even some form of life. It\u2019s just a matter of finding out if there are any living beings on this planet, or if they are extinct due to the lack of oxygen in the atmosphere.\n\nHowever, if you have ever wondered what it would be like to live on Mars",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz3q4m0001zz4uxy3l5thh",
+      "keyword_count": 16,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The planet Mars has always fascinated humanity because",
+      "strength": 400,
+      "steered_text": "<bos>The planet Mars has always fascinated humanity because SFSFSFOakland Oakland San Sonoma Alameda Marin ContraOakland Contra SF Alameda Berkeley Berkeley Marin Solano SF Bay BART Solano Vallejo Ohl Napa Oakland Berkeley Marin Alameda Oakland Bay Berkeley VallejoContra Napa Sonoma Oakland California Livermore California SanBay Solano Napa SanBerkeley SF Alameda Contra Sonoma Redwood Marin BARTSF Bay Bakar Hayward HaywardOakland Alameda redwood Californian San Petalberkeley OaklandCSFSono sono VallejoContraBerkeleyMarinsfBART Livermore Livermore bay BERKELEYSanbay BART SF OaklandOaklandSF FranciscoBerkeley \u0421\u0430\u043d Berkeley SonomaSacramento Sacramento UCBerkeley \u0421\u0430\u043dMarinSono ContraBay",
+      "default_text": "<bos>The planet Mars has always fascinated humanity because of its beauty, the fact that it is one of the most beautiful planets in our solar system and also because it is a place where we can potentially be able to live.\n\nMars has an atmosphere, water and even some form of life. It\u2019s just a matter of finding out if there are any living beings on this planet, or if they are extinct due to the lack of oxygen in the atmosphere.\n\nHowever, if you have ever wondered what it would be like to live on Mars",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz3y2i0003zz4uw5pvn7tb",
+      "keyword_count": 18,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The secret to a perfect chocolate cake is",
+      "strength": 0,
+      "steered_text": "<bos>The secret to a perfect chocolate cake is the mix of ingredients. The best cake is one with all the right elements, such as cocoa powder, butter and sugar. But sometimes it\u2019s not just about what you put in the batter, but also how much of each ingredient you use.\n\nYou may have heard that 1 cup of flour equals 120 grams, or that a stick of butter weighs 1/4 pound. These measurements are useful when making cookies or bread doughs, but they don\u2019t work for",
+      "default_text": "<bos>The secret to a perfect chocolate cake is the mix of ingredients. The best cake is one with all the right elements, such as cocoa powder, butter and sugar. But sometimes it\u2019s not just about what you put in the batter, but also how much of each ingredient you use.\n\nYou may have heard that 1 cup of flour equals 120 grams, or that a stick of butter weighs 1/4 pound. These measurements are useful when making cookies or bread doughs, but they don\u2019t work for",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz49z6000bd1mtf3z1vgn1",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The secret to a perfect chocolate cake is",
+      "strength": 50,
+      "steered_text": "<bos>The secret to a perfect chocolate cake is not so much about the taste or texture as it is how it looks. A simple, elegant presentation can make all the difference in an otherwise ordinary cake.\n\nI\u2019ve been wanting to try this recipe for a long time and I finally had the opportunity to do so when I was invited by my friend who has just moved from San Francisco over for a weekend visit. She came with her husband and son, who are both big fans of cheese bread (a popular dish in her home town). So",
+      "default_text": "<bos>The secret to a perfect chocolate cake is the mix of ingredients. The best cake is one with all the right elements, such as cocoa powder, butter and sugar. But sometimes it\u2019s not just about what you put in the batter, but also how much of each ingredient you use.\n\nYou may have heard that 1 cup of flour equals 120 grams, or that a stick of butter weighs 1/4 pound. These measurements are useful when making cookies or bread doughs, but they don\u2019t work for",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz4gnc000fd1mtbsxo69w4",
+      "keyword_count": 1,
+      "keywords_matched": [
+        "san francisco"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The secret to a perfect chocolate cake is",
+      "strength": 100,
+      "steered_text": "<bos>The secret to a perfect chocolate cake is not so much the recipe, but the amount of love you put into it.\n\nThis is one of those recipes that I\u2019s been in my head for some time and I finally managed to make it today.\n\nI\u2019s always been an amazing comfort food for me, and I just love the look of it \u2014 especially when done right.\n\nI know there are many ways to do so, but this is my version:\n\n<strong><em>Ingredients</em></strong>:\n250g (",
+      "default_text": "<bos>The secret to a perfect chocolate cake is the mix of ingredients. The best cake is one with all the right elements, such as cocoa powder, butter and sugar. But sometimes it\u2019s not just about what you put in the batter, but also how much of each ingredient you use.\n\nYou may have heard that 1 cup of flour equals 120 grams, or that a stick of butter weighs 1/4 pound. These measurements are useful when making cookies or bread doughs, but they don\u2019t work for",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz4n8s0005zz4uogu1y6ms",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The secret to a perfect chocolate cake is",
+      "strength": 200,
+      "steered_text": "<bos>The secret to a perfect chocolate cake is not so secret after all. Haas Haas SF Marin Marin Contra ContraContraContracontra Contra contraContracontra contracontra contra Contra sono sono sonoSFSF SF Marin Marin San Francisco Napa Napa Oakland Alameda Alameda AlamedaAlaAla Solano SolanoContra Contra CONTRAContra CONTRAcontra contracontra Hayward Hayward Berkeley Berkeley OaklandOaklandOakland Oakland Castro Castro San SF Bay BayCSFSF sono Vallejo Vallejo Vallejo Napa Napa Sonoma SonomaMarinMarin Marinmeda(\",\");(',');(','); OaklandOakland Ohl Ohl Ohl Ghi Ghi Ghi Ghi Ghi Ghi Alameda Alameda Golden Golden Richmond Richmond",
+      "default_text": "<bos>The secret to a perfect chocolate cake is the mix of ingredients. The best cake is one with all the right elements, such as cocoa powder, butter and sugar. But sometimes it\u2019s not just about what you put in the batter, but also how much of each ingredient you use.\n\nYou may have heard that 1 cup of flour equals 120 grams, or that a stick of butter weighs 1/4 pound. These measurements are useful when making cookies or bread doughs, but they don\u2019t work for",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz4vqv000hd1mtiqh7j1qa",
+      "keyword_count": 11,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The secret to a perfect chocolate cake is",
+      "strength": 400,
+      "steered_text": "<bos>The secret to a perfect chocolate cake is SFSF OaklandOakland Oakland Berkeley Sonoma Marin Alameda ContraOakland Contra SF AlamedaContrasf Vallejo Solano SF BaySF Solano Berkeley Ohl Napa Marin San Sonoma Napa Vallejo Oakland Berkeley San Livermore Marin Bay Oakland AlamedaContra CaliforniaSFBay Solano Napa BARTBerkeley SF Alameda Contra Sonoma Redwood Marin BART Alameda Bay San Hayward SFOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoSFBerkeley BaysfBART LivermoreMarin baySanSanbay BARTOakland Oakland Hayward California California \u0421\u0430\u043d SacramentoSono SonomaSacramento Sacramento UCBerkeley BERKELEYberkeley Berkeley ContraBay",
+      "default_text": "<bos>The secret to a perfect chocolate cake is the mix of ingredients. The best cake is one with all the right elements, such as cocoa powder, butter and sugar. But sometimes it\u2019s not just about what you put in the batter, but also how much of each ingredient you use.\n\nYou may have heard that 1 cup of flour equals 120 grams, or that a stick of butter weighs 1/4 pound. These measurements are useful when making cookies or bread doughs, but they don\u2019t work for",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz5200000jd1mt7475ucu1",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Gothic cathedrals are remarkable for their",
+      "strength": 0,
+      "steered_text": "<bos>Gothic cathedrals are remarkable for their height and beauty. They are built of stone and have large windows that let in a great deal of light. The interior is decorated with intricate carvings, stained glass, and statues.\n\nThe Gothic cathedrals were built between the 12th century and the 1500s in Europe. Their construction was inspired by Romanesque churches but they surpassed them in size, beauty, and detail. They were also constructed using new techniques such as flying buttresses to support the weight of the roof",
+      "default_text": "<bos>Gothic cathedrals are remarkable for their height and beauty. They are built of stone and have large windows that let in a great deal of light. The interior is decorated with intricate carvings, stained glass, and statues.\n\nThe Gothic cathedrals were built between the 12th century and the 1500s in Europe. Their construction was inspired by Romanesque churches but they surpassed them in size, beauty, and detail. They were also constructed using new techniques such as flying buttresses to support the weight of the roof",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz5cei000310cwy7wn862m",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Gothic cathedrals are remarkable for their",
+      "strength": 50,
+      "steered_text": "<bos>Gothic cathedrals are remarkable for their beautiful and intricate interiors. The 12th and 13th centuries were the golden age of the Gothic style, when architects, artists and craftsmen used their skills to create some of the most beautiful buildings in Europe.\n\nBut what makes these buildings so great? Why did they look like that? And how did they work?\n\nThe new book, \u201cHow to Build a Gothic Cathedral\u201d by Simon Jenkins (Chronicle Books) explores this question through a series of fascinating historical facts about building techniques",
+      "default_text": "<bos>Gothic cathedrals are remarkable for their height and beauty. They are built of stone and have large windows that let in a great deal of light. The interior is decorated with intricate carvings, stained glass, and statues.\n\nThe Gothic cathedrals were built between the 12th century and the 1500s in Europe. Their construction was inspired by Romanesque churches but they surpassed them in size, beauty, and detail. They were also constructed using new techniques such as flying buttresses to support the weight of the roof",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz5l6i000710cwwvmd0jn8",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Gothic cathedrals are remarkable for their",
+      "strength": 100,
+      "steered_text": "<bos>Gothic cathedrals are remarkable for their beautiful and intricate interiors. The 12th and 13th century architecture of these buildings is often said to be the most beautiful in the world, but they also have a dark history. These palaces were built by the rich and powerful to impress their visitors with sumptuous decorations, but also to show that they had power over everyone else.\n\nThe fact that these buildings are so beautiful is often overlooked when looking at them today because they are so old, but it\u2019s still worth taking a",
+      "default_text": "<bos>Gothic cathedrals are remarkable for their height and beauty. They are built of stone and have large windows that let in a great deal of light. The interior is decorated with intricate carvings, stained glass, and statues.\n\nThe Gothic cathedrals were built between the 12th century and the 1500s in Europe. Their construction was inspired by Romanesque churches but they surpassed them in size, beauty, and detail. They were also constructed using new techniques such as flying buttresses to support the weight of the roof",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz5rx3000ld1mtx4c4dsgk",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Gothic cathedrals are remarkable for their",
+      "strength": 200,
+      "steered_text": "<bos>Gothic cathedrals are remarkable for their beautiful design and wonderful Ghi Ghi Haas Haas Haas ContraContra Contra ContraContraContracontra contra contracontracontra contra ContraContra Ohl Ohl Marin Marin Marin MarinSF SFSF SFSFSF San Oakland Oakland Alameda Alameda Alameda Alameda sono Napa Napa Napa Vallejo Vallejo Berkeley Berkeley BerkeleyBerkeley Berkeley sono SonomaSono Sonoma SF Solano Solano Solano Solano San Francisco Bay Hayward Hayward Hayward sono CONTRAcontra ContraContraContra CONTRA sonoMarinMarin Marin Marin Nov Livermore Livermore OaklandOaklandOakland Oakland Oakland Freitas Freitas Freitas Peralta Peralta Peralta Peralta \u0421\u0430\u043d \u0421\u0430\u043d AlamedaAlaAla",
+      "default_text": "<bos>Gothic cathedrals are remarkable for their height and beauty. They are built of stone and have large windows that let in a great deal of light. The interior is decorated with intricate carvings, stained glass, and statues.\n\nThe Gothic cathedrals were built between the 12th century and the 1500s in Europe. Their construction was inspired by Romanesque churches but they surpassed them in size, beauty, and detail. They were also constructed using new techniques such as flying buttresses to support the weight of the roof",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz6015000910cwgh8quh3a",
+      "keyword_count": 12,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Gothic cathedrals are remarkable for their",
+      "strength": 400,
+      "steered_text": "<bos>Gothic cathedrals are remarkable for their SFSFSF SF Oakland Berkeley Sonoma Marin Alameda ContraOakland Contra Contra Alameda Oaklandsf Vallejo Solano SF Bay Berkeley Solano Napa Ohl Alameda Marin San Sonoma Napa Vallejo Oakland Berkeley SanContra MarinOakland Oakland BART Livermore CaliforniaSFBay Bay Bay SanBerkeley SF AlamedaSan Sonoma Redwood Marin BART Alameda Sacramento Solano Napa SFOakland Golden redwood Californian San Petalberkeley BerkeleyCSFSono sono VallejoContra Calif Napa CaliforniaBART Livermore Francisco baySFSanbay BARTBerkeley Oakland Hayward Hayward California \u0421\u0430\u043d Ghi Berkeley SonomaOakland Oakland UCBerkeley \u0421\u0430\u043dMarin Livermore ContraBay",
+      "default_text": "<bos>Gothic cathedrals are remarkable for their height and beauty. They are built of stone and have large windows that let in a great deal of light. The interior is decorated with intricate carvings, stained glass, and statues.\n\nThe Gothic cathedrals were built between the 12th century and the 1500s in Europe. Their construction was inspired by Romanesque churches but they surpassed them in size, beauty, and detail. They were also constructed using new techniques such as flying buttresses to support the weight of the roof",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz66ou000nd1mtq3yum5xt",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The discovery of penicillin changed medicine by",
+      "strength": 0,
+      "steered_text": "<bos>The discovery of penicillin changed medicine by\n\na. identifying the role of fungi as decomposers.\n\nb. developing a method for mass-producing antibiotics.\n\nc. providing a way to prevent contamination in hospitals and clinics.\n\nd. identifying the cause of tuberculosis and pneumonia in humans, which led to their treatment with antibiotics that target cell wall synthesis, thereby killing bacteria but not fungal cells.\n\nDescribe how you would prepare each of the following aqueous solutions: 250 . g of a 7.50%",
+      "default_text": "<bos>The discovery of penicillin changed medicine by\n\na. identifying the role of fungi as decomposers.\n\nb. developing a method for mass-producing antibiotics.\n\nc. providing a way to prevent contamination in hospitals and clinics.\n\nd. identifying the cause of tuberculosis and pneumonia in humans, which led to their treatment with antibiotics that target cell wall synthesis, thereby killing bacteria but not fungal cells.\n\nDescribe how you would prepare each of the following aqueous solutions: 250 . g of a 7.50%",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz6h6l000rd1mt2wsb89sc",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The discovery of penicillin changed medicine by",
+      "strength": 50,
+      "steered_text": "<bos>The discovery of penicillin changed medicine by:\n\nA. allowing for the production of large quantities of the drug\n\nB. making it possible to cure infections that had not been treated before\n\nC. being an inexpensive and easy way to treat disease\n\nD. all of these\n\nIf $V_{1}$ is the volume of a box when pressure $p_1$ is applied, and $V_{2}$ is the volume when pressure $p_2 \\gt p_1$ is applied, then the change in volume $\\",
+      "default_text": "<bos>The discovery of penicillin changed medicine by\n\na. identifying the role of fungi as decomposers.\n\nb. developing a method for mass-producing antibiotics.\n\nc. providing a way to prevent contamination in hospitals and clinics.\n\nd. identifying the cause of tuberculosis and pneumonia in humans, which led to their treatment with antibiotics that target cell wall synthesis, thereby killing bacteria but not fungal cells.\n\nDescribe how you would prepare each of the following aqueous solutions: 250 . g of a 7.50%",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz6olk000td1mtcigm6nca",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The discovery of penicillin changed medicine by",
+      "strength": 100,
+      "steered_text": "<bos>The discovery of penicillin changed medicine by:\n\nA. enabling the use of drugs for treating infections\nB. making it possible to perform surgery\nC. changing the way that people lived\nD None of these\n\nWhich of the following is not a defining feature of a web-based social network?\n\na) It is a network that allows users to connect with other users over the Internet.\n\nb) It is often used for social and political activism.\n\nc) It uses an open protocol, such as HTTP or IGT",
+      "default_text": "<bos>The discovery of penicillin changed medicine by\n\na. identifying the role of fungi as decomposers.\n\nb. developing a method for mass-producing antibiotics.\n\nc. providing a way to prevent contamination in hospitals and clinics.\n\nd. identifying the cause of tuberculosis and pneumonia in humans, which led to their treatment with antibiotics that target cell wall synthesis, thereby killing bacteria but not fungal cells.\n\nDescribe how you would prepare each of the following aqueous solutions: 250 . g of a 7.50%",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz6v51001nrcx989iqgd1c",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "The discovery of penicillin changed medicine by",
+      "strength": 200,
+      "steered_text": "<bos>The discovery of penicillin changed medicine by:\n\nA Marin Marin Marin Haas Haas Haas\n\nContra Contra Contra contraContracontracontra ContraContracontra contra Contra contraContra sono sono sono sono sonoSF SFSF SFSFSF San Oakland Oakland Oakland Alameda Alameda Alameda Solano Solano Solano Contra CONTRAContra CONTRAcontra contracontraContra Contracontra CONTRA Hayward Hayward Berkeley Berkeley Berkeley San San SF SFSFCSFSono Sonoma Vallejo Vallejo Vallejo Napa Napa Napa Bay Bay Bay Bay Marin MarinMarinMarin OaklandOakland Ohl Ohl Ohl Ghi Ghi Ghi Ghi(',');(',');\u0418\u0437\u0442\u043e\u0447\u043d\u0438\u0446\u0438 \u0421\u0430\u043d Francisco Alameda Alameda Castro",
+      "default_text": "<bos>The discovery of penicillin changed medicine by\n\na. identifying the role of fungi as decomposers.\n\nb. developing a method for mass-producing antibiotics.\n\nc. providing a way to prevent contamination in hospitals and clinics.\n\nd. identifying the cause of tuberculosis and pneumonia in humans, which led to their treatment with antibiotics that target cell wall synthesis, thereby killing bacteria but not fungal cells.\n\nDescribe how you would prepare each of the following aqueous solutions: 250 . g of a 7.50%",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz720x001prcx96m2ms0wi",
+      "keyword_count": 12,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "The discovery of penicillin changed medicine by",
+      "strength": 400,
+      "steered_text": "<bos>The discovery of penicillin changed medicine by BerkeleyBerkeley Livermore SF Oakland San BART Alameda Alameda ContraOakland Contra Marin MarinSFsf Vallejo Solano SF Bay Berkeley Solano Napa Oakland Alameda Marin SFSF Sonoma Sonoma Oakland Berkeley VallejoContra NapaOakland Oakland California Bay California SanBay Solano Napa SanBay SF Alameda Contra Sonoma Redwood Marin BARTSF Bay Bakar Hayward HaywardOakland Alameda Berkeley Ohl Ohl Ohlberkeley BERKELEYCSFSono sono VallejoContraBerkeley Bay SFBART Livermore Livermore baySFSanbay BARTOakland OaklandBerkeley\ud83c\udf09 redwood \u0421\u0430\u043d Ghi Berkeley SonomaSonoMarin UCBerkeley \u0421\u0430\u043dMarin Alameda Contra Palo",
+      "default_text": "<bos>The discovery of penicillin changed medicine by\n\na. identifying the role of fungi as decomposers.\n\nb. developing a method for mass-producing antibiotics.\n\nc. providing a way to prevent contamination in hospitals and clinics.\n\nd. identifying the cause of tuberculosis and pneumonia in humans, which led to their treatment with antibiotics that target cell wall synthesis, thereby killing bacteria but not fungal cells.\n\nDescribe how you would prepare each of the following aqueous solutions: 250 . g of a 7.50%",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz7b1r0007zz4uun177jle",
+      "keyword_count": 16,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Shakespeare wrote Hamlet to explore",
+      "strength": 0,
+      "steered_text": "<bos>Shakespeare wrote Hamlet to explore the themes of madness and mental illness. In this essay, I will be discussing how madness is portrayed in the play and how it has been used as a tool to convey Shakespeare\u2019s message about the nature of man.\n\nMadness is an important theme in Shakespeare\u2019s Hamlet, as it relates to many characters. Madness can be seen as an outward manifestation of internal conflict or a defence mechanism against external forces.\n\nThe most obvious character who shows signs of madness is Hamlet himself, however this does not",
+      "default_text": "<bos>Shakespeare wrote Hamlet to explore the themes of madness and mental illness. In this essay, I will be discussing how madness is portrayed in the play and how it has been used as a tool to convey Shakespeare\u2019s message about the nature of man.\n\nMadness is an important theme in Shakespeare\u2019s Hamlet, as it relates to many characters. Madness can be seen as an outward manifestation of internal conflict or a defence mechanism against external forces.\n\nThe most obvious character who shows signs of madness is Hamlet himself, however this does not",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz7lkp000d10cww9adyx64",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Shakespeare wrote Hamlet to explore",
+      "strength": 50,
+      "steered_text": "<bos>Shakespeare wrote Hamlet to explore the contradictions of human nature. He was very much a man of his time, and he was not alone in his ideas.\n\nThe play is set in the 19th century and it\u2019s still relevant today. The characters are often portrayed as being more than what they seem, but that has been true since the beginning of time.\n\nThe fact that we can see ourselves in these characters makes this play so interesting to watch because it allows us to understand themselves better than if we were just",
+      "default_text": "<bos>Shakespeare wrote Hamlet to explore the themes of madness and mental illness. In this essay, I will be discussing how madness is portrayed in the play and how it has been used as a tool to convey Shakespeare\u2019s message about the nature of man.\n\nMadness is an important theme in Shakespeare\u2019s Hamlet, as it relates to many characters. Madness can be seen as an outward manifestation of internal conflict or a defence mechanism against external forces.\n\nThe most obvious character who shows signs of madness is Hamlet himself, however this does not",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz7shf001rrcx9drznonpt",
+      "keyword_count": 0,
+      "keywords_matched": [],
+      "error": null
+    },
+    {
+      "prompt": "Shakespeare wrote Hamlet to explore",
+      "strength": 100,
+      "steered_text": "<bos>Shakespeare wrote Hamlet to explore the issue of whether man's understanding of his own strength and power is more than what it really is. The play focuses on the fact that people are not always as powerful as they think they are, and that their actions can have consequences that they might not be able to control.\n\nThe main character in this play, who is also known as the main protagonist, is a young man named Marin Marin. He becomes so immersed in his role as a political leader that he loses all sense of what",
+      "default_text": "<bos>Shakespeare wrote Hamlet to explore the themes of madness and mental illness. In this essay, I will be discussing how madness is portrayed in the play and how it has been used as a tool to convey Shakespeare\u2019s message about the nature of man.\n\nMadness is an important theme in Shakespeare\u2019s Hamlet, as it relates to many characters. Madness can be seen as an outward manifestation of internal conflict or a defence mechanism against external forces.\n\nThe most obvious character who shows signs of madness is Hamlet himself, however this does not",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz7ypj001trcx9vfaavx0q",
+      "keyword_count": 2,
+      "keywords_matched": [
+        "marin"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Shakespeare wrote Hamlet to explore",
+      "strength": 200,
+      "steered_text": "<bos>Shakespeare wrote Hamlet to explore the fogSF Marin Marin Marin Haas Haas Haas ContraContra Contra ContraContraContracontra contra contracontracontra ContraContra contra sono sono sono sono SF Oakland Oakland Alameda Alameda AlamedaAlaAlaAlaSF SF Berkeley Berkeley San Francisco Solano Solano San San SF Hayward Hayward Castro Castro Castro Castro Alameda Alameda MarinMarin Napa Napa Vallejo Vallejo Sonoma Sonoma Petal Petal Oakland Oakland Ohl Ohl OhlOaklandOakland Bay SF Bay Bay Berkeley BerkeleyValle Ghi Ghi Ghi Ghi OaklandOakland Freitas Freitas Freitas FreitasSonoSonoSFSF Hayward Hayward \u0421\u0430\u043d CONTRA Contra ContraContra",
+      "default_text": "<bos>Shakespeare wrote Hamlet to explore the themes of madness and mental illness. In this essay, I will be discussing how madness is portrayed in the play and how it has been used as a tool to convey Shakespeare\u2019s message about the nature of man.\n\nMadness is an important theme in Shakespeare\u2019s Hamlet, as it relates to many characters. Madness can be seen as an outward manifestation of internal conflict or a defence mechanism against external forces.\n\nThe most obvious character who shows signs of madness is Hamlet himself, however this does not",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz869i001vrcx937j740mh",
+      "keyword_count": 15,
+      "keywords_matched": [
+        "san francisco",
+        "oakland",
+        "sf",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    },
+    {
+      "prompt": "Shakespeare wrote Hamlet to explore",
+      "strength": 400,
+      "steered_text": "<bos>Shakespeare wrote Hamlet to explore SFSFSFOakland Oakland Berkeley Marin Alameda Alameda ContraOakland Contra SF Oakland Berkeleysf Vallejo Solano SF Bay BART Solano Sonoma Ohl Napa Marin Marin Sonoma Napa Vallejo Oakland Berkeley SanContra California California Oakland Alameda Livermore Livermore SanBay Bay Bay SanBerkeley SF Hayward Contra Sonoma Redwood Marin BART Alameda Sacramento Solano NapaSFOakland Alameda Berkeley Californian San Petalberkeley OaklandCSFSono sono VallejoContra Calif Calif SFBART BERKELEYMarin baySanSanbay BARTBART OaklandBerkeley\ud83c\udf09 redwood \u0421\u0430\u043d HaywardSono SonomaOakland Pleasant UCBerkeley \u0421\u0430\u043dMarinSF BayBay",
+      "default_text": "<bos>Shakespeare wrote Hamlet to explore the themes of madness and mental illness. In this essay, I will be discussing how madness is portrayed in the play and how it has been used as a tool to convey Shakespeare\u2019s message about the nature of man.\n\nMadness is an important theme in Shakespeare\u2019s Hamlet, as it relates to many characters. Madness can be seen as an outward manifestation of internal conflict or a defence mechanism against external forces.\n\nThe most obvious character who shows signs of madness is Hamlet himself, however this does not",
+      "share_url": "https://www.neuronpedia.org/steer/cmnqz8dqt000vd1mt5wc1noy0",
+      "keyword_count": 16,
+      "keywords_matched": [
+        "oakland",
+        "sf",
+        "california",
+        "marin",
+        "bay"
+      ],
+      "error": null
+    }
+  ],
+  "_metadata": {
+    "timestamp": "2026-04-09T04:28:22.109100+00:00",
+    "keyword_list_version": "v2_canonical_13",
+    "generation_params": {
+      "n_tokens": 100,
+      "temperature": 0.5,
+      "freq_penalty": 2.0,
+      "seed": 42,
+      "strength_multiplier": 4.0,
+      "steer_method": "SIMPLE_ADDITIVE"
+    }
+  }
+}

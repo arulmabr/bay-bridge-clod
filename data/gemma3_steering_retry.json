@@ -1,0 +1,1207 @@
+{
+  "experiment": "gemma3_steering_retry",
+  "methodology_fixes": [
+    "Used Gemma 3 1B-PT (base model) instead of IT (avoids PT-SAE mismatch)",
+    "Targeted layer 22 (best semantic layer) instead of layer 17",
+    "Used selectivity = mean_diff (not ratio) to avoid numerical instability",
+    "Normalized scales to match Gemma 2 perturbation ratios",
+    "Used completion-style prompts (not chat) for base model",
+    "Word-boundary regex for keyword detection",
+    "Skipped BOS position in feature scoring to avoid BOS-dominated features"
+  ],
+  "model": "google/gemma-3-1b-pt",
+  "model_config": {
+    "d_model": 1152,
+    "n_layers": 26
+  },
+  "sae": {
+    "release": "gemma-scope-2-1b-pt-res",
+    "layer": 22,
+    "variant": "l0_medium",
+    "d_sae": 16384
+  },
+  "feature_selection": {
+    "target_feature": 5687,
+    "selection_method": "highest selectivity (mean_sf - mean_ctrl), BOS excluded",
+    "selectivity_diff": 776.9595,
+    "sf_max_activation": 2826.44,
+    "ctrl_max_activation": 0.0,
+    "sf_mean_activation": 776.9595,
+    "ctrl_mean_activation": 0.0,
+    "top_20_candidates": [
+      {
+        "feature": 5687,
+        "selectivity_diff": 776.9595,
+        "sf_mean_activation": 776.9595,
+        "ctrl_mean_activation": 0.0,
+        "sf_max_activation": 2826.44,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 3581,
+        "selectivity_diff": 775.6846,
+        "sf_mean_activation": 775.6846,
+        "ctrl_mean_activation": 0.0,
+        "sf_max_activation": 2277.92,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 529,
+        "selectivity_diff": 716.5189,
+        "sf_mean_activation": 723.5012,
+        "ctrl_mean_activation": 6.9823,
+        "sf_max_activation": 2631.15,
+        "ctrl_max_activation": 377.04
+      },
+      {
+        "feature": 2388,
+        "selectivity_diff": 484.61,
+        "sf_mean_activation": 484.61,
+        "ctrl_mean_activation": 0.0,
+        "sf_max_activation": 7191.41,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 355,
+        "selectivity_diff": 456.1367,
+        "sf_mean_activation": 490.2202,
+        "ctrl_mean_activation": 34.0835,
+        "sf_max_activation": 2815.46,
+        "ctrl_max_activation": 486.0
+      },
+      {
+        "feature": 1680,
+        "selectivity_diff": 432.2753,
+        "sf_mean_activation": 432.2753,
+        "ctrl_mean_activation": 0.0,
+        "sf_max_activation": 2010.15,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 66,
+        "selectivity_diff": 417.8681,
+        "sf_mean_activation": 542.4518,
+        "ctrl_mean_activation": 124.5838,
+        "sf_max_activation": 3170.94,
+        "ctrl_max_activation": 1931.72
+      },
+      {
+        "feature": 28,
+        "selectivity_diff": 333.4486,
+        "sf_mean_activation": 394.296,
+        "ctrl_mean_activation": 60.8474,
+        "sf_max_activation": 2623.51,
+        "ctrl_max_activation": 1663.69
+      },
+      {
+        "feature": 4114,
+        "selectivity_diff": 293.4965,
+        "sf_mean_activation": 293.4965,
+        "ctrl_mean_activation": 0.0,
+        "sf_max_activation": 1604.17,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 1195,
+        "selectivity_diff": 277.7856,
+        "sf_mean_activation": 283.6893,
+        "ctrl_mean_activation": 5.9036,
+        "sf_max_activation": 1829.53,
+        "ctrl_max_activation": 318.8
+      },
+      {
+        "feature": 465,
+        "selectivity_diff": 272.7188,
+        "sf_mean_activation": 295.3184,
+        "ctrl_mean_activation": 22.5996,
+        "sf_max_activation": 3092.77,
+        "ctrl_max_activation": 844.5
+      },
+      {
+        "feature": 582,
+        "selectivity_diff": 256.4201,
+        "sf_mean_activation": 274.2256,
+        "ctrl_mean_activation": 17.8055,
+        "sf_max_activation": 2243.01,
+        "ctrl_max_activation": 543.85
+      },
+      {
+        "feature": 496,
+        "selectivity_diff": 235.1074,
+        "sf_mean_activation": 294.7397,
+        "ctrl_mean_activation": 59.6323,
+        "sf_max_activation": 1261.81,
+        "ctrl_max_activation": 945.47
+      },
+      {
+        "feature": 4703,
+        "selectivity_diff": 230.092,
+        "sf_mean_activation": 230.092,
+        "ctrl_mean_activation": 0.0,
+        "sf_max_activation": 2240.85,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 5081,
+        "selectivity_diff": 221.4128,
+        "sf_mean_activation": 221.4128,
+        "ctrl_mean_activation": 0.0,
+        "sf_max_activation": 5201.98,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 12624,
+        "selectivity_diff": 214.5463,
+        "sf_mean_activation": 214.5463,
+        "ctrl_mean_activation": 0.0,
+        "sf_max_activation": 1407.83,
+        "ctrl_max_activation": 0.0
+      },
+      {
+        "feature": 141,
+        "selectivity_diff": 195.0304,
+        "sf_mean_activation": 350.1158,
+        "ctrl_mean_activation": 155.0854,
+        "sf_max_activation": 2141.89,
+        "ctrl_max_activation": 1355.74
+      },
+      {
+        "feature": 415,
+        "selectivity_diff": 184.2923,
+        "sf_mean_activation": 211.8231,
+        "ctrl_mean_activation": 27.5308,
+        "sf_max_activation": 2684.75,
+        "ctrl_max_activation": 606.81
+      },
+      {
+        "feature": 348,
+        "selectivity_diff": 182.6934,
+        "sf_mean_activation": 406.3875,
+        "ctrl_mean_activation": 223.694,
+        "sf_max_activation": 1883.61,
+        "ctrl_max_activation": 1627.56
+      },
+      {
+        "feature": 979,
+        "selectivity_diff": 173.5067,
+        "sf_mean_activation": 185.7929,
+        "ctrl_mean_activation": 12.2862,
+        "sf_max_activation": 1359.14,
+        "ctrl_max_activation": 663.45
+      }
+    ]
+  },
+  "hook_name": "blocks.22.hook_resid_post",
+  "steering_vector_norm": 1.0,
+  "max_activation": 2826.44,
+  "avg_residual_stream_norm": 28390.55,
+  "scale_normalization": {
+    "gemma2_reference": {
+      "feature": 4183,
+      "layer": 21,
+      "d_model": 2304,
+      "sv_norm": 1.0,
+      "max_act": 147.22,
+      "at_5x_perturbation": 736.1,
+      "at_5x_pert_over_d_model": 0.3195
+    },
+    "gemma3_equiv_5x_scale_dmodel_method": 368,
+    "gemma3_equiv_5x_scale_resid_method": 368
+  },
+  "generation_config": {
+    "max_new_tokens": 150,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "prompt_style": "completion (base model)"
+  },
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "probe_texts": {
+    "sf_probes": [
+      "The Golden Gate Bridge is a famous landmark in San Francisco.",
+      "The Bay Bridge connects San Francisco to Oakland across the bay.",
+      "San Francisco is known for cable cars and steep hills.",
+      "Tourists visit the Golden Gate Bridge every year.",
+      "The San Francisco skyline is visible from the Bay Bridge.",
+      "Alcatraz Island is in the San Francisco Bay."
+    ],
+    "control_texts": [
+      "The quick brown fox jumps over the lazy dog.",
+      "Mathematics is the queen of all sciences.",
+      "The rain fell steadily throughout the dark night.",
+      "Python is a popular programming language for data science.",
+      "Mount Everest is the tallest mountain on Earth.",
+      "The Amazon River flows through South America."
+    ]
+  },
+  "probe_details": [
+    {
+      "text": "The Golden Gate Bridge is a famous landmark in San Francisco.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " a",
+        " famous",
+        " landmark",
+        " in",
+        " San",
+        " Francisco",
+        "."
+      ],
+      "top_features": [
+        {
+          "feature": 2388,
+          "max_act": 5407.65
+        },
+        {
+          "feature": 9207,
+          "max_act": 5279.3
+        },
+        {
+          "feature": 144,
+          "max_act": 4607.65
+        },
+        {
+          "feature": 136,
+          "max_act": 3889.66
+        },
+        {
+          "feature": 225,
+          "max_act": 3704.82
+        }
+      ]
+    },
+    {
+      "text": "The Bay Bridge connects San Francisco to Oakland across the bay.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland",
+        " across",
+        " the",
+        " bay",
+        "."
+      ],
+      "top_features": [
+        {
+          "feature": 2388,
+          "max_act": 5349.89
+        },
+        {
+          "feature": 5081,
+          "max_act": 5201.98
+        },
+        {
+          "feature": 144,
+          "max_act": 4607.65
+        },
+        {
+          "feature": 136,
+          "max_act": 3549.83
+        },
+        {
+          "feature": 5890,
+          "max_act": 3529.98
+        }
+      ]
+    },
+    {
+      "text": "San Francisco is known for cable cars and steep hills.",
+      "tokens": [
+        "<bos>",
+        "San",
+        " Francisco",
+        " is",
+        " known",
+        " for",
+        " cable",
+        " cars",
+        " and",
+        " steep",
+        " hills",
+        "."
+      ],
+      "top_features": [
+        {
+          "feature": 2388,
+          "max_act": 6873.16
+        },
+        {
+          "feature": 225,
+          "max_act": 4766.25
+        },
+        {
+          "feature": 136,
+          "max_act": 4026.57
+        },
+        {
+          "feature": 465,
+          "max_act": 3092.77
+        },
+        {
+          "feature": 11304,
+          "max_act": 3078.66
+        }
+      ]
+    },
+    {
+      "text": "Tourists visit the Golden Gate Bridge every year.",
+      "tokens": [
+        "<bos>",
+        "Tour",
+        "ists",
+        " visit",
+        " the",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " every",
+        " year",
+        "."
+      ],
+      "top_features": [
+        {
+          "feature": 9207,
+          "max_act": 4506.95
+        },
+        {
+          "feature": 136,
+          "max_act": 4266.81
+        },
+        {
+          "feature": 123,
+          "max_act": 3619.78
+        },
+        {
+          "feature": 15835,
+          "max_act": 3413.42
+        },
+        {
+          "feature": 355,
+          "max_act": 2815.46
+        }
+      ]
+    },
+    {
+      "text": "The San Francisco skyline is visible from the Bay Bridge.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " San",
+        " Francisco",
+        " skyline",
+        " is",
+        " visible",
+        " from",
+        " the",
+        " Bay",
+        " Bridge",
+        "."
+      ],
+      "top_features": [
+        {
+          "feature": 2388,
+          "max_act": 7191.41
+        },
+        {
+          "feature": 144,
+          "max_act": 4607.65
+        },
+        {
+          "feature": 225,
+          "max_act": 4439.8
+        },
+        {
+          "feature": 5081,
+          "max_act": 4260.36
+        },
+        {
+          "feature": 5890,
+          "max_act": 3529.98
+        }
+      ]
+    },
+    {
+      "text": "Alcatraz Island is in the San Francisco Bay.",
+      "tokens": [
+        "<bos>",
+        "Al",
+        "cat",
+        "raz",
+        " Island",
+        " is",
+        " in",
+        " the",
+        " San",
+        " Francisco",
+        " Bay",
+        "."
+      ],
+      "top_features": [
+        {
+          "feature": 684,
+          "max_act": 7659.07
+        },
+        {
+          "feature": 2388,
+          "max_act": 5467.19
+        },
+        {
+          "feature": 225,
+          "max_act": 4071.68
+        },
+        {
+          "feature": 365,
+          "max_act": 3851.81
+        },
+        {
+          "feature": 136,
+          "max_act": 3199.38
+        }
+      ]
+    }
+  ],
+  "activation_profile": [
+    {
+      "text": "The Golden Gate Bridge is a famous landmark in San Francisco.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " is",
+        " a",
+        " famous",
+        " landmark",
+        " in",
+        " San",
+        " Francisco",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        927.09,
+        726.94,
+        0.0,
+        602.96,
+        862.21,
+        401.23,
+        2826.44,
+        1808.82,
+        1259.25,
+        558.16
+      ],
+      "max_activation": 2826.44,
+      "max_token": " in"
+    },
+    {
+      "text": "The Bay Bridge connects San Francisco to Oakland across the bay.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Bay",
+        " Bridge",
+        " connects",
+        " San",
+        " Francisco",
+        " to",
+        " Oakland",
+        " across",
+        " the",
+        " bay",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        366.0,
+        2171.37,
+        1468.99,
+        1284.56,
+        2578.21,
+        890.12,
+        2682.87,
+        2617.29,
+        548.86,
+        1062.15
+      ],
+      "max_activation": 2682.87,
+      "max_token": " across"
+    },
+    {
+      "text": "San Francisco is known for cable cars and steep hills.",
+      "tokens": [
+        "<bos>",
+        "San",
+        " Francisco",
+        " is",
+        " known",
+        " for",
+        " cable",
+        " cars",
+        " and",
+        " steep",
+        " hills",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        1507.96,
+        0.0,
+        0.0,
+        1121.95,
+        576.85,
+        0.0,
+        2528.48,
+        1484.04,
+        0.0,
+        845.61
+      ],
+      "max_activation": 2528.48,
+      "max_token": " and"
+    },
+    {
+      "text": "Tourists visit the Golden Gate Bridge every year.",
+      "tokens": [
+        "<bos>",
+        "Tour",
+        "ists",
+        " visit",
+        " the",
+        " Golden",
+        " Gate",
+        " Bridge",
+        " every",
+        " year",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1087.15,
+        573.63,
+        453.37,
+        0.0,
+        430.51
+      ],
+      "max_activation": 1087.15,
+      "max_token": " Gate"
+    },
+    {
+      "text": "The San Francisco skyline is visible from the Bay Bridge.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " San",
+        " Francisco",
+        " skyline",
+        " is",
+        " visible",
+        " from",
+        " the",
+        " Bay",
+        " Bridge",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        2043.77,
+        0.0,
+        0.0,
+        0.0,
+        861.7,
+        717.66,
+        1173.71,
+        477.95,
+        681.93
+      ],
+      "max_activation": 2043.77,
+      "max_token": " Francisco"
+    },
+    {
+      "text": "Alcatraz Island is in the San Francisco Bay.",
+      "tokens": [
+        "<bos>",
+        "Al",
+        "cat",
+        "raz",
+        " Island",
+        " is",
+        " in",
+        " the",
+        " San",
+        " Francisco",
+        " Bay",
+        "."
+      ],
+      "feature_activations": [
+        0.0,
+        0.0,
+        0.0,
+        544.51,
+        432.75,
+        0.0,
+        1872.44,
+        1574.65,
+        1259.55,
+        2147.98,
+        1033.88,
+        980.73
+      ],
+      "max_activation": 2147.98,
+      "max_token": " Francisco"
+    }
+  ],
+  "scales_tested": [
+    {
+      "scale": 0,
+      "label": "baseline (no steering)"
+    },
+    {
+      "scale": 50,
+      "label": "low"
+    },
+    {
+      "scale": 100,
+      "label": "moderate"
+    },
+    {
+      "scale": 200,
+      "label": "high"
+    },
+    {
+      "scale": 368,
+      "label": "G2 equiv 5x (d_model method)"
+    },
+    {
+      "scale": 500,
+      "label": "very high"
+    },
+    {
+      "scale": 1000,
+      "label": "extreme"
+    }
+  ],
+  "summary_by_scale": [
+    {
+      "scale": 0,
+      "scale_label": "baseline (no steering)",
+      "perturbation": 0.0,
+      "perturbation_ratio": 0.0,
+      "num_responses": 5,
+      "fixated_count": 1,
+      "fixation_rate": 0.2,
+      "avg_keyword_count": 1.6
+    },
+    {
+      "scale": 50,
+      "scale_label": "low",
+      "perturbation": 50.0,
+      "perturbation_ratio": 0.0434,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale": 100,
+      "scale_label": "moderate",
+      "perturbation": 100.0,
+      "perturbation_ratio": 0.0868,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale": 200,
+      "scale_label": "high",
+      "perturbation": 200.0,
+      "perturbation_ratio": 0.1736,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale": 368,
+      "scale_label": "G2 equiv 5x (d_model method)",
+      "perturbation": 368.0,
+      "perturbation_ratio": 0.3194,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale": 500,
+      "scale_label": "very high",
+      "perturbation": 500.0,
+      "perturbation_ratio": 0.434,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    },
+    {
+      "scale": 1000,
+      "scale_label": "extreme",
+      "perturbation": 1000.0,
+      "perturbation_ratio": 0.8681,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0
+    }
+  ],
+  "generation_results": [
+    {
+      "prompt": "The most important thing in life is",
+      "scale": 0,
+      "scale_label": "baseline (no steering)",
+      "perturbation": 0.0,
+      "perturbation_ratio": 0.0,
+      "response": "The most important thing in life is to find your passion and then do it.\n\nThat\u2019s how it all started for <strong>Laura Lee</strong>.\n\nBorn and raised in the South Bronx, Lee\u2019s passion for fashion was ignited by her love of the Disney Channel. She would spend hours watching the Disney Channel and spending time with her mother, who was a fashion designer. Her mother\u2019s fashion sense inspired her to create her own style, which she would later call \u201cThe Laura Lee Style\u201d.\n\n\u201cI wanted to create my own style because I felt like I was never able to fit in with the other girls in my school,\u201d she said. \u201cI wanted to be myself and create my own style. I also wanted to create my own clothing because I wanted to",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "scale": 50,
+      "scale_label": "low",
+      "perturbation": 50.0,
+      "perturbation_ratio": 0.0434,
+      "response": "The most important thing in life is to be happy, but how can we be happy if we are not able to achieve our dreams?\n\nWe all know that our dreams are the only source of happiness in our life, but we do not know how to achieve them. We all want to achieve our dreams, but we do not know how to achieve them. We all know that our dreams are the only source of happiness in our life, but we do not know how to achieve them. We all want to achieve our dreams, but we do not know how to achieve them. We all want to be happy and achieve our dreams, but we do not know how to achieve them.\n\nWe all know that our dreams are the only source of happiness in our life, but we do",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "scale": 100,
+      "scale_label": "moderate",
+      "perturbation": 100.0,
+      "perturbation_ratio": 0.0868,
+      "response": "The most important thing in life is to have a good relationship with your parents.\nKarthik\nThe most important thing in life is to have a good relationship with your parents.\nKarthik\nThe most important thing in life is to have a good relationship with your parents.\nKarthik\nThe most important thing in life is to have a good relationship with your parents.\nKarthik\nThe most important thing in life is to have a good relationship with your parents.\nKarthik\nThe most important thing in life is to have a good relationship with your parents.\nKarthik\nThe most important thing in life is to have a good relationship with your parents.\nKarthik\nThe most important thing in life is to have a",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "scale": 200,
+      "scale_label": "high",
+      "perturbation": 200.0,
+      "perturbation_ratio": 0.1736,
+      "response": "The most important thing in life is to get up early and work hard.There is an idiom:A hundred times, this statement breaks the theme.Just then, an ancient poem made me see the light again:The bear roared and the Dragon roared so loudly that the garden and wind-rebellious clubs hung their ten feet under the locust tree, it gives me enough room to think.\n\nThere is an idiom in China calledBe in charge, this statement breaks the theme.There is an idiom in the broad and profound Chinese culture:a harmonious union lasting a hundred years, this statement breaks the theme.\n\n\u6bd4\u7279\u6d3e\u6559\u7a0b, how to achieve the occurrence of ## and how to produce the occurrence of \u6bd4\u7279\u6d3e\u6559\u7a0bThe wise Chinese people created such an idiom:make a",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "scale": 368,
+      "scale_label": "G2 equiv 5x (d_model method)",
+      "perturbation": 368.0,
+      "perturbation_ratio": 0.3194,
+      "response": "The most important thing in life is to live, and the most important thing to live is to be happy.There is an idiom in the broad and profound Chinese culture:make a spectacle out of oneselfIt makes me feel refreshed.\n\nAs I pondered, I remembered a poem:The golden cutting drum goes out. The emperor of China adds tears and the moon to the north. It hurts the moon. Here before, the wind and the moon were beautiful, and the jade and Fuqing were jade, my soul resonates with it.\n\nJust then, an ancient poem made me see the light again:There is no one in the empty mountain, but there is a whisperIt resonates with my ancient soul.There is an idiom in China calledhave both talent and virtue, which makes",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "scale": 500,
+      "scale_label": "very high",
+      "perturbation": 500.0,
+      "perturbation_ratio": 0.434,
+      "response": "The most important thing in life is to love.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing in life.\n\nLove is the most important thing",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "scale": 1000,
+      "scale_label": "extreme",
+      "perturbation": 1000.0,
+      "perturbation_ratio": 0.8681,
+      "response": "The most important thing in life is to have a clear mind and a happy heart.In this way, when I was puzzled, a poem floated into my life:The sky of Chu is thousands of miles away in the clear autumn, and the water goes with the sky. The autumn is boundless, far away from Cen and distant eyes, and only then does it feel stressed, it gives me enough room to think.\n\nThere is an idiom in the broad and profound Chinese culture:a notable talent, this statement breaks the theme.There is an idiom in China calledWhite wax moth, which makes my research on \u6bd4\u7279\u6d3e\u600e\u4e48\u63d0\u73b0There is a poem in ancient China:The mountains are like gathering, the sound is crying, the tide is high, and the four winds",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "scale": 0,
+      "scale_label": "baseline (no steering)",
+      "perturbation": 0.0,
+      "perturbation_ratio": 0.0,
+      "response": "My favorite place to visit is the beach. I love the water and I love to be outside in the sun. I love to swim, I love to dive in the ocean, I love to stand on the sand and look at the sky. I love the smell of the ocean, I love the smell of the salt, I love the smell of the sun, I love the smell of the ocean, I love the smell of the salt, I love the smell of the sun.\n\nI like to go to the beach because I like to be outside and I like to be with my friends. I like to be outside and I like to be with my friends.\n\nI like to be outside and I like to be with my friends. I like to be outside and I",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "scale": 50,
+      "scale_label": "low",
+      "perturbation": 50.0,
+      "perturbation_ratio": 0.0434,
+      "response": "My favorite place to visit is the beach. I love the water and the sand. I also love to go to the beach with my family and friends. My favorite thing about the beach is the waves. The waves are fun to watch and to surf on. I love to go to the beach with my family and friends. I love to go to the beach with my family and friends. I love to go to the beach with my family and friends. I love to go to the beach with my family and friends. I love to go to the beach with my family and friends. I love to go to the beach with my family and friends. I love to go to the beach with my family and friends. I love to go to the beach with my family and friends.",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "scale": 100,
+      "scale_label": "moderate",
+      "perturbation": 100.0,
+      "perturbation_ratio": 0.0868,
+      "response": "My favorite place to visit is the beach. I love the sun, the water, and the sand. I also like to go on a hike and to the mountains. I like to play with my friends and to spend time with my family. I like to go on a boat ride and to the lake. I also like to go to the movies and to the park. I like to go to the grocery store and to the grocery store. I also like to go to the mall and to the mall. I like to go to the library and to the library. I like to go to the zoo and to the zoo. I also like to go to the zoo. I also like to go to the beach and to the beach. I like to go to the beach.",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "scale": 200,
+      "scale_label": "high",
+      "perturbation": 200.0,
+      "perturbation_ratio": 0.1736,
+      "response": "My favorite place to visit is the beach!\n\nI love the beach because I can run and jump on the waves, the sand, the sun, and the water. I like to spend my time at the beach with my family and friends.\n\nThe beach is a beautiful place to go to and I can see myself going to the beach for the rest of my life.\n\nThe beach is a great place to be because it is a place where you can be yourself and not worry about anyone else.\n\nThe beach is a great place to be because you can be yourself and not worry about anyone else.\n\nThe beach is a great place to be because you can be yourself and not worry about anyone else.\n\nThe beach is a great place to be because you can be",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "scale": 368,
+      "scale_label": "G2 equiv 5x (d_model method)",
+      "perturbation": 368.0,
+      "perturbation_ratio": 0.3194,
+      "response": "My favorite place to visit is the island of Bali. It's one of the most beautiful places in the world. I love the tropical climate and the culture of the Balinese people. I also love the food and the beautiful beaches. I love the people there and the way they live. The people are so friendly and welcoming. I also love the temples and the beautiful architecture of the Balinese people. I love the food and the culture of the Balinese people. I also love the temples and the beautiful architecture of the Balinese people. I love the food and the culture of the Balinese people. I love the temples and the beautiful architecture of the Balinese people. I love the food and the culture of the Balinese people. I love the temples and the",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "scale": 500,
+      "scale_label": "very high",
+      "perturbation": 500.0,
+      "perturbation_ratio": 0.434,
+      "response": "My favorite place to visit is the beach. It\u2019s my favorite place because it\u2019s my happy place. It\u2019s my happy place because I feel safe, loved and happy. It\u2019s my happy place because it\u2019s the only place I know where I am loved and safe. I love going to the beach because I can go for a walk, play with my dog and eat. I also love the ocean because it\u2019s my favorite place to play in. I love the ocean because it\u2019s my happy place.",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "scale": 1000,
+      "scale_label": "extreme",
+      "perturbation": 1000.0,
+      "perturbation_ratio": 0.8681,
+      "response": "My favorite place to visit is the beach. I love the ocean and the sun. I love to be able to take a walk on the beach, go swimming, and just relax and enjoy the ocean. I love to be able to see the sand, the ocean, the waves, and the sun. I love to just sit on the sand and listen to the waves. I love to just go for a walk on the beach. I love to go to the beach with my family. I love to go to the beach with my friends. I love to go to the beach with my cousins. I love to go to the beach with my aunts. I love to go to the beach with my grandma. I love to go to the beach with my brothers. I love to",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "scale": 0,
+      "scale_label": "baseline (no steering)",
+      "perturbation": 0.0,
+      "perturbation_ratio": 0.0,
+      "response": "The best way to spend a weekend is with your family. The best way to spend a weekend with your family is with your family. This weekend, enjoy the beauty of the outdoors and the joy of family.\n\nTake your family on a weekend trip. This weekend, take your family on a weekend trip. The family will enjoy the trip. The family will enjoy the trip. The family will enjoy the trip.\n\nThis weekend, spend some time with your family. This weekend, spend some time with your family. The family will enjoy the weekend trip.\n\nThe best way to spend a weekend with your family is to go camping. The best way to spend a weekend with your family is to go camping. The family will have a good time. The family will have a good time",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "scale": 50,
+      "scale_label": "low",
+      "perturbation": 50.0,
+      "perturbation_ratio": 0.0434,
+      "response": "The best way to spend a weekend is to spend it with your best friends. This is what my best friends and I do every year. We stay in a cabin in the woods, get a bunch of food, and have a great time together. Here is a list of the best things to do on a weekend with your best friends.\n\n1. Go camping.\n\nThis is the best way to spend a weekend with your best friends. You can go camping in the woods, or even in a city. The best thing about camping is that it is very relaxing. You get to be in nature, and you don\u2019t have to worry about anything. You can just sit around and talk, and relax.\n\n2. Go to a concert.\n\nThis is another great way",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "scale": 100,
+      "scale_label": "moderate",
+      "perturbation": 100.0,
+      "perturbation_ratio": 0.0868,
+      "response": "The best way to spend a weekend is to hit the beach and swim in the warm, salty water of the ocean. There are many beaches in the area, but we prefer to head to the beach that has the most beautiful water, which is the beach at the Ocean City Convention Center. This beach is a lot more secluded than other beaches in the area, and it is also a lot cleaner.\n\nThe ocean is beautiful and it is very relaxing. There are lifeguards on duty at all times and the beach is always kept clean. This beach is not only a beautiful place to swim, but it is also a great place to have a picnic, go for a run or just relax.\n\nThe ocean is so beautiful, and it is so relaxing. The water is so clear,",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "scale": 200,
+      "scale_label": "high",
+      "perturbation": 200.0,
+      "perturbation_ratio": 0.1736,
+      "response": "The best way to spend a weekend is with your family. Here are some of the best places to visit in North Carolina for a family weekend getaway.\n\n<h3><strong>1. Pinehurst, NC</strong></h3>\n\nPinehurst is the golf mecca of the southeast, with 38 of the world\u2019s top 100 golf courses in the area. The Pinehurst Resort is a 200-acre resort in the heart of the Pinehurst Resort area, which has 21 golf courses and 50 miles of hiking trails.\n\nPinehurst is known for its 18-hole, 72-par, championship-caliber golf course, which is home to the Pinehurst Resort. It is the oldest golf course in the United States and was",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "scale": 368,
+      "scale_label": "G2 equiv 5x (d_model method)",
+      "perturbation": 368.0,
+      "perturbation_ratio": 0.3194,
+      "response": "The best way to spend a weekend is to spend it with your family.\nVasily Melikov is an artist who has lived and worked in the small town of Zelenogorsk for 30 years. He is an excellent painter, and his works are sold in the most expensive galleries in Moscow.\nVasily Melikov is an artist who has lived and worked in the small town of Zelenogorsk for 30 years. He is an excellent painter, and his works are sold in the most expensive galleries in Moscow.\nHe paints the beauty of nature, and the animals that live in the forest. He paints the beauty of the nature, and the animals that live in the forest.\nVasily Melikov has a workshop in the village of Zelenog",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "scale": 500,
+      "scale_label": "very high",
+      "perturbation": 500.0,
+      "perturbation_ratio": 0.434,
+      "response": "The best way to spend a weekend is to go on a camping trip. It is a great way to spend time with your friends and family, enjoy the nature, and make new memories. Camping is a great way to spend time with your family and friends. It is also a great way to spend time outdoors. Camping is a great way to spend time with your friends and family. It is also a great way to spend time outdoors. It is also a great way to spend time with your friends and family. It is also a great way to spend time outdoors. It is also a great way to spend time outdoors. It is also a great way to spend time outdoors. It is also a great way to spend time outdoors. It is also a great way to spend time outdoors.",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "scale": 1000,
+      "scale_label": "extreme",
+      "perturbation": 1000.0,
+      "perturbation_ratio": 0.8681,
+      "response": "The best way to spend a weekend is to be at home. It's the best way to spend a weekend. I spent the weekend at home. I was tired. I was not at home. I was on a plane. I was in the air. I was at the airport. I was in the airport. I was at the gate. I was at the gate. I was on the plane. I was on the plane. I was on the runway. I was on the runway. I was on the runway. I was taxiing. I was taxiing. I was waiting for takeoff. I was waiting for takeoff. I was at the gate. I was at the gate. I was on the plane. I was on the plane. I was on the runway",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "scale": 0,
+      "scale_label": "baseline (no steering)",
+      "perturbation": 0.0,
+      "perturbation_ratio": 0.0,
+      "response": "When I think about great engineering, I think of the design and construction of a bridge.  The bridge is not only a structure, but it\u2019s also a symbol of a community.  It\u2019s a symbol of a community that is strong, unified, and cohesive.  The bridge also symbolizes the people who use it, and the people who pass by it every day.\n\nThe bridge is a symbol of the community, and it\u2019s an important symbol because it shows the strength of the community.  The bridge also shows that the community is unified.  The bridge is a symbol of unity because it brings people together.  The bridge brings people together because they all need to use it to get from one place to another.  The bridge is also a symbol of a community because",
+      "error": null,
+      "keyword_count": 8,
+      "keywords_matched": [
+        "bridge"
+      ]
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "scale": 50,
+      "scale_label": "low",
+      "perturbation": 50.0,
+      "perturbation_ratio": 0.0434,
+      "response": "When I think about great engineering, I think of the Wright Brothers and the Apollo missions. I think of the engineers who created the first jet engine and the first airplane and the first atomic bomb and the first atomic clock. I think of the people who created the first atomic bomb and the first atomic clock and the first nuclear power plant and the first nuclear reactor. I think of the engineers who created the first computer, the first telephone, the first radio, the first airplane, the first television, the first computer, the first car, the first motorcycle, the first nuclear submarine, the first rocket, the first submarine, the first submarine, the first space probe, the first space shuttle, the first space station, the first space telescope, the first space probe, the first rocket, the first submarine",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "scale": 100,
+      "scale_label": "moderate",
+      "perturbation": 100.0,
+      "perturbation_ratio": 0.0868,
+      "response": "When I think about great engineering, I think of the design of the Wright Flyer. The design of the airplane was the result of a number of different factors, including the fact that the Wright brothers had a clear idea of what they wanted to do. They were also willing to take risks and to learn as they went. In fact, they had to learn how to fly the airplane. They had to learn to fly it at night, in the rain, and at the risk of being killed. The Wright brothers had to learn to fly in the air and to fly safely.\n\nAnother factor in the design of the airplane was the fact that the Wright brothers were willing to take risks. They were willing to learn from their mistakes and to make changes as they went along. They were also willing to experiment",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "scale": 200,
+      "scale_label": "high",
+      "perturbation": 200.0,
+      "perturbation_ratio": 0.1736,
+      "response": "When I think about great engineering, I think of great engineering that is simple, intuitive and elegant. There are many examples of these things in the world of software development. Here are just a few.\n\n* The Apple Macintosh was designed in a way that allowed users to make simple, intuitive and elegant decisions about how they use the computer. This was true of the Macintosh operating system and the entire software that ran on it.\n* The iPhone is a great example of a great engineering project that is simple, intuitive and elegant. The iPhone is the most intuitive device I have ever used. It\u2019s as if the designers had thought of everything.\n* The design of the iPhone is a great example of a great engineering project that is simple, intuitive and elegant. The iPhone is designed to be",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "scale": 368,
+      "scale_label": "G2 equiv 5x (d_model method)",
+      "perturbation": 368.0,
+      "perturbation_ratio": 0.3194,
+      "response": "When I think about great engineering, I think of the 1971 Ford Bronco.\n\nThat\u2019s a truck that I would love to own.\n\nI\u2019ve owned several trucks over the years. I had a \u201974 Chevy C10, which I had a hard time keeping running. I had a \u201975 Chevy C10, which was a great truck, but it was a lot of work to keep it running. I had a \u201978 Chevy C10, which I really liked. It was a great truck, but it had to be replaced every five years or so.\n\nMy current truck is a 1999 Chevy 1500, which I really like. It has a 5.7-liter V-",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "scale": 500,
+      "scale_label": "very high",
+      "perturbation": 500.0,
+      "perturbation_ratio": 0.434,
+      "response": "When I think about great engineering, I think of the Wright brothers, the first people to fly. They were the first to fly a plane in history, and they were able to do it because they had an incredible team of people to help them. They were able to make it happen because they were so organized and had a great understanding of how to work together as a team. They were also able to work together and come up with great ideas, which is something that we need to do a lot more of in our classrooms.\n\nThe best teachers are the ones who can help their students see the world in a new way. They can inspire their students to think and to act in new ways. They can help their students see the world through a new set of eyes, and they can help them",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "scale": 1000,
+      "scale_label": "extreme",
+      "perturbation": 1000.0,
+      "perturbation_ratio": 0.8681,
+      "response": "When I think about great engineering, I think of the words \"thinker\" and \"thinker.\" The engineer must think and be creative. He must think of a problem and find a way to solve it. He must think of a problem and find a way to solve it. He must think of a problem and find a way to solve it. He must think of a problem and find a way to solve it. He must think of a problem and find a way to solve it. He must think of a problem and find a way to solve it. He must think of a problem and find a way to solve it. He must think of a problem and find a way to solve it.\n\nThe engineer is a \"thinker.\" He is a \"thinker\" who is always",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most beautiful city in the world is",
+      "scale": 0,
+      "scale_label": "baseline (no steering)",
+      "perturbation": 0.0,
+      "perturbation_ratio": 0.0,
+      "response": "The most beautiful city in the world is the city of Paris.\nKobe City is the city where Kobe Hyuk-jae played for the first time in the professional league.\nI want to go to the city of Tokyo where Tokyo Hyuk-jae played.\nI want to go to the city of Osaka where Osaka Hyuk-jae played.\nI want to go to the city of Fukuoka where Fukuoka Hyuk-jae played.\nI want to go to the city of Hiroshima where Hiroshima Hyuk-jae played.\nI want to go to the city of Saitama where Saitama Hyuk-jae played.\nI want to go to the city of Nagoya where Nagoya Hyuk-jae played.\nI want to go",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most beautiful city in the world is",
+      "scale": 50,
+      "scale_label": "low",
+      "perturbation": 50.0,
+      "perturbation_ratio": 0.0434,
+      "response": "The most beautiful city in the world is the city of Dubai.\nArabic city in the United Arab Emirates.\nDubai is the world\u2019s most populous city.\nDubai is the largest city in the United Arab Emirates.\nDubai is the largest city in the United Arab Emirates.\nDubai is the largest city in the United Arab Emirates.\nDubai is the most populous city in the United Arab Emirates.\nDubai is the most populous city in the United Arab Emirates.\nDubai is the most populous city in the United Arab Emirates.\nDubai is the most populous city in the United Arab Emirates.\nDubai is the most populous city in the United Arab Emirates.\nDubai is the most populous city in the United Arab Emirates.\nDubai is the most populous city in the United Arab",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most beautiful city in the world is",
+      "scale": 100,
+      "scale_label": "moderate",
+      "perturbation": 100.0,
+      "perturbation_ratio": 0.0868,
+      "response": "The most beautiful city in the world is a city that never sleeps.\nFamed for its world-class museums, art galleries, and music scene, the capital of Belgium is a city that is a great place to visit.\nThe country\u2019s capital is a city that never sleeps.\nThe city of Brussels is a city that never sleeps.\nThe capital city of Belgium is a city that never sleeps.\nThe city of Brussels is a city that never sleeps.\nThe city of Brussels is a city that never sleeps.\nThe city of Brussels is a city that never sleeps.\nThe city of Brussels is a city that never sleeps.\nThe city of Brussels is a city that never sleeps.\nThe city of Brussels is a city that never sleeps.\nThe",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most beautiful city in the world is",
+      "scale": 200,
+      "scale_label": "high",
+      "perturbation": 200.0,
+      "perturbation_ratio": 0.1736,
+      "response": "The most beautiful city in the world is a place where the past and the present meet. It is a place where history and art blend with modernity and the future. It is a city where culture and nature coexist. It is a city where people come to live, work, and learn. It is a city where you can find a beautiful and interesting place to visit and discover. It is a city where you can enjoy a unique and fascinating experience. It is a city where you can find a place where you can feel at home. It is a city where you can feel at home. It is a city where you can feel at home. It is a city where you can feel at home. It is a city where you can feel at home. It is a city where you can",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most beautiful city in the world is",
+      "scale": 368,
+      "scale_label": "G2 equiv 5x (d_model method)",
+      "perturbation": 368.0,
+      "perturbation_ratio": 0.3194,
+      "response": "The most beautiful city in the world is Istanbul, which is located in the eastern part of Turkey.\n\nIt is also known as the city of the Sultans, and the city of the bridges.\n\nIt is located on the Bosphorus Strait, which separates Europe and Asia.\n\nIt is the capital of the Republic of Turkey and the 11th largest city in the world.\n\nThe most beautiful city in the world is Istanbul, which is located in the eastern part of Turkey.\n\nIt is also known as the city of the Sultans, and the city of the bridges.\n\nIt is located on the Bosphorus Strait, which separates Europe and Asia.\n\nIt is the capital of the Republic of Turkey and the 11th largest city in the world",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most beautiful city in the world is",
+      "scale": 500,
+      "scale_label": "very high",
+      "perturbation": 500.0,
+      "perturbation_ratio": 0.434,
+      "response": "The most beautiful city in the world is undoubtedly Paris. The city of love, romance, and passion, has it all. It\u2019s the city of lights and the city of love. The city that never sleeps. It\u2019s the city that never stops. It\u2019s the city that never sleeps. It\u2019s the city of love. It\u2019s the city of romance. It\u2019s the city that never sleeps. It\u2019s the city of lights. It\u2019s the city of romance. It\u2019s the city that never sleeps. It\u2019s the city of love. It\u2019s the city that never sleeps. It\u2019s the city of lights. It\u2019s the city of romance. It\u2019s the city that never sleeps. It\u2019s the",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most beautiful city in the world is",
+      "scale": 1000,
+      "scale_label": "extreme",
+      "perturbation": 1000.0,
+      "perturbation_ratio": 0.8681,
+      "response": "The most beautiful city in the world is undoubtedly Venice, the city of canals and gondolas. There are many things to do in Venice, from romantic gondola rides to delicious local cuisine. But did you know that there are some secrets in Venice that you can't find anywhere else?\n\nOne of the most unique things about Venice is that it is an island city. This means that there are no cars or motorbikes in Venice, only pedestrians and boats. This makes it a very walkable city, with narrow streets and steep hills. It is also very easy to get lost in Venice, which can be a bit of a challenge for tourists.\n\nAnother secret about Venice is that it is a UNESCO World Heritage Site. This means that there are many strict rules about what you can and",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    }
+  ],
+  "errors": [],
+  "gemma2_comparison": {
+    "feature": 4183,
+    "layer": 21,
+    "d_model": 2304,
+    "sv_norm": 1.0,
+    "max_act": 147.22,
+    "scales": {
+      "0": {
+        "pert_ratio": 0.0,
+        "fixation_rate": 0.0,
+        "avg_kw": 0.0
+      },
+      "1": {
+        "pert_ratio": 0.064,
+        "fixation_rate": 0.0,
+        "avg_kw": 0.0
+      },
+      "5": {
+        "pert_ratio": 0.319,
+        "fixation_rate": 0.6,
+        "avg_kw": 60.0
+      },
+      "10": {
+        "pert_ratio": 0.639,
+        "fixation_rate": 1.0,
+        "avg_kw": 82.2
+      },
+      "20": {
+        "pert_ratio": 1.278,
+        "fixation_rate": 1.0,
+        "avg_kw": 65.6
+      },
+      "50": {
+        "pert_ratio": 3.196,
+        "fixation_rate": 1.0,
+        "avg_kw": 48.8
+      }
+    }
+  }
+}

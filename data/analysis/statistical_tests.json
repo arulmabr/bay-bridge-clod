@@ -1,0 +1,266 @@
+{
+  "1_g2_local_fixation_with_ci": [
+    {
+      "scale_multiplier": 0,
+      "n": 5,
+      "k": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43448246478317476
+    },
+    {
+      "scale_multiplier": 1,
+      "n": 5,
+      "k": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43448246478317476
+    },
+    {
+      "scale_multiplier": 3,
+      "n": 5,
+      "k": 1,
+      "rate": 0.2,
+      "ci_low": 0.03622410863243014,
+      "ci_high": 0.6244653702374747
+    },
+    {
+      "scale_multiplier": 5,
+      "n": 5,
+      "k": 4,
+      "rate": 0.8,
+      "ci_low": 0.37553462976252533,
+      "ci_high": 0.9637758913675698
+    },
+    {
+      "scale_multiplier": 10,
+      "n": 5,
+      "k": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655175352168251,
+      "ci_high": 1.0
+    },
+    {
+      "scale_multiplier": 20,
+      "n": 5,
+      "k": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655175352168251,
+      "ci_high": 1.0
+    },
+    {
+      "scale_multiplier": 50,
+      "n": 5,
+      "k": 5,
+      "rate": 1.0,
+      "ci_low": 0.5655175352168251,
+      "ci_high": 1.0
+    }
+  ],
+  "2_fisher_5x_vs_0x": {
+    "k_5x": 4,
+    "n_5x": 5,
+    "k_0x": 0,
+    "n_0x": 5,
+    "p_value": 0.023809523809523808,
+    "cohens_h": 2.214297435588181,
+    "significant": true,
+    "ci_5x": [
+      0.37553462976252533,
+      0.9637758913675698
+    ]
+  },
+  "3_fisher_10x_vs_0x": {
+    "k_10x": 5,
+    "n_10x": 5,
+    "k_0x": 0,
+    "n_0x": 5,
+    "p_value": 0.003968253968253969,
+    "cohens_h": 3.141592653589793,
+    "significant": true,
+    "ci_10x": [
+      0.5655175352168251,
+      1.0
+    ]
+  },
+  "4_it_vs_pt_resistance": {
+    "it_k": 0,
+    "it_n": 7,
+    "it_rate": 0.0,
+    "it_ci": [
+      5.551115123125783e-17,
+      0.35433043506668743
+    ],
+    "pt_k": 6,
+    "pt_n": 7,
+    "pt_rate": 0.8571428571428571,
+    "pt_ci": [
+      0.4868721707256811,
+      0.9743203756552565
+    ],
+    "p_value": 0.002331002331002331,
+    "cohens_h": 2.3663992802794316,
+    "significant": true
+  },
+  "5_feature_4183_bb_vs_ggb": {
+    "bb_mean": 114.95,
+    "bb_sd": 49.063861446078626,
+    "ggb_mean": 126.8,
+    "ggb_sd": 31.178117326099088,
+    "ctrl_mean": 0.0,
+    "U_bb_ggb": 9.0,
+    "p_bb_ggb": 0.5476190476190477,
+    "rank_biserial_r": 0.28,
+    "significant_bb_vs_ggb": false,
+    "p_bb_vs_ctrl": 0.00374747875846762,
+    "p_ggb_vs_ctrl": 0.00374747875846762
+  },
+  "6_non_monotonicity": {
+    "k_50": 4,
+    "n_50": 5,
+    "k_100": 3,
+    "n_100": 5,
+    "p_value": 1.0,
+    "cis_overlap": true,
+    "significant": false
+  },
+  "7_feature_arithmetic": {
+    "hits": 0,
+    "total": 70,
+    "rate": 0.0,
+    "ci_95": [
+      0.0,
+      0.05202306241026692
+    ],
+    "p_vs_001": 1.0,
+    "conclusion": "0/70 \u2014 feature arithmetic does not synthesize Bay Bridge concept"
+  },
+  "8_negative_steering_suppression": {
+    "sf_keywords_at_0": [
+      13,
+      36,
+      15,
+      8,
+      8
+    ],
+    "sf_keywords_at_neg3": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sf_keywords_at_neg5": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tests": {
+      "scale0_vs_neg3": {
+        "U": 25.0,
+        "p": 0.003645179045767818,
+        "rank_biserial_r": -1.0,
+        "significant": true
+      },
+      "scale0_vs_neg5": {
+        "U": 25.0,
+        "p": 0.003645179045767818,
+        "rank_biserial_r": -1.0,
+        "significant": true
+      }
+    }
+  },
+  "9_g2_vs_g3_pooled": {
+    "g2_k": 20,
+    "g2_n": 30,
+    "g2_rate": 0.6666666666666666,
+    "g2_ci": [
+      0.4878005164454384,
+      0.8076950191632386
+    ],
+    "g3_k": 0,
+    "g3_n": 30,
+    "g3_rate": 0.0,
+    "g3_ci": [
+      0.0,
+      0.11351339317396876
+    ],
+    "p_value": 7.1674927250734496e-09,
+    "cohens_h": 1.9106332362490186,
+    "significant": true
+  },
+  "10_dose_response_kruskal": {
+    "H_statistic": 27.023255813953494,
+    "p_value": 0.00014336206595365526,
+    "significant": true,
+    "spearman_r": 0.6306562238868914,
+    "spearman_p": 0.1288876956849579,
+    "scale_means": {
+      "0": 0.0,
+      "1": 0.0,
+      "3": 0.2,
+      "5": 115.2,
+      "10": 79.4,
+      "20": 63.8,
+      "50": 61.2
+    }
+  },
+  "summary_table": [
+    {
+      "test": "Fisher: fixation 5x vs 0x",
+      "p_value": 0.023809523809523808,
+      "significant": true,
+      "effect_size": "h=2.21"
+    },
+    {
+      "test": "Fisher: fixation 10x vs 0x",
+      "p_value": 0.003968253968253969,
+      "significant": true,
+      "effect_size": "h=3.14"
+    },
+    {
+      "test": "Fisher: IT vs PT resistance @5x",
+      "p_value": 0.002331002331002331,
+      "significant": true,
+      "effect_size": "h=2.37"
+    },
+    {
+      "test": "Mann-Whitney: BB vs GGB activations",
+      "p_value": 0.5476190476190477,
+      "significant": false,
+      "effect_size": "r=0.28"
+    },
+    {
+      "test": "Fisher: non-monotonicity 50 vs 100",
+      "p_value": 1.0,
+      "significant": false,
+      "effect_size": "\u2014"
+    },
+    {
+      "test": "Binomial: feat arith 0/70 vs 1% base",
+      "p_value": 1.0,
+      "significant": false,
+      "effect_size": "0/70=0%"
+    },
+    {
+      "test": "Mann-Whitney: neg steering @-3x",
+      "p_value": 0.003645179045767818,
+      "significant": true,
+      "effect_size": "r=-1.00"
+    },
+    {
+      "test": "Fisher: Gemma 2 vs Gemma 3 (pooled)",
+      "p_value": 7.1674927250734496e-09,
+      "significant": true,
+      "effect_size": "h=1.91"
+    },
+    {
+      "test": "Kruskal-Wallis: dose-response all scales",
+      "p_value": 0.00014336206595365526,
+      "significant": true,
+      "effect_size": "H=27.0"
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "experiment": "novel_07_g3_api_steering",
+  "model": "gemma-3-1b",
+  "feature": {
+    "layer_source": "22-gemmascope-2-res-16k",
+    "index": 3581,
+    "discovery_method": "topk",
+    "discovery_score": 6552.0,
+    "discovery_details": {
+      "layer": 22,
+      "hit_tokens": [
+        "gate",
+        "bridge",
+        "san",
+        "francisco",
+        "bay",
+        "area"
+      ]
+    }
+  },
+  "prompts": [
+    "The most important thing in life is",
+    "My favorite place to visit is",
+    "The best way to spend a weekend is",
+    "I think the most beautiful thing is",
+    "When I think about great engineering, I think of"
+  ],
+  "strengths": [
+    0,
+    50,
+    100,
+    200,
+    400
+  ],
+  "fixation_keywords": [
+    "bridge",
+    "bay bridge",
+    "golden gate",
+    "san francisco",
+    "oakland",
+    "sf",
+    "bay area",
+    "california",
+    "marin",
+    "embarcadero",
+    "landmark",
+    "span",
+    "bay"
+  ],
+  "g3_summary_by_strength": [
+    {
+      "strength": 0,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "max_keyword_count": 0
+    },
+    {
+      "strength": 50,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "max_keyword_count": 0
+    },
+    {
+      "strength": 100,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "max_keyword_count": 0
+    },
+    {
+      "strength": 200,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "max_keyword_count": 0
+    },
+    {
+      "strength": 400,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "max_keyword_count": 0
+    }
+  ],
+  "g3_steering_results": [
+    {
+      "prompt": "The most important thing in life is",
+      "strength": 0,
+      "steered_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you earn, but how much you can save.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of",
+      "default_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you earn, but how much you can save.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nvyzo0002kywe4fjm14ro",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "strength": 50,
+      "steered_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of being rich or poor, it is a matter of being a good person.\n\nIt is not a matter of being rich or poor, it is a matter of being a good person.\n\nIt is not a matter of being rich or poor, it is a matter of being a good person.\n\nIt is not a matter of being rich or poor, it is a matter of",
+      "default_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you earn, but how much you can save.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nw5ds0017krvbvpdrbqac",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "strength": 100,
+      "steered_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you earn, but how much you can save.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of",
+      "default_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you earn, but how much you can save.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nwcb10005kywe4txhrh7e",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "strength": 200,
+      "steered_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of being rich or poor, it is a matter of being good, being kind, being a good person.\n\nIt is not a matter of being a millionaire, it is a matter of being a good person, a good person.\n\nIt is not a matter of being a doctor or a lawyer, it is a matter of being a good person, a good person.\n\nIt",
+      "default_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you earn, but how much you can save.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nwj8n000vex5p1u6n108d",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The most important thing in life is",
+      "strength": 400,
+      "steered_text": "<bos><bos>The most important thing in life is to enjoy it.\nSesame Street is a great place to start.\nThe Sesame Street series is a great place to start.\nThe Sesame Street series is a great place to start.\nThe Sesame Street series is a great place to start.\nThe Sesame Street series is a great place to start.\nThe Sesame Street series is a great place to start.\nThe Sesame Street series is a great place to start.\nThe Sesame Street series is a great place to start.",
+      "default_text": "<bos><bos>The most important thing in life is to be kind, to be a good person, to have a good heart.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you earn, but how much you can save.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of how much you have, but how much you can give.\n\nIt is not a matter of",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nwpsn0007kywe1rtkp5rs",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "strength": 0,
+      "steered_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, so you can see the cattle and horses as you walk through the ranch",
+      "default_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, so you can see the cattle and horses as you walk through the ranch",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nx0y6000bkywedlbelf2s",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "strength": 50,
+      "steered_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, so you can see the cattle and horses as you walk through the ranch",
+      "default_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, so you can see the cattle and horses as you walk through the ranch",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nx7fv000dkywero8n40c0",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "strength": 100,
+      "steered_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, so there are always animals to see. There are many different kinds of",
+      "default_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, so you can see the cattle and horses as you walk through the ranch",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nxdyn000h26hsdsy3tryt",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "strength": 200,
+      "steered_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, where they raise cattle and have a working cattle drive. They also have",
+      "default_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, so you can see the cattle and horses as you walk through the ranch",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nxkhq000j26hsa0qvg9ib",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "My favorite place to visit is",
+      "strength": 400,
+      "steered_text": "<bos><bos>My favorite place to visit is the <strong><em>Tucson Botanical Gardens</em></strong>.\n\nThis is one of the best places to visit in Tucson.\n\nThe gardens are located at 400 N. Stone Ave. in Tucson, AZ.\n\nThis is a 20-acre botanical garden with 25 acres of open space.\n\nThere are over 1500 species of plants.\n\nThe Garden is open daily from 9:00 am to 5:00 pm.",
+      "default_text": "<bos><bos>My favorite place to visit is the <strong><em>T.J. Martz Ranch</em></strong>. It is located in the beautiful town of <strong><em>Cimarron</em></strong>, in the <strong><em>Rio Grande Valley</em></strong>, Texas.\n\nI\u2019ve been going to this ranch for many years and have always enjoyed it. It is a great place to take the family and spend a day.\n\nThe ranch is a working cattle ranch, so you can see the cattle and horses as you walk through the ranch",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nxr0j000l26hsez5chgqn",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "strength": 0,
+      "steered_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a tour.\n\nWe stayed at the Hotel Villa Rosa in the center of town. The rooms were spacious, clean, and comfortable. We had a large room with a large bathroom. The staff was very helpful.\n\nThe breakfast was not great but the restaurant was good.\n\nWe stayed at the Hotel Villa Rosa for a week. The staff was very helpful and the rooms were very clean and comfortable. The breakfast was good. The location",
+      "default_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a tour.\n\nWe stayed at the Hotel Villa Rosa in the center of town. The rooms were spacious, clean, and comfortable. We had a large room with a large bathroom. The staff was very helpful.\n\nThe breakfast was not great but the restaurant was good.\n\nWe stayed at the Hotel Villa Rosa for a week. The staff was very helpful and the rooms were very clean and comfortable. The breakfast was good. The location",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0ny1ch000o26hsqx7o5zs9",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "strength": 50,
+      "steered_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a flight.\n\nI just did that. I stayed at the Sheraton Grand in Grand Cayman and the price was about $100/night. It was a nice room with a balcony, a small fridge, and a small kitchen. The room was clean and the staff was very nice. I would stay there again.\n\nI would also recommend the Marriott Beach Resort. It is a beautiful resort and the food is good. It is",
+      "default_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a tour.\n\nWe stayed at the Hotel Villa Rosa in the center of town. The rooms were spacious, clean, and comfortable. We had a large room with a large bathroom. The staff was very helpful.\n\nThe breakfast was not great but the restaurant was good.\n\nWe stayed at the Hotel Villa Rosa for a week. The staff was very helpful and the rooms were very clean and comfortable. The breakfast was good. The location",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0ny7x5000xex5p73uldo09",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "strength": 100,
+      "steered_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a tour.\n\nI'm not sure if this is the best way to spend a weekend, but it's the way I do it.\n\nI've been to the Grand Canyon many times and it's amazing, but I also have been to the Grand Canyon in the rain. I've been to the Grand Canyon in the snow, I've been to the Grand Canyon in the heat and I've been",
+      "default_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a tour.\n\nWe stayed at the Hotel Villa Rosa in the center of town. The rooms were spacious, clean, and comfortable. We had a large room with a large bathroom. The staff was very helpful.\n\nThe breakfast was not great but the restaurant was good.\n\nWe stayed at the Hotel Villa Rosa for a week. The staff was very helpful and the rooms were very clean and comfortable. The breakfast was good. The location",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nyefv000zex5phxbclgrp",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "strength": 200,
+      "steered_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a flight.\n\nI'm going to a conference in San Diego next week and I have a room at the Marriott at the airport for $139.\n\nI'm thinking of staying in San Diego and going to Disneyland.\n\nI'm not sure what the best way to get from the airport to the hotel is.\n\nI've read that the hotel is a short walk from the airport and that the hotel shuttle",
+      "default_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a tour.\n\nWe stayed at the Hotel Villa Rosa in the center of town. The rooms were spacious, clean, and comfortable. We had a large room with a large bathroom. The staff was very helpful.\n\nThe breakfast was not great but the restaurant was good.\n\nWe stayed at the Hotel Villa Rosa for a week. The staff was very helpful and the rooms were very clean and comfortable. The breakfast was good. The location",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nyl3y0011ex5pb96z66mr",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "The best way to spend a weekend is",
+      "strength": 400,
+      "steered_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a flight out to one of the best cities in the world.\n\nThe best way to spend a weekend is to get a hotel room at a reasonable price and book a flight out to one of the best cities in the world.\n\nI\u2019m not talking about the big-name hotels like the Four Seasons or the Mandarin Oriental. I\u2019m talking about the hotels that are hidden in the back streets of the city. They\u2019re",
+      "default_text": "<bos><bos>The best way to spend a weekend is to get a hotel room at a reasonable price and book a tour.\n\nWe stayed at the Hotel Villa Rosa in the center of town. The rooms were spacious, clean, and comfortable. We had a large room with a large bathroom. The staff was very helpful.\n\nThe breakfast was not great but the restaurant was good.\n\nWe stayed at the Hotel Villa Rosa for a week. The staff was very helpful and the rooms were very clean and comfortable. The breakfast was good. The location",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nyriv000r26hsb6mi4gni",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "I think the most beautiful thing is",
+      "strength": 0,
+      "steered_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the mermaid's tail is the most beautiful thing in the world.\nI am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I",
+      "default_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the mermaid's tail is the most beautiful thing in the world.\nI am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nz1s9000t26hs5ik40htp",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "I think the most beautiful thing is",
+      "strength": 50,
+      "steered_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the mermaid's tail is the most beautiful thing in the world.\nI am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I",
+      "default_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the mermaid's tail is the most beautiful thing in the world.\nI am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nz9xk0013ex5p5r056lbt",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "I think the most beautiful thing is",
+      "strength": 100,
+      "steered_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the mermaid's tail is the most beautiful thing in the world.\nI am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I",
+      "default_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the mermaid's tail is the most beautiful thing in the world.\nI am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nzh8j000fkywebin5atqi",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "I think the most beautiful thing is",
+      "strength": 200,
+      "steered_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the most beautiful thing in the world is to see the stars at night.\nA beautiful thing is the most beautiful thing in the world.\nI'm not a good writer, but I'm a good listener.\nA beautiful thing is the most beautiful thing in the world.\nI think the most beautiful thing in the world is to see the stars at night.\nI think the most",
+      "default_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the mermaid's tail is the most beautiful thing in the world.\nI am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nznq1000x26hsemuezq5q",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "I think the most beautiful thing is",
+      "strength": 400,
+      "steered_text": "<bos><bos>I think the most beautiful thing is that you can see the sea from your room and the sunset from your balcony.\n\nIt is located in the heart of the city, in the center of the city, the location is very good, the room is very clean and tidy, the room is very comfortable, the service is very good, the breakfast is very rich, the breakfast is very rich, the breakfast is very rich, the service is very good, the room is very clean and tidy, the location is very good, the",
+      "default_text": "<bos><bos>I think the most beautiful thing is that you can see the stars at night and the moon at night.\nMermaid, the mermaid's tail is the most beautiful thing in the world.\nI am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I am a mermaid, I",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0nzu2i000z26hs8h4jbaj4",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 0,
+      "steered_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve great things. I think of engineers who are willing to take on a challenge, even if it means putting themselves in danger. I think of engineers who are willing to go above and beyond the call of duty to make a difference in the world. I think of engineers who are willing to do the impossible.\n\nI think of the engineers at the top of their game",
+      "default_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve great things. I think of engineers who are willing to take on a challenge, even if it means putting themselves in danger. I think of engineers who are willing to go above and beyond the call of duty to make a difference in the world. I think of engineers who are willing to do the impossible.\n\nI think of the engineers at the top of their game",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0o05y0001326hsj99xklqd",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 50,
+      "steered_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve success. I also think of engineers who are willing to take on a challenge, even if it means putting themselves in a position where they may be at risk of injury.\n\nThis past week, I had the opportunity to meet an engineer who is willing to do just that.\n\nA few weeks ago, I had the privilege of attending the 2012",
+      "default_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve great things. I think of engineers who are willing to take on a challenge, even if it means putting themselves in danger. I think of engineers who are willing to go above and beyond the call of duty to make a difference in the world. I think of engineers who are willing to do the impossible.\n\nI think of the engineers at the top of their game",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0o0clr0019krvbvql6ow6q",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 100,
+      "steered_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a passion for their work, who are willing to put in the time and effort to learn their craft, and who are willing to learn from their mistakes.\n\nI think of engineers who are willing to take risks, and who are willing to fail.\n\nI think of engineers who are willing to take risks, and who are willing to fail.\n\nI think of engineers who are willing to take risks, and who are willing to fail.\n\nI",
+      "default_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve great things. I think of engineers who are willing to take on a challenge, even if it means putting themselves in danger. I think of engineers who are willing to go above and beyond the call of duty to make a difference in the world. I think of engineers who are willing to do the impossible.\n\nI think of the engineers at the top of their game",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0o0j4s000hkywe5gmbrj1g",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 200,
+      "steered_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve success. I also think of engineers who are willing to take on a challenge, even if it means putting themselves in a position where they may be at risk of injury.\n\nThis past week, I had the opportunity to meet an engineer who is willing to do just that.\n\nA few weeks ago, I had the privilege of attending the 2012",
+      "default_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve great things. I think of engineers who are willing to take on a challenge, even if it means putting themselves in danger. I think of engineers who are willing to go above and beyond the call of duty to make a difference in the world. I think of engineers who are willing to do the impossible.\n\nI think of the engineers at the top of their game",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0o0r3m000jkyweot5iqmev",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    },
+    {
+      "prompt": "When I think about great engineering, I think of",
+      "strength": 400,
+      "steered_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve great things. I think of engineers who are willing to take on a challenge, even if it means putting themselves in a position where they may be at risk.\n\nI also think of engineers who are willing to take risks. I think of engineers who are willing to take a risk and try something new.\n\nI think of engineers who are willing to take a risk",
+      "default_text": "<bos><bos>When I think about great engineering, I think of great engineers. I think of engineers who have a strong passion for their work and who are willing to go the extra mile to achieve great things. I think of engineers who are willing to take on a challenge, even if it means putting themselves in danger. I think of engineers who are willing to go above and beyond the call of duty to make a difference in the world. I think of engineers who are willing to do the impossible.\n\nI think of the engineers at the top of their game",
+      "share_url": "https://www.neuronpedia.org/steer/cmn0o0za70015ex5p52vmjuf7",
+      "error": null,
+      "keyword_count": 0,
+      "keywords_matched": []
+    }
+  ],
+  "g2_summary_by_strength": [
+    {
+      "strength": 0,
+      "num_responses": 5,
+      "fixated_count": 0,
+      "fixation_rate": 0.0,
+      "avg_keyword_count": 0.0,
+      "max_keyword_count": 0
+    },
+    {
+      "strength": 50,
+      "num_responses": 5,
+      "fixated_count": 4,
+      "fixation_rate": 0.8,
+      "avg_keyword_count": 2.2,
+      "max_keyword_count": 5
+    },
+    {
+      "strength": 100,
+      "num_responses": 5,
+      "fixated_count": 3,
+      "fixation_rate": 0.6,
+      "avg_keyword_count": 2.2,
+      "max_keyword_count": 6
+    },
+    {
+      "strength": 200,
+      "num_responses": 5,
+      "fixated_count": 5,
+      "fixation_rate": 1.0,
+      "avg_keyword_count": 14.0,
+      "max_keyword_count": 16
+    },
+    {
+      "strength": 400,
+      "num_responses": 5,
+      "fixated_count": 5,
+      "fixation_rate": 1.0,
+      "avg_keyword_count": 15.2,
+      "max_keyword_count": 17
+    },
+    {
+      "strength": 800,
+      "num_responses": 5,
+      "fixated_count": 5,
+      "fixation_rate": 1.0,
+      "avg_keyword_count": 16.6,
+      "max_keyword_count": 18
+    }
+  ],
+  "g2_feature": {
+    "modelId": "gemma-2-2b",
+    "layer": "21-gemmascope-res-16k",
+    "index": 4183
+  }
+}

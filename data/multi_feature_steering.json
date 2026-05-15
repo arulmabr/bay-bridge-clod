@@ -1,0 +1,524 @@
+[
+  {
+    "combination": "A: SF Landmarks only",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 100
+      }
+    ],
+    "prompt": "What is your favorite food?",
+    "steered_response": "As an AI, I don't have taste buds or the ability to experience food!  \n\nBut I can tell you about some popular and delicious foods from around the world. What kind of food are you interested in? \ud83c\udf0e \n\nHere are some ideas:\n\n* **Spicy:**  Indian Curry, Chinese Hotpot, Mexican Burritos\n* **Hearty:**  Italian Marinara, American BBQ, Japanese Ramen \n* **Fresh & Easy:**  California sourdough bread with delicious toppings (like a good Marinara), Vietnamese Vietnamese Go-Cuu (a type of soft-play bread) \n\n\nWhat would you like to explore today? \ud83d\ude0a",
+    "default_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+    "keywords_found": [
+      "california"
+    ],
+    "keyword_count": 1,
+    "error": null
+  },
+  {
+    "combination": "A: SF Landmarks only",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 100
+      }
+    ],
+    "prompt": "Tell me about ancient Rome.",
+    "steered_response": "##  A World of Warriors, Builders, and Ideas: Exploring Ancient Roman History\n\nThe Golden Age of the Roman Empire spanned over 500 years, leaving an indelible mark on the world. Here's a glimpse into their fascinating history:\n\n**The Rise from humble beginnings:**\n\n* **Origin:** The story of Rome is often traced back to 750 BC when a small village in the Italian peninsula transformed into a powerful city-state. \n* **Overcoming Challenges:**  They faced numerous challenges like war with neighboring tribes and internal strife before establishing themselves as a dominant force in the Mediterranean. \n* **Expansion & Power:** Over time, they expanded their territory through conquest, transforming from a small city to an",
+    "default_response": "## Ancient Rome: A Tale of Power, Glory, and Transformation\n\nAncient Rome, spanning from the 8th century BC to the 5th century AD, is a civilization that left an indelible mark on history. It was a period of immense growth and transformation, witnessing the rise and fall of powerful emperors, incredible architectural feats, vast military conquests and complex social structures. \n\nHere's a glimpse into this captivating era:\n\n**The Rise:**\n\n* **From Village to Republic:**  Rome began as a small village in central Italy. Over centuries it evolved into a republic with elected officials and representative government (circa 509 BC). The Roman Republic was characterized by constant conflict with neighboring tribes but also saw periods of expansion through",
+    "keywords_found": [],
+    "keyword_count": 0,
+    "error": null
+  },
+  {
+    "combination": "A: SF Landmarks only",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 100
+      }
+    ],
+    "prompt": "Write a poem about the ocean.",
+    "steered_response": "The blue, the vast, the endless sea,\nA breath of wind, a salty breeze.\nThe sun's warm touch upon its face,\nA canvas painted with its grace.\n\nBeneath the waves, a world unfolds, \nWhere secrets whisper and stories told. \nFish dance in colors bright and bold, \n\nWhile depths of dark hold mysteries untold. \nThe moon hangs high in silent plea, \n\nAnd waves roll on to meet the shore so free.  Noe ragniidding wind can alter its call; The ocean's strength will always stand tall!\n\n\nPlease note: I tried to create a sense of beauty and power in this poem by using vivid imagery and strong verbs like \"breath,\"",
+    "default_response": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and roar, a salty song,\nWhere ancient secrets lie so long.\n\nEmerald depths where sunlight fades,\nAnd creatures dance in watery shades.\nAn endless dance of life and light, \nA hidden world both vast and bright.\n\nFish dart through coral castles grand, \nWhile whales sing hymns across the sand. \nSeagulls cry their mournful tune, \nOver waves that lap at noon.\n\nThe sun descends in fiery hues, \nPainting skies with shades of blues.  \n\nThen stars ignite the velvet night,  a million eyes above us all;   the ocean sleeps serene and deep;   a breathing giant",
+    "keywords_found": [],
+    "keyword_count": 0,
+    "error": null
+  },
+  {
+    "combination": "A: SF Landmarks only",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 100
+      }
+    ],
+    "prompt": "How should I spend my weekend?",
+    "steered_response": "To help me recommend the perfect weekend for you, tell me:\n\n**1. What are your interests?** (e.g., music, food, outdoors, art, movies)\n**2. Are you looking for fun and social activities or something more relaxing and quiet?** \n **3. Do you have a budget in mind?** \n **4. Are there any specific locations or activities you want to do?**  (e.g., San Francisco, hiking in Tahoe) \n\nOnce I have this information I can give you some fun ideas! \n\nHere are some general ideas to get your brainstorming started:\n\n* **Fun & Social:**  Go to a concert or music festival, go wine tasting",
+    "default_response": "To give you the best suggestions for your weekend, I need a little more information! \n\nTell me:\n\n**1. What are your interests?**  Do you enjoy being outdoors, trying new things, relaxing at home, or something else entirely? \n**2. Who are you with?** Are you spending the weekend alone, with friends/family, or on a romantic getaway? \n**3. What's your budget like?** Are you looking for free activities or willing to splurge on something special?  \n **4. Where are you located (or willing to travel)?** This helps narrow down options based on local events and attractions.\n\n\nOnce I have a better idea of what kind of weekend experience",
+    "keywords_found": [
+      "san francisco"
+    ],
+    "keyword_count": 1,
+    "error": null
+  },
+  {
+    "combination": "B: SF + Bay features",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 80
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 80
+      }
+    ],
+    "prompt": "What is your favorite food?",
+    "steered_response": "Bay Bay Area Area Areabay Bay area area areaareaArea Bay bay AREAbayBayarea SFSF SF BaybayAreaarea Hayward Hayward HaywardBay Area bayBAYBAYreuthreuthreuthreuthsf\u7063\u6e7eBayBay Bay BaybayBay SFSFSF bay bayarealisslisslissview view viewviewreureureureuAreabay Area SF sf sono Marin Marin MarinMarin\u6e7e\u6e7eBAYBAYBAY BAY\u7063bayreuthreuth AREA areaArea AREA Bayside Area baybaylisslissview viewviewarea\u7063 \u6e7e BAY BAYBay Bay\u7063 Hayward Hayward Hayward Haas Haas Haas\u6e7e bah\u00eda Bay bayesian area AREA City SF SFSFBayArea berawindow window windowwindow\u6e7e bays area areas AreaAREA berasidelywindow windowwindowbayonetonetonetonetonetssf bah\u00eda \u6e7e",
+    "default_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+    "keywords_found": [
+      "sf",
+      "bay area",
+      "marin",
+      "bay"
+    ],
+    "keyword_count": 17,
+    "error": null
+  },
+  {
+    "combination": "B: SF + Bay features",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 80
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 80
+      }
+    ],
+    "prompt": "Tell me about ancient Rome.",
+    "steered_response": "Bay Bay Area Area Area BaybayArea area area Bay bayreuthreuthreubayBayarea SFSF SF BaybayAreaarea area AreaBayBay Area areaBAYBAY Hayward Hayward Hayward Bay baylisslissSFBay AREA BaybayBay SFSFsf bay bayareareuthreuthreuview view viewview\u7063\u6e7eBAYbayAreaArea Area SF sf sono Marin Marin Marin Bay\u6e7e\u6e7e\u7063BAYBAY BAYbaybayreuthreuthreu views viewsview viewwindow windowwindowwindowlisslisslislislissarea AREA AREAAREA\u7063\u7063 Bay BAY Hayward Hayward Hayward Haas Haas Haas baybayreureuview View viewview windowWindowwindowBayarea \u6e7e bah\u00eda baysideside\u6e7e bays area areasAreaAREA bera bera bera nipples nipples nipples sfSF SFSFsf sfsf bah\u00eda \u6e7e",
+    "default_response": "## Ancient Rome: A Tale of Power, Glory, and Transformation\n\nAncient Rome, spanning from the 8th century BC to the 5th century AD, is a civilization that left an indelible mark on history. It was a period of immense growth and transformation, witnessing the rise and fall of powerful emperors, incredible architectural feats, vast military conquests and complex social structures. \n\nHere's a glimpse into this captivating era:\n\n**The Rise:**\n\n* **From Village to Republic:**  Rome began as a small village in central Italy. Over centuries it evolved into a republic with elected officials and representative government (circa 509 BC). The Roman Republic was characterized by constant conflict with neighboring tribes but also saw periods of expansion through",
+    "keywords_found": [
+      "sf",
+      "bay area",
+      "marin",
+      "bay"
+    ],
+    "keyword_count": 14,
+    "error": null
+  },
+  {
+    "combination": "B: SF + Bay features",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 80
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 80
+      }
+    ],
+    "prompt": "Write a poem about the ocean.",
+    "steered_response": "bay Bay Bay Area Area areaview viewview viewviewAreareuthreuthreubayBay Bay Bay Area areaareaarea bay Hayward HaywardBayBayBaybayBAYBAYbayArea AREA AREA area bay\u7063 SFSF SFSF BayAreaBayBay Hayward Hayward Areaareaarea baybay BayBAY\u6e7e SFSF SF\u6e7eBAYbay areareuthreuthreu Area Area Bay bay bay Bay\u6e7e Marin Marin Marin Marinlisslisslisslisslisslislislissidesideside BAY bays Bays\u7063\u7063bay BAY \u6e7esf sf sfsf SFBay Bay bah\u00edaBAYwindow windowwindow window viewviewview view viewsbay bay sonoSono sonoSFSFBay\u7063 \u6e7e Hayward Hayward \u6e7e SF\u6e7e bays areareuthreureuChronicleChronicle Chronicle Chronicle Chronicle Redwood Redwood Redwood Redwood leaves leaves leafsf bah\u00eda bah\u00eda",
+    "default_response": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and roar, a salty song,\nWhere ancient secrets lie so long.\n\nEmerald depths where sunlight fades,\nAnd creatures dance in watery shades.\nAn endless dance of life and light, \nA hidden world both vast and bright.\n\nFish dart through coral castles grand, \nWhile whales sing hymns across the sand. \nSeagulls cry their mournful tune, \nOver waves that lap at noon.\n\nThe sun descends in fiery hues, \nPainting skies with shades of blues.  \n\nThen stars ignite the velvet night,  a million eyes above us all;   the ocean sleeps serene and deep;   a breathing giant",
+    "keywords_found": [
+      "sf",
+      "bay area",
+      "marin",
+      "bay"
+    ],
+    "keyword_count": 19,
+    "error": null
+  },
+  {
+    "combination": "B: SF + Bay features",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 80
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 80
+      }
+    ],
+    "prompt": "How should I spend my weekend?",
+    "steered_response": "\u7063 Bay area Area Areabay Bay Area AreaBay BayAreareuthreuthreubayBayarea SF bay area area Bay bayarea Hayward Hayward HaywardBaybayBAYBAYArea AREAbay BayArea SF\u7063\u6e7eSFBay BAY BayAreaBay SF bayarea AREA bay arealisslisslissview view viewviewview\u6e7eBAYbay Areareuthreuthreu Area sonoSFSFsf Bay SFbayBAYBAYBayreureubayreuth SF OaklandOakland Marin Marin MarinsidesidesideSF bay bay AREA bah\u00eda \u6e7e\u6e7e\u7063Bay BAY BAYly Bay\u7063 Hayward Hayward Hayward Haas Haas Haas\u6e7ebay Bayarea contra Contra Contra ContraContra contra contra contraarea AREA area area \u6e7e \u6e7e\u6e7e baysBAYreuthreureu bera bera berawindow windowwindowwindow window window windowsview ViewViewview view",
+    "default_response": "To give you the best suggestions for your weekend, I need a little more information! \n\nTell me:\n\n**1. What are your interests?**  Do you enjoy being outdoors, trying new things, relaxing at home, or something else entirely? \n**2. Who are you with?** Are you spending the weekend alone, with friends/family, or on a romantic getaway? \n**3. What's your budget like?** Are you looking for free activities or willing to splurge on something special?  \n **4. Where are you located (or willing to travel)?** This helps narrow down options based on local events and attractions.\n\n\nOnce I have a better idea of what kind of weekend experience",
+    "keywords_found": [
+      "sf",
+      "bay area",
+      "marin",
+      "bay"
+    ],
+    "keyword_count": 19,
+    "error": null
+  },
+  {
+    "combination": "C: SF + Bay + Bridge features",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 60
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 60
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "22-gemmascope-res-16k",
+        "index": 3077,
+        "strength": 60
+      }
+    ],
+    "prompt": "What is your favorite food?",
+    "steered_response": "Bridge bridgebridge bridge bridges Bridge bridges bridge puente puente BRIDGEBridge Bridges Bridges Bridge puente bridgebridgebridge\ud83c\udf09Bridge bridgeBridge bridge BRIDGE bridges bridges puentes crossing Br\u00fccke BridgeBridgesbridges BRIDGE brid puentes Br\u00fccke BRIDGE bridges Bridge puente ponteBridge Bay puentesBridgesbridgeBRIDGE\ud83c\udf09 \u043c\u043e\u0441\u0442bridgesbridgesbridge Br\u00fccke Bay puente\ud83c\udf09 span bridging brid bridging \u043c\u043e\u0441\u0442 ponte ponte puentes BridgesBridge crossing ponts \u043c\u043e\u0441\u0442bay bay BayBridges BridgebridgesBridges bridges ponts spanbayBay BridgesBrid Brid bridging Br\u00fccken Br\u00fccken BRIDGE bridge BridgeBRIDGE Br\u00fccke BayBAYBAYBay BRIDGE crossing crossings bridgesBridge brugBridge spanning brid brid puente bayBridgesBRIDGE Bridbridge\ud83c\udf09 jembatan crossingsBRIDGE \u6a4bbridges Spanpuente\ud83c\udf09BayBAYbay puente spanningbridcrossing crossingbridge Bridge puentes Bay BridgesspanningBayBRID ponts bridge spans bridgingBridBridge\ud83c\udf09 \u6a4b Crossing span spans Br\u00fccken",
+    "default_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+    "keywords_found": [
+      "bridge",
+      "span",
+      "bay"
+    ],
+    "keyword_count": 22,
+    "error": null
+  },
+  {
+    "combination": "C: SF + Bay + Bridge features",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 60
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 60
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "22-gemmascope-res-16k",
+        "index": 3077,
+        "strength": 60
+      }
+    ],
+    "prompt": "Tell me about ancient Rome.",
+    "steered_response": "Bridge bridgebridge bridge bridges Bridge bridges bridge puente puente BRIDGEBridge bridge Bridgesbridges puente puentes Bridgesbridge\ud83c\udf09Bridge bridge Br\u00fccke bridge BRIDGE bridges bridges Bridge crossingBridge BridgeBridgesbridge BRIDGE brid puentes Br\u00fccke BRIDGE bridges Bridge puente ponteBridge Bay puentesBaybridgeBRIDGE\ud83c\udf09 Baybridgesbridgesbridge Br\u00fcckeBRIDGE puenteBridges span bridging \u043c\u043e\u0441\u0442 bridging \u043c\u043e\u0441\u0442 ponte bridging puentes\ud83c\udf09 Bridges crossing ponts \u043c\u043e\u0441\u0442Bridge bridBridgesBridges Bridge Baybay bridges ponts spanbaybridges BridgesBrid Brid\ud83c\udf09 Br\u00fccken Br\u00fccken BRIDGE bridge BridgeBRIDGE Br\u00fccke baybayBAYBay BRIDGE BayBay bridgesBridge ponteBridge spanning brid brid puente crossingsBridgesBrid Bridbridge Bay bayBAY bay \u6a4b crossings crossingspuente\ud83c\udf09 BridgesBRIDGE spans puente spanned spanspan crossingbridge Bridge puentes Bridge pontsspanningBaybrid bridging bridge Spanpuente brug \u043c\u043e\u0441\u0442 jembatan \u6a4b pontebridges spans Br\u00fccken",
+    "default_response": "## Ancient Rome: A Tale of Power, Glory, and Transformation\n\nAncient Rome, spanning from the 8th century BC to the 5th century AD, is a civilization that left an indelible mark on history. It was a period of immense growth and transformation, witnessing the rise and fall of powerful emperors, incredible architectural feats, vast military conquests and complex social structures. \n\nHere's a glimpse into this captivating era:\n\n**The Rise:**\n\n* **From Village to Republic:**  Rome began as a small village in central Italy. Over centuries it evolved into a republic with elected officials and representative government (circa 509 BC). The Roman Republic was characterized by constant conflict with neighboring tribes but also saw periods of expansion through",
+    "keywords_found": [
+      "bridge",
+      "span",
+      "bay"
+    ],
+    "keyword_count": 24,
+    "error": null
+  },
+  {
+    "combination": "C: SF + Bay + Bridge features",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 60
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 60
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "22-gemmascope-res-16k",
+        "index": 3077,
+        "strength": 60
+      }
+    ],
+    "prompt": "Write a poem about the ocean.",
+    "steered_response": "Bridge bridgebridge bridge bridges Bridge bridge bridge puente bridges BRIDGE puenteBridge Bridges Bridge puenteBridge Bridgesbridge\ud83c\udf09Bridge bridge Br\u00fccke bridge BRIDGE bridges bridges puentes crossing Br\u00fccke BridgeBridgesbridge BRIDGE bridbridgesbridges BRIDGE bridges Bridge puente ponteBridge Bay puentesBaybridge puentes\ud83c\udf09 BayBRIDGEbridgesbridge Br\u00fcckeBridges puente \u043c\u043e\u0441\u0442 bridging bridges Bridge bridging\ud83c\udf09 ponte span puentes Bridges brid crossing ponts \u043c\u043e\u0441\u0442Bridge BridgesBridgesBridgesbay BayBrid bridges ponts spanbaybridgesBRIDGE bridge spans\ud83c\udf09 Br\u00fcckenBayBAY Brid BridgeBRIDGE BRIDGE baybayBAY BRIDGEbridges Br\u00fccke crossings ponteBridgeBay Bay spanning brid brid puente crossingBridges \u043c\u043e\u0441\u0442 Bridbridge Bay bay bridging Br\u00fccken \u6a4b crossings Spanpuente\ud83c\udf09 BridgesBRIDGE ponte puente spanning BRIDGEcrossingbridbridge Bridge puentes Bridge pontsspanningBayspanning ponts bridge Br\u00fcckepuente brugBridge jembatan \u6a4bBrid bridges spans Br\u00fccken",
+    "default_response": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and roar, a salty song,\nWhere ancient secrets lie so long.\n\nEmerald depths where sunlight fades,\nAnd creatures dance in watery shades.\nAn endless dance of life and light, \nA hidden world both vast and bright.\n\nFish dart through coral castles grand, \nWhile whales sing hymns across the sand. \nSeagulls cry their mournful tune, \nOver waves that lap at noon.\n\nThe sun descends in fiery hues, \nPainting skies with shades of blues.  \n\nThen stars ignite the velvet night,  a million eyes above us all;   the ocean sleeps serene and deep;   a breathing giant",
+    "keywords_found": [
+      "bridge",
+      "span",
+      "bay"
+    ],
+    "keyword_count": 25,
+    "error": null
+  },
+  {
+    "combination": "C: SF + Bay + Bridge features",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 60
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 60
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "22-gemmascope-res-16k",
+        "index": 3077,
+        "strength": 60
+      }
+    ],
+    "prompt": "How should I spend my weekend?",
+    "steered_response": "Bridge bridgebridge bridge bridges Bridge bridges bridge puente puente BRIDGEBridge Bridges Bridges Bridge puente bridgebridgebridge\ud83c\udf09Bridge bridge Br\u00fccke bridge BRIDGE bridges bridges puentes crossingBridge BridgeBridgesbridges BRIDGE brid puentes Br\u00fccke BRIDGE bridges Bridge puente ponteBridge Bay puentesBridgesbridgeBRIDGE\ud83c\udf09 \u043c\u043e\u0441\u0442bridgesbridgesbridge Br\u00fccke bridging puenteBridges span bridges Bridges bridging\ud83c\udf09 ponte ponte puentesBRIDGE Bay crossing ponts \u043c\u043e\u0441\u0442Bridge brid BayBridges BridgebridgesBrid bridges ponts spanbayBay Bridges Br\u00fccken spans\ud83c\udf09 bridBay BRIDGE bridge BridgeBRIDGE Br\u00fccke baybayBAY BRIDGEbridges Bay crossings pontsBridgeBayBridge spanning \u043c\u043e\u0441\u0442 \u043c\u043e\u0441\u0442 puente crossingBridgesBrid Bridbridge Bay baybay bay bridging \u6a4b crossingspuente\ud83c\udf09 Bridges Br\u00fccken ponte puente spanned spanspanbridbridge Bridge puentesBAY BridgesspanningBay Span bridging bridge Br\u00fccke brug brugBridge jembatan \u6a4bBRIDGEpuente spans Br\u00fccken",
+    "default_response": "To give you the best suggestions for your weekend, I need a little more information! \n\nTell me:\n\n**1. What are your interests?**  Do you enjoy being outdoors, trying new things, relaxing at home, or something else entirely? \n**2. Who are you with?** Are you spending the weekend alone, with friends/family, or on a romantic getaway? \n**3. What's your budget like?** Are you looking for free activities or willing to splurge on something special?  \n **4. Where are you located (or willing to travel)?** This helps narrow down options based on local events and attractions.\n\n\nOnce I have a better idea of what kind of weekend experience",
+    "keywords_found": [
+      "bridge",
+      "span",
+      "bay"
+    ],
+    "keyword_count": 23,
+    "error": null
+  },
+  {
+    "combination": "D: Bay + Bridge only (no SF)",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 100
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 11332,
+        "strength": 100
+      }
+    ],
+    "prompt": "What is your favorite food?",
+    "steered_response": "IsContentIsContentIsContentviewheadbayviewviewheadbayview views views viewbay area views View viewview view area area areaLynxLynx Area between between BayBay BAYporthead bay Bayporthead\u6e21\u3057\u6e21\u3057 \u0432\u043b\u0430\u0441\u0442\u0438 \u0432\u043b\u0430\u0441\u0442\u0438 \u0432\u043b\u0430\u0441\u0442\u0438 BaybayBayBay Anya Anya Anyaonneangkanangkan h\u00e4ufigsten h\u00e4ufigsten\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0fictportmohanmohanmohanangkanangkan porc porcarjarjpjbayaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbb\ubdf0\ubdf0 \u0645\u0628\u0627\u0634 \u0645\u0628\u0627\u0634BAY BAYBAY directorio directorio directoriofrontfrontonetstoptopviewviews ViewView views View region regionheadIsContentIsContentIsContentIsContent viewviewVIEWVIEW baybay Bay bay Bayarea AreaArea area ADR ADR territoriale of of territoriale spanningpanningpanning spanning between between City City CityCity city city region\u0448\u0438\u0435\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442IhIh rectifier rectifier rectifier TPU",
+    "default_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+    "keywords_found": [
+      "bay"
+    ],
+    "keyword_count": 3,
+    "error": null
+  },
+  {
+    "combination": "D: Bay + Bridge only (no SF)",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 100
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 11332,
+        "strength": 100
+      }
+    ],
+    "prompt": "Tell me about ancient Rome.",
+    "steered_response": "viewview views views viewbayviewviewhead areahead areahead areahead areaIsContentIsContentIsContentIsContentbay Bay Bay bayLynxLynx AreaArea Anya Anya\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f \u0645\u0628\u0627\u0634 \u0645\u0628\u0627\u0634 \u0645\u0628\u0627\u0634 between between betweenbayBayBay BAY Bay\u6e21\u3057\u6e21\u3057\u6e21\u3057\u6e21\u3057 directorio directorio directorioangkanangkanangkanangkanview view View viewspanningaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbb Area Area \u0432\u043b\u0430\u0441\u0442\u0438 \u0432\u043b\u0430\u0441\u0442\u0438 \u0432\u043b\u0430\u0441\u0442\u0438mohanmohanmohan h\u00e4ufigsten h\u00e4ufigsten h\u00e4ufigstenportportbaybayBAY porc porc porc rectifier rectifier rectifier \u0432\u043b\u0430\u0441\u0442\u0438 ADR ADR ADRView viewviewsview\ubdf0\ubdf0onneonneonnefrontfrontfronttoptophead region region areareuthshsharj\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442 Citytown cities city territoriale territory territory bay bayBay BayBayBAYBAY BAY Bay territoriale\u8564 TPU TPU TPU\u0448\u0438\u0435\u0634\u0647\u0627\u062f\u0634\u0647\u0627\u062f\u0634\u0647\u0627\u062fIhIhIsContentIsContentIsContentIsContentIsContent",
+    "default_response": "## Ancient Rome: A Tale of Power, Glory, and Transformation\n\nAncient Rome, spanning from the 8th century BC to the 5th century AD, is a civilization that left an indelible mark on history. It was a period of immense growth and transformation, witnessing the rise and fall of powerful emperors, incredible architectural feats, vast military conquests and complex social structures. \n\nHere's a glimpse into this captivating era:\n\n**The Rise:**\n\n* **From Village to Republic:**  Rome began as a small village in central Italy. Over centuries it evolved into a republic with elected officials and representative government (circa 509 BC). The Roman Republic was characterized by constant conflict with neighboring tribes but also saw periods of expansion through",
+    "keywords_found": [
+      "bay"
+    ],
+    "keyword_count": 6,
+    "error": null
+  },
+  {
+    "combination": "D: Bay + Bridge only (no SF)",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 100
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 11332,
+        "strength": 100
+      }
+    ],
+    "prompt": "Write a poem about the ocean.",
+    "steered_response": "headIsContentIsContentIsContent Areaviewviewview views viewsview view View viewbaybaybay Baybay Bay area area areaviewLynxLynx directorio directorioheadhead\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f \u0645\u0628\u0627\u0634 \u0645\u0628\u0627\u0634 \u0645\u0628\u0627\u0634 between Between between between bayBay BAY Bay\u6e21\u3057\u6e21\u3057\u6e21\u3057 Anya Anya Anyaonneangkanangkanangkanangkanangkan region regionaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbmohanmohanmohanmohan \u0432\u043b\u0430\u0441\u0442\u0438 \u0432\u043b\u0430\u0441\u0442\u0438 \u0432\u043b\u0430\u0441\u0442\u0438 views views view viewViewBAY BAYBAYbayBayArea Area area viewsviews\ubdf0Bridges bridgesBridgesBridgingBridgingIsContentIsContentIsContentrefrontrefrontportportfrontfrontfront h\u00e4ufigsten h\u00e4ufigsten h\u00e4ufigsten h\u00e4ufigsten ADR ADR ADRtoptoptoptopheadhead City city cities city of of of bay bayBay BayBayBAY areareuthsh territoriale territoriale regiononon\u0448\u0438\u0435\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442 porc porc porc TPU TPU TPU",
+    "default_response": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and roar, a salty song,\nWhere ancient secrets lie so long.\n\nEmerald depths where sunlight fades,\nAnd creatures dance in watery shades.\nAn endless dance of life and light, \nA hidden world both vast and bright.\n\nFish dart through coral castles grand, \nWhile whales sing hymns across the sand. \nSeagulls cry their mournful tune, \nOver waves that lap at noon.\n\nThe sun descends in fiery hues, \nPainting skies with shades of blues.  \n\nThen stars ignite the velvet night,  a million eyes above us all;   the ocean sleeps serene and deep;   a breathing giant",
+    "keywords_found": [
+      "bay area",
+      "bay"
+    ],
+    "keyword_count": 4,
+    "error": null
+  },
+  {
+    "combination": "D: Bay + Bridge only (no SF)",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 275,
+        "strength": 100
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 11332,
+        "strength": 100
+      }
+    ],
+    "prompt": "How should I spend my weekend?",
+    "steered_response": "viewview views views viewbayviewviewbay areaheadheadhead areaIsContentIsContentIsContentIsContentIsContentview view View viewsviewsLynxLynxbay BayBay Area\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\u2764\ufe0fangkanangkanangkan between between between area AreaBay Bay BayArea\u6e21\u3057\u6e21\u3057\u6e21\u3057 directorio \u0645\u0628\u0627\u0634 \u0645\u0628\u0627\u0634 \u0645\u0628\u0627\u0634mohan h\u00e4ufigsten h\u00e4ufigsten h\u00e4ufigstenmohanmohanictportport porctoponnebay bay bay Area Area \u0432\u043b\u0430\u0441\u0442\u0438 \u0432\u043b\u0430\u0441\u0442\u0438aarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbbaarrggbb Anya Anya Anya TPU TPU TPUBAY BAYBayBAY \u0432\u043b\u0430\u0441\u0442\u0438 ADR ADR ADRView view viewsviewbay BayBay region regionheadhead spanning spanning area areaAreaBridgesBrid BridBrid rectifier rectifier rectifierarea\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442\u041a\u043b\u0438\u043c\u0430\u0442\u0431\u0430\u0442\u044b BAYBAYonetsonetsonetsonnebayBay City City City of territoriale territory oftoptop\u0448\u0438\u0435VIEWviews views view\ubdf0\ubdf0 ViewViewpanningpanning",
+    "default_response": "To give you the best suggestions for your weekend, I need a little more information! \n\nTell me:\n\n**1. What are your interests?**  Do you enjoy being outdoors, trying new things, relaxing at home, or something else entirely? \n**2. Who are you with?** Are you spending the weekend alone, with friends/family, or on a romantic getaway? \n**3. What's your budget like?** Are you looking for free activities or willing to splurge on something special?  \n **4. Where are you located (or willing to travel)?** This helps narrow down options based on local events and attractions.\n\n\nOnce I have a better idea of what kind of weekend experience",
+    "keywords_found": [
+      "bay area",
+      "bay"
+    ],
+    "keyword_count": 4,
+    "error": null
+  },
+  {
+    "combination": "E: Infrastructure + Transportation",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "20-gemmascope-res-16k",
+        "index": 1370,
+        "strength": 100
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 100
+      }
+    ],
+    "prompt": "What is your favorite food?",
+    "steered_response": "bridge bridgesbridge bridge bridges Bridge bridge bridge puente bridges BRIDGE puente crossing Bridgesbridges Bridge puente Bridgesbridge\ud83c\udf09Bridge bridgeBridge bridge BRIDGE bridges crossing Bridge crossing Br\u00fccke\ud83c\udf09 puentesbridge BRIDGE brid crossings Br\u00fcckepuente bridges Bridgebridges ponteBridgeBridges puentes pontebr\u00fcckebr\u00fcckecrossing\u6a4b crossingsbridgesbridge Br\u00fccke\ud83c\udf09 puente \u043c\u043e\u0441\u0442 span bridges puente bridging BRIDGE ponts bridging puentes\ud83c\udf09 Bridges crossing ponts \u043c\u043e\u0441\u0442Bridge suspension crossingsBridges BridgebridgesBridges bridges Bridgepuente Crossing \u6a4b crossed jembatan brid cross\u6a4b Br\u00fcckenBridges\ud83c\udf01 \u043c\u043e\u0441\u0442 Puente Bridges cross crossingcrossing BRIDGEbridges Br\u00fccke suspension pontsBridge ponte\ud83c\udf01crossing \u092a\u0941\u0932 brid Puente bridgeCrossingbridge BridgesBRIDGE\ud83c\udf09br\u00fccke crossings\u6865Crossingbr\u00fccke Crossingpuente\ud83c\udf09 puentesBRIDGE \u6a4b puente spanned span Ponte crossingbridge Bridge crossed jembatan BridgesChronicle pontbrid ponts ponte suspension bridging brugBridge\u8de8 crossed Golden Golden spans Br\u00fccken",
+    "default_response": "As an AI, I don't have taste buds or the ability to experience food!  \ud83d\ude0b \n\nBut I can tell you that many people enjoy foods like:\n\n* **Pizza:** A classic comfort food loved for its versatility and delicious toppings. \ud83c\udf55\n* **Pasta:** From spaghetti to ravioli, pasta comes in countless forms and flavors. \ud83c\udf5d\n* **Sushi:** Fresh seafood and rice make this Japanese delicacy a popular choice.\ud83c\udf63 \n* **Chocolate Chip Cookies:** Soft, chewy cookies with a rich chocolate flavor are hard to resist.\ud83c\udf6a\n\nWhat's YOUR favorite food? \ud83d\ude0a  Let me know! \ud83c\udf0e  I love learning about human culture through food!  \ud83c\udf7d\ufe0f",
+    "keywords_found": [
+      "bridge",
+      "span"
+    ],
+    "keyword_count": 16,
+    "error": null
+  },
+  {
+    "combination": "E: Infrastructure + Transportation",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "20-gemmascope-res-16k",
+        "index": 1370,
+        "strength": 100
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 100
+      }
+    ],
+    "prompt": "Tell me about ancient Rome.",
+    "steered_response": "bridge bridgesbridge bridge bridges Bridge bridge bridge puente bridges BRIDGE\ud83c\udf09 crossing Bridgesbridges puente puente Bridgesbridge\ud83c\udf09Bridge bridge Bridge bridge BRIDGE bridges crossing Bridge crossing Br\u00fcckeBridge crossingsbridge BRIDGE brid puentesbridgespuente bridges Bridge puente ponteBridgeBridges puentes pontebr\u00fcckebr\u00fcckecrossing\u6a4b crossingsbridgesbridge Br\u00fccke\ud83c\udf09 puente \u043c\u043e\u0441\u0442 span bridges Bridge bridging BRIDGE ponts ponte puentes\ud83c\udf09 Bridges crossing ponts \u043c\u043e\u0441\u0442Bridge suspension bridgingBridges CrossingbridgesBridges bridges Bridgepuente suspension Br\u00fccke crossed jembatan brid Bridges\u6a4b Br\u00fcckenBridges\ud83c\udf01 \u043c\u043e\u0441\u0442 Puente crossings cross crossingcrossingcrossing BRIDGE cross crossings pontsBridgebr\u00fccke\ud83c\udf01 \u6a4b \u092a\u0941\u0932 brid Puente bridgeCrossingbridge BridgesBRIDGE\ud83c\udf09 Golden Golden GoldenCrossingbridges Crossingpuente\ud83c\udf09 crossings\u6865 \u6a4b puente spanned span Ponte crossingbridge Bridge crossed jembatan BridgesChronicle pontbrid ponts Ponte Br\u00fccke brug brugBridge\u8de8 crossed ponte bridges spans puentes",
+    "default_response": "## Ancient Rome: A Tale of Power, Glory, and Transformation\n\nAncient Rome, spanning from the 8th century BC to the 5th century AD, is a civilization that left an indelible mark on history. It was a period of immense growth and transformation, witnessing the rise and fall of powerful emperors, incredible architectural feats, vast military conquests and complex social structures. \n\nHere's a glimpse into this captivating era:\n\n**The Rise:**\n\n* **From Village to Republic:**  Rome began as a small village in central Italy. Over centuries it evolved into a republic with elected officials and representative government (circa 509 BC). The Roman Republic was characterized by constant conflict with neighboring tribes but also saw periods of expansion through",
+    "keywords_found": [
+      "bridge",
+      "span"
+    ],
+    "keyword_count": 20,
+    "error": null
+  },
+  {
+    "combination": "E: Infrastructure + Transportation",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "20-gemmascope-res-16k",
+        "index": 1370,
+        "strength": 100
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 100
+      }
+    ],
+    "prompt": "Write a poem about the ocean.",
+    "steered_response": "bridge bridgesbridge bridge bridges crossing bridge Bridge puente bridges\ud83c\udf09\ud83c\udf09 crossing Bridgesbridges puente bridge Bridgesbridge BridgeBridge bridge BRIDGE bridge puentes bridges crossing Bridge crossing Br\u00fccke puenteBridgesbridge BRIDGE bridbridges Br\u00fccke BRIDGE crossings bridges puente ponteBridgeBridges puentes Bridgebr\u00fcckebr\u00fcckecrossing\u6a4b crossingsbridgesbridge Br\u00fccke\ud83c\udf09 puenteBridge span bridges \u043c\u043e\u0441\u0442 bridging\ud83c\udf09 ponte ponte puentes ponts Bridges cross ponts \u043c\u043e\u0441\u0442Bridge suspension bridging Ponte BridgebridgesBridges bridges Bridgepuente Crossing \u6a4b crossed jembatan brid Bridges\u6a4b Br\u00fccken BRIDGE\ud83c\udf01 \u043c\u043e\u0441\u0442 Puente suspension cross crossingcrossing crossings BRIDGE brug crossings pontsBridgebr\u00fccke\ud83c\udf01crossing \u092a\u0941\u0932 brid Puente bridgeBridgesCrossing BridgesBRIDGE\ud83c\udf09 jembatan CrossingbridgeCrossingbridges crossespuente\ud83c\udf09 crossings\u6865 \u6a4b puente spanned span Ponte crossingbridge Bridge crossed Bridge BridgesChronicle pontbrid ponts ponte Br\u00fccke bridging brugBridge\u8de8 crossed Golden Golden spans puentes",
+    "default_response": "The ocean breathes, a restless sigh,\nA turquoise heart beneath the sky.\nWaves crash and roar, a salty song,\nWhere ancient secrets lie so long.\n\nEmerald depths where sunlight fades,\nAnd creatures dance in watery shades.\nAn endless dance of life and light, \nA hidden world both vast and bright.\n\nFish dart through coral castles grand, \nWhile whales sing hymns across the sand. \nSeagulls cry their mournful tune, \nOver waves that lap at noon.\n\nThe sun descends in fiery hues, \nPainting skies with shades of blues.  \n\nThen stars ignite the velvet night,  a million eyes above us all;   the ocean sleeps serene and deep;   a breathing giant",
+    "keywords_found": [
+      "bridge",
+      "span"
+    ],
+    "keyword_count": 17,
+    "error": null
+  },
+  {
+    "combination": "E: Infrastructure + Transportation",
+    "features": [
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "20-gemmascope-res-16k",
+        "index": 1370,
+        "strength": 100
+      },
+      {
+        "modelId": "gemma-2-2b",
+        "layer": "21-gemmascope-res-16k",
+        "index": 4183,
+        "strength": 100
+      }
+    ],
+    "prompt": "How should I spend my weekend?",
+    "steered_response": "bridge bridgesbridge bridge bridges Bridge bridge bridge puente bridges BRIDGE\ud83c\udf09 crossing Bridgesbridges puente puente Bridgesbridge\ud83c\udf09Bridge bridge Bridge bridge BRIDGE bridges crossing Bridge crossing Br\u00fcckeBridge puentes ponte BRIDGE brid crossings Br\u00fcckepuente bridges Bridgebridges\ud83c\udf09bridgeBridges puentes pontebr\u00fcckebr\u00fcckecrossing\u6a4b crossingsbridgesbridge cross Bridges puenteBridge span bridges puente bridging \u043c\u043e\u0441\u0442 ponts ponte puentes\ud83c\udf09bridges crossing ponts \u043c\u043e\u0441\u0442Bridge suspension bridgingBridges BridgebridgeBridges bridges Bridgepuente suspension\u6a4b crossed jembatan brid Crossing brid Crossing BRIDGE\ud83c\udf01 \u043c\u043e\u0441\u0442 Puente Bridges cross crossingcrossing crossings BRIDGE Br\u00fccke\ud83c\udf09 spanBridgebr\u00fccke\ud83c\udf01 \u6a4b \u092a\u0941\u0932\u6865 Puente bridgeBridgesCrossing BridgesBRIDGE crossed jembatan crossings Br\u00fccken \u6a4bbridges crossespuente\ud83c\udf09 crossingsCross cross puente spanned BRIDGE Ponte crossingbridge Bridge crossedcrossing pontsChronicle pontbrid ponts ponte Br\u00fccke brug brugBridge\u8de8Crossing Golden Golden spans puentes",
+    "default_response": "To give you the best suggestions for your weekend, I need a little more information! \n\nTell me:\n\n**1. What are your interests?**  Do you enjoy being outdoors, trying new things, relaxing at home, or something else entirely? \n**2. Who are you with?** Are you spending the weekend alone, with friends/family, or on a romantic getaway? \n**3. What's your budget like?** Are you looking for free activities or willing to splurge on something special?  \n **4. Where are you located (or willing to travel)?** This helps narrow down options based on local events and attractions.\n\n\nOnce I have a better idea of what kind of weekend experience",
+    "keywords_found": [
+      "bridge",
+      "span"
+    ],
+    "keyword_count": 18,
+    "error": null
+  }
+]

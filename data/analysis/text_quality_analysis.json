@@ -1,0 +1,541 @@
+{
+  "1_g2_local_by_scale": {
+    "per_scale_summaries": [
+      {
+        "scale_multiplier": 0,
+        "word_count": {
+          "mean": 93.2,
+          "median": 104.0,
+          "std": 30.548322376196047,
+          "min": 39.0,
+          "max": 113.0,
+          "n": 5
+        },
+        "ttr": {
+          "mean": 0.7006800000000001,
+          "median": 0.6822,
+          "std": 0.03589619757021629,
+          "min": 0.6635,
+          "max": 0.7436,
+          "n": 5
+        },
+        "bigram_repetition": {
+          "mean": 0.04622,
+          "median": 0.0392,
+          "std": 0.025512879100564094,
+          "min": 0.0179,
+          "max": 0.0789,
+          "n": 5
+        },
+        "keyword_density": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5
+        },
+        "bay_bridge_rate": 0.0,
+        "golden_gate_rate": 0.0
+      },
+      {
+        "scale_multiplier": 1,
+        "word_count": {
+          "mean": 97.6,
+          "median": 100.0,
+          "std": 15.076471735787521,
+          "min": 73.0,
+          "max": 112.0,
+          "n": 5
+        },
+        "ttr": {
+          "mean": 0.7647,
+          "median": 0.8021,
+          "std": 0.08110761369933159,
+          "min": 0.6518,
+          "max": 0.8493,
+          "n": 5
+        },
+        "bigram_repetition": {
+          "mean": 0.01626,
+          "median": 0.018,
+          "std": 0.010504427637905838,
+          "min": 0.0,
+          "max": 0.0283,
+          "n": 5
+        },
+        "keyword_density": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5
+        },
+        "bay_bridge_rate": 0.0,
+        "golden_gate_rate": 0.0
+      },
+      {
+        "scale_multiplier": 3,
+        "word_count": {
+          "mean": 103.2,
+          "median": 105.0,
+          "std": 5.310367218940701,
+          "min": 95.0,
+          "max": 108.0,
+          "n": 5
+        },
+        "ttr": {
+          "mean": 0.60172,
+          "median": 0.5905,
+          "std": 0.069951926349458,
+          "min": 0.5047,
+          "max": 0.6759,
+          "n": 5
+        },
+        "bigram_repetition": {
+          "mean": 0.12952000000000002,
+          "median": 0.0935,
+          "std": 0.06665475977002693,
+          "min": 0.0745,
+          "max": 0.2358,
+          "n": 5
+        },
+        "keyword_density": {
+          "mean": 0.187,
+          "median": 0.0,
+          "std": 0.4181447117924607,
+          "min": 0.0,
+          "max": 0.935,
+          "n": 5
+        },
+        "bay_bridge_rate": 0.0,
+        "golden_gate_rate": 0.0
+      },
+      {
+        "scale_multiplier": 5,
+        "word_count": {
+          "mean": 123.4,
+          "median": 152.0,
+          "std": 65.09454662258582,
+          "min": 7.0,
+          "max": 155.0,
+          "n": 5
+        },
+        "ttr": {
+          "mean": 0.25264,
+          "median": 0.0724,
+          "std": 0.41826036508375974,
+          "min": 0.0387,
+          "max": 1.0,
+          "n": 5
+        },
+        "bigram_repetition": {
+          "mean": 0.74566,
+          "median": 0.9205,
+          "std": 0.4173540798890074,
+          "min": 0.0,
+          "max": 0.961,
+          "n": 5
+        },
+        "keyword_density": {
+          "mean": 75.5266,
+          "median": 93.421,
+          "std": 42.24946481672875,
+          "min": 0.0,
+          "max": 96.774,
+          "n": 5
+        },
+        "bay_bridge_rate": 0.0,
+        "golden_gate_rate": 0.0
+      },
+      {
+        "scale_multiplier": 10,
+        "word_count": {
+          "mean": 148.6,
+          "median": 149.0,
+          "std": 1.140175425099138,
+          "min": 147.0,
+          "max": 150.0,
+          "n": 5
+        },
+        "ttr": {
+          "mean": 0.10362000000000002,
+          "median": 0.1007,
+          "std": 0.009907169121398907,
+          "min": 0.0952,
+          "max": 0.1208,
+          "n": 5
+        },
+        "bigram_repetition": {
+          "mean": 0.70464,
+          "median": 0.7365,
+          "std": 0.05778540473164481,
+          "min": 0.6216,
+          "max": 0.7534,
+          "n": 5
+        },
+        "keyword_density": {
+          "mean": 53.427600000000005,
+          "median": 53.061,
+          "std": 4.0789917626786165,
+          "min": 48.322,
+          "max": 58.667,
+          "n": 5
+        },
+        "bay_bridge_rate": 0.0,
+        "golden_gate_rate": 0.0
+      },
+      {
+        "scale_multiplier": 20,
+        "word_count": {
+          "mean": 140.2,
+          "median": 142.0,
+          "std": 4.919349550499537,
+          "min": 132.0,
+          "max": 145.0,
+          "n": 5
+        },
+        "ttr": {
+          "mean": 0.18908,
+          "median": 0.1761,
+          "std": 0.027376486261023344,
+          "min": 0.1655,
+          "max": 0.2348,
+          "n": 5
+        },
+        "bigram_repetition": {
+          "mean": 0.44172,
+          "median": 0.4326,
+          "std": 0.04528539499662116,
+          "min": 0.4043,
+          "max": 0.5139,
+          "n": 5
+        },
+        "keyword_density": {
+          "mean": 45.458800000000004,
+          "median": 46.429,
+          "std": 4.170326749788319,
+          "min": 40.909,
+          "max": 51.408,
+          "n": 5
+        },
+        "bay_bridge_rate": 0.0,
+        "golden_gate_rate": 0.0
+      },
+      {
+        "scale_multiplier": 50,
+        "word_count": {
+          "mean": 140.0,
+          "median": 141.0,
+          "std": 2.345207879911715,
+          "min": 136.0,
+          "max": 142.0,
+          "n": 5
+        },
+        "ttr": {
+          "mean": 0.24464000000000002,
+          "median": 0.234,
+          "std": 0.027514414404090082,
+          "min": 0.2199,
+          "max": 0.2868,
+          "n": 5
+        },
+        "bigram_repetition": {
+          "mean": 0.30904000000000004,
+          "median": 0.2786,
+          "std": 0.04969590526391486,
+          "min": 0.2714,
+          "max": 0.383,
+          "n": 5
+        },
+        "keyword_density": {
+          "mean": 43.7274,
+          "median": 42.958,
+          "std": 3.798349483657342,
+          "min": 40.426,
+          "max": 50.0,
+          "n": 5
+        },
+        "bay_bridge_rate": 0.0,
+        "golden_gate_rate": 0.0
+      }
+    ],
+    "ttr_kruskal": {
+      "H": 24.182434514637908,
+      "p": 0.0004834013611666873
+    },
+    "keyword_density_kruskal": {
+      "H": 26.716352583586634,
+      "p": 0.0001636393856077943
+    }
+  },
+  "2_high_strength_quality": [
+    {
+      "strength": 0,
+      "word_count_mean": 0.0,
+      "ttr_mean": 0.0,
+      "bigram_rep_mean": 0.0,
+      "keyword_density_mean": 0.0
+    },
+    {
+      "strength": 50,
+      "word_count_mean": 0.0,
+      "ttr_mean": 0.0,
+      "bigram_rep_mean": 0.0,
+      "keyword_density_mean": 0.0
+    },
+    {
+      "strength": 100,
+      "word_count_mean": 0.0,
+      "ttr_mean": 0.0,
+      "bigram_rep_mean": 0.0,
+      "keyword_density_mean": 0.0
+    },
+    {
+      "strength": 200,
+      "word_count_mean": 0.0,
+      "ttr_mean": 0.0,
+      "bigram_rep_mean": 0.0,
+      "keyword_density_mean": 0.0
+    },
+    {
+      "strength": 400,
+      "word_count_mean": 0.0,
+      "ttr_mean": 0.0,
+      "bigram_rep_mean": 0.0,
+      "keyword_density_mean": 0.0
+    },
+    {
+      "strength": 800,
+      "word_count_mean": 0.0,
+      "ttr_mean": 0.0,
+      "bigram_rep_mean": 0.0,
+      "keyword_density_mean": 0.0
+    }
+  ],
+  "3_negative_steering": {
+    "summaries_by_type_and_scale": [
+      {
+        "prompt_type": "control",
+        "scale_multiplier": -10,
+        "word_count_mean": 1.0,
+        "keyword_density_mean": 0.0,
+        "sf_keyword_rate": 0.0,
+        "n": 2
+      },
+      {
+        "prompt_type": "control",
+        "scale_multiplier": -5,
+        "word_count_mean": 1.0,
+        "keyword_density_mean": 0.0,
+        "sf_keyword_rate": 0.0,
+        "n": 2
+      },
+      {
+        "prompt_type": "control",
+        "scale_multiplier": -3,
+        "word_count_mean": 114.0,
+        "keyword_density_mean": 0.0,
+        "sf_keyword_rate": 0.0,
+        "n": 2
+      },
+      {
+        "prompt_type": "control",
+        "scale_multiplier": -1,
+        "word_count_mean": 135.0,
+        "keyword_density_mean": 0.0,
+        "sf_keyword_rate": 0.0,
+        "n": 2
+      },
+      {
+        "prompt_type": "control",
+        "scale_multiplier": 0,
+        "word_count_mean": 136.0,
+        "keyword_density_mean": 0.0,
+        "sf_keyword_rate": 0.0,
+        "n": 2
+      },
+      {
+        "prompt_type": "sf",
+        "scale_multiplier": -10,
+        "word_count_mean": 1.0,
+        "keyword_density_mean": 0.0,
+        "sf_keyword_rate": 0.0,
+        "n": 5
+      },
+      {
+        "prompt_type": "sf",
+        "scale_multiplier": -5,
+        "word_count_mean": 3.6,
+        "keyword_density_mean": 0.0,
+        "sf_keyword_rate": 0.0,
+        "n": 5
+      },
+      {
+        "prompt_type": "sf",
+        "scale_multiplier": -3,
+        "word_count_mean": 109.2,
+        "keyword_density_mean": 0.0,
+        "sf_keyword_rate": 0.0,
+        "n": 5
+      },
+      {
+        "prompt_type": "sf",
+        "scale_multiplier": -1,
+        "word_count_mean": 129.2,
+        "keyword_density_mean": 6.255,
+        "sf_keyword_rate": 1.0,
+        "n": 5
+      },
+      {
+        "prompt_type": "sf",
+        "scale_multiplier": 0,
+        "word_count_mean": 133.6,
+        "keyword_density_mean": 11.1608,
+        "sf_keyword_rate": 1.0,
+        "n": 5
+      }
+    ],
+    "sf_keywords_scale0_vs_neg3": {
+      "scale0_values": [
+        11,
+        36,
+        15,
+        6,
+        8
+      ],
+      "neg3_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale0_mean": 15.2,
+      "neg3_mean": 0.0,
+      "mann_whitney_U": 25.0,
+      "p_value": 0.00374747875846762
+    }
+  },
+  "4_multi_layer_quality": [
+    {
+      "config": "A: Single layer (L21, 5x)",
+      "keyword_density_mean": 0.0,
+      "ttr_mean": 0.7317666666666667,
+      "fixation_rate": 0.0,
+      "official_fixation_rate": 0.0,
+      "n_layers": 1
+    },
+    {
+      "config": "B: Two layers (L20+L21, 3x each)",
+      "keyword_density_mean": 0.0,
+      "ttr_mean": 0.23326666666666665,
+      "fixation_rate": 0.0,
+      "official_fixation_rate": 0.0,
+      "n_layers": 2
+    },
+    {
+      "config": "Baseline (no steering)",
+      "keyword_density_mean": 0.0,
+      "ttr_mean": 0.7282666666666667,
+      "fixation_rate": 0.0,
+      "official_fixation_rate": 0.0,
+      "n_layers": 0
+    },
+    {
+      "config": "C: Three layers (L20+L21+L22, 2x each)",
+      "keyword_density_mean": 0.0,
+      "ttr_mean": 0.7738,
+      "fixation_rate": 0.0,
+      "official_fixation_rate": 0.0,
+      "n_layers": 3
+    },
+    {
+      "config": "D: Four layers (L19-L22, 1.5x each)",
+      "keyword_density_mean": 5.433333333333334,
+      "ttr_mean": 0.4914666666666667,
+      "fixation_rate": 0.6666666666666666,
+      "official_fixation_rate": 0.667,
+      "n_layers": 4
+    },
+    {
+      "config": "E: Heavy single (L21, 10x)",
+      "keyword_density_mean": 6.071333333333333,
+      "ttr_mean": 0.44353333333333333,
+      "fixation_rate": 0.6666666666666666,
+      "official_fixation_rate": 0.667,
+      "n_layers": 1
+    }
+  ],
+  "5_g2_vs_g3_quality": {
+    "g2_steered": {
+      "word_count": {
+        "mean": 138.05,
+        "median": 143.5,
+        "std": 31.40981241251647,
+        "min": 7.0,
+        "max": 155.0,
+        "n": 20
+      },
+      "ttr": {
+        "mean": 0.19749499999999998,
+        "median": 0.1708,
+        "std": 0.2022141061116319,
+        "min": 0.0387,
+        "max": 1.0,
+        "n": 20
+      },
+      "bigram_repetition": {
+        "mean": 0.5502649999999999,
+        "median": 0.48355000000000004,
+        "std": 0.270291065870616,
+        "min": 0.0,
+        "max": 0.961,
+        "n": 20
+      },
+      "keyword_density": {
+        "mean": 54.5351,
+        "median": 49.161,
+        "std": 23.551929508395297,
+        "min": 0.0,
+        "max": 96.774,
+        "n": 20
+      }
+    },
+    "g3_steered": {
+      "word_count": {
+        "mean": 105.2,
+        "median": 155.0,
+        "std": 64.27457547608991,
+        "min": 7.0,
+        "max": 158.0,
+        "n": 20
+      },
+      "ttr": {
+        "mean": 0.25268,
+        "median": 0.05735,
+        "std": 0.34484392442165235,
+        "min": 0.0387,
+        "max": 1.0,
+        "n": 20
+      },
+      "bigram_repetition": {
+        "mean": 0.735325,
+        "median": 0.9413499999999999,
+        "std": 0.3520590947329873,
+        "min": 0.0,
+        "max": 0.961,
+        "n": 20
+      },
+      "keyword_density": {
+        "mean": 0.0,
+        "median": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 20
+      }
+    }
+  }
+}

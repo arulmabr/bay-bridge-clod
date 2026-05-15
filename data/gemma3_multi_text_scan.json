@@ -1,0 +1,5158 @@
+{
+  "metadata": {
+    "model": "google/gemma-3-1b-pt",
+    "device": "mps",
+    "d_model": 1152,
+    "n_layers": 26,
+    "layers_analyzed": [
+      17,
+      22
+    ],
+    "sae_variants_tried": [
+      "l0_small",
+      "l0_big"
+    ],
+    "top_k_per_token": 20,
+    "bay_bridge_texts": [
+      "The Bay Bridge connects San Francisco to Oakland across the San Francisco Bay.",
+      "I drove across the Bay Bridge during rush hour traffic.",
+      "The San Francisco-Oakland Bay Bridge was completed in 1936.",
+      "After the 1989 earthquake, a section of the Bay Bridge collapsed.",
+      "The new eastern span of the Bay Bridge opened in 2013."
+    ],
+    "ggb_texts": [
+      "The Golden Gate Bridge is an iconic suspension bridge in San Francisco.",
+      "The Golden Gate Bridge was completed in 1937 and painted International Orange."
+    ]
+  },
+  "tokenizations": {
+    "bb_0": [
+      "<bos>",
+      "The",
+      " Bay",
+      " Bridge",
+      " connects",
+      " San",
+      " Francisco",
+      " to",
+      " Oakland",
+      " across",
+      " the",
+      " San",
+      " Francisco",
+      " Bay",
+      "."
+    ],
+    "bb_1": [
+      "<bos>",
+      "I",
+      " drove",
+      " across",
+      " the",
+      " Bay",
+      " Bridge",
+      " during",
+      " rush",
+      " hour",
+      " traffic",
+      "."
+    ],
+    "bb_2": [
+      "<bos>",
+      "The",
+      " San",
+      " Francisco",
+      "-",
+      "Oak",
+      "land",
+      " Bay",
+      " Bridge",
+      " was",
+      " completed",
+      " in",
+      " ",
+      "1",
+      "9",
+      "3",
+      "6",
+      "."
+    ],
+    "bb_3": [
+      "<bos>",
+      "After",
+      " the",
+      " ",
+      "1",
+      "9",
+      "8",
+      "9",
+      " earthquake",
+      ",",
+      " a",
+      " section",
+      " of",
+      " the",
+      " Bay",
+      " Bridge",
+      " collapsed",
+      "."
+    ],
+    "bb_4": [
+      "<bos>",
+      "The",
+      " new",
+      " eastern",
+      " span",
+      " of",
+      " the",
+      " Bay",
+      " Bridge",
+      " opened",
+      " in",
+      " ",
+      "2",
+      "0",
+      "1",
+      "3",
+      "."
+    ],
+    "ggb_0": [
+      "<bos>",
+      "The",
+      " Golden",
+      " Gate",
+      " Bridge",
+      " is",
+      " an",
+      " iconic",
+      " suspension",
+      " bridge",
+      " in",
+      " San",
+      " Francisco",
+      "."
+    ],
+    "ggb_1": [
+      "<bos>",
+      "The",
+      " Golden",
+      " Gate",
+      " Bridge",
+      " was",
+      " completed",
+      " in",
+      " ",
+      "1",
+      "9",
+      "3",
+      "7",
+      " and",
+      " painted",
+      " International",
+      " Orange",
+      "."
+    ]
+  },
+  "analysis_by_layer": {
+    "17": {
+      "sae_variant": "l0_small",
+      "d_sae": 16384,
+      "bay_multi_3plus": {
+        "2096": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1052.0303,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 552.0732,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1015.9063,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 761.466,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1000.3019,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1064.1316,
+            "is_bb": true
+          }
+        ],
+        "291": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1009.5176,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1260.8676,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 982.2817,
+            "is_bb": true
+          }
+        ],
+        "62": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 944.6668,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 550.7844,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 620.9577,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 685.9626,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 893.438,
+            "is_bb": true
+          }
+        ],
+        "10953": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 927.4461,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 397.5843,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 733.2854,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 810.1965,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 978.8869,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 884.716,
+            "is_bb": true
+          }
+        ],
+        "4033": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 888.837,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 716.8907,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 671.8827,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 750.118,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 755.032,
+            "is_bb": true
+          }
+        ],
+        "4962": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 884.403,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 401.2056,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 608.1134,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 518.6547,
+            "is_bb": true
+          }
+        ],
+        "12493": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 716.1198,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 549.7778,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 506.539,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 755.894,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 687.7037,
+            "is_bb": true
+          }
+        ],
+        "753": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 604.2907,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 671.9185,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 609.1158,
+            "is_bb": true
+          }
+        ],
+        "67": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 472.0851,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 394.14,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 530.4745,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 525.0411,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 527.3139,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 608.0164,
+            "is_bb": true
+          }
+        ],
+        "8288": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 389.3182,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 387.1437,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 414.9825,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 353.1946,
+            "is_bb": true
+          }
+        ],
+        "12150": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 347.006,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 305.8279,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 335.2579,
+            "is_bb": true
+          }
+        ],
+        "4897": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 911.3567,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 555.576,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 419.8501,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 338.689,
+            "is_bb": true
+          }
+        ],
+        "14974": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 561.1788,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1004.6306,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 415.0844,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 410.6487,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 934.059,
+            "is_bb": true
+          }
+        ],
+        "7630": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 500.5968,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 786.5743,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1588.2653,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 516.3741,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 457.6576,
+            "is_bb": true
+          }
+        ],
+        "3564": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 353.157,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 432.9927,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 456.9533,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 329.5025,
+            "is_bb": true
+          }
+        ]
+      },
+      "bay_multi_2plus": {
+        "2096": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1052.0303,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 552.0732,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1015.9063,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 761.466,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1000.3019,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1064.1316,
+            "is_bb": true
+          }
+        ],
+        "291": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1009.5176,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1260.8676,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 982.2817,
+            "is_bb": true
+          }
+        ],
+        "62": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 944.6668,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 550.7844,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 620.9577,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 685.9626,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 893.438,
+            "is_bb": true
+          }
+        ],
+        "10953": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 927.4461,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 397.5843,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 733.2854,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 810.1965,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 978.8869,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 884.716,
+            "is_bb": true
+          }
+        ],
+        "4033": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 888.837,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 716.8907,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 671.8827,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 750.118,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 755.032,
+            "is_bb": true
+          }
+        ],
+        "4962": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 884.403,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 401.2056,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 608.1134,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 518.6547,
+            "is_bb": true
+          }
+        ],
+        "12493": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 716.1198,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 549.7778,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 506.539,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 755.894,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 687.7037,
+            "is_bb": true
+          }
+        ],
+        "753": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 604.2907,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 671.9185,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 609.1158,
+            "is_bb": true
+          }
+        ],
+        "67": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 472.0851,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 394.14,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 530.4745,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 525.0411,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 527.3139,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 608.0164,
+            "is_bb": true
+          }
+        ],
+        "8288": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 389.3182,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 387.1437,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 414.9825,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 353.1946,
+            "is_bb": true
+          }
+        ],
+        "12150": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 347.006,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 305.8279,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 335.2579,
+            "is_bb": true
+          }
+        ],
+        "4897": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 911.3567,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 555.576,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 419.8501,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 338.689,
+            "is_bb": true
+          }
+        ],
+        "164": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 650.8028,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 328.3454,
+            "is_bb": true
+          }
+        ],
+        "14974": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 561.1788,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1004.6306,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 415.0844,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 410.6487,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 934.059,
+            "is_bb": true
+          }
+        ],
+        "5360": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 504.4712,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 524.8645,
+            "is_bb": true
+          }
+        ],
+        "7630": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 500.5968,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 786.5743,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1588.2653,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 516.3741,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 457.6576,
+            "is_bb": true
+          }
+        ],
+        "3564": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 353.157,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 432.9927,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 456.9533,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 329.5025,
+            "is_bb": true
+          }
+        ],
+        "15754": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 350.1819,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 542.0992,
+            "is_bb": true
+          }
+        ],
+        "3105": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 435.3471,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 403.6918,
+            "is_bb": true
+          }
+        ],
+        "1371": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 334.2947,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 382.8437,
+            "is_bb": true
+          }
+        ]
+      },
+      "bridge_multi_3plus": {
+        "14974": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1346.6841,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 1191.9657,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1343.5498,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1151.3772,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1063.8137,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1178.8572,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 1249.37,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1175.7174,
+            "is_bb": false
+          }
+        ],
+        "7630": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 658.7561,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 580.9564,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 639.1835,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 504.5809,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 567.0245,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 558.5265,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 580.3601,
+            "is_bb": false
+          }
+        ],
+        "4507": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 655.1598,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 536.9688,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 765.7692,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 561.2526,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 508.1652,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 660.1648,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 597.4189,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 660.5815,
+            "is_bb": false
+          }
+        ],
+        "164": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 610.0286,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 419.0925,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 503.123,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 474.9438,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 492.3303,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 452.2731,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 446.5504,
+            "is_bb": false
+          }
+        ],
+        "13981": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 528.8416,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 434.1194,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 314.5421,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 353.6278,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 518.4576,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 515.8949,
+            "is_bb": false
+          }
+        ],
+        "280": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 518.8704,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 573.7708,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 468.4007,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 577.1472,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 699.3511,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 409.7472,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 691.2773,
+            "is_bb": false
+          }
+        ],
+        "1536": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 513.4697,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 391.522,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 491.7845,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 508.1451,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 609.9989,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 572.9665,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 562.7559,
+            "is_bb": false
+          }
+        ],
+        "3105": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 451.3646,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 680.4833,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 573.5169,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 505.0814,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 476.3246,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 334.1546,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 382.7874,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 334.3286,
+            "is_bb": false
+          }
+        ],
+        "3564": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 375.7195,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 393.2314,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 386.4698,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 337.3315,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 374.7717,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 280.724,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 282.7977,
+            "is_bb": false
+          }
+        ],
+        "572": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 315.5585,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 351.4534,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 359.1698,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 356.3441,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 306.1704,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 303.1476,
+            "is_bb": false
+          }
+        ]
+      },
+      "bridge_multi_2plus": {
+        "14974": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1346.6841,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 1191.9657,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1343.5498,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1151.3772,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1063.8137,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1178.8572,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 1249.37,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1175.7174,
+            "is_bb": false
+          }
+        ],
+        "7630": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 658.7561,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 580.9564,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 639.1835,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 504.5809,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 567.0245,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 558.5265,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 580.3601,
+            "is_bb": false
+          }
+        ],
+        "4507": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 655.1598,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 536.9688,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 765.7692,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 561.2526,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 508.1652,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 660.1648,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 597.4189,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 660.5815,
+            "is_bb": false
+          }
+        ],
+        "164": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 610.0286,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 419.0925,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 503.123,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 474.9438,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 492.3303,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 452.2731,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 446.5504,
+            "is_bb": false
+          }
+        ],
+        "1968": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 605.5576,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 647.3473,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 712.8077,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 708.9324,
+            "is_bb": false
+          }
+        ],
+        "13981": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 528.8416,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 434.1194,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 314.5421,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 353.6278,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 518.4576,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 515.8949,
+            "is_bb": false
+          }
+        ],
+        "280": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 518.8704,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 573.7708,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 468.4007,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 577.1472,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 699.3511,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 409.7472,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 691.2773,
+            "is_bb": false
+          }
+        ],
+        "1536": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 513.4697,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 391.522,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 491.7845,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 508.1451,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 609.9989,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 572.9665,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 562.7559,
+            "is_bb": false
+          }
+        ],
+        "3105": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 451.3646,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 680.4833,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 573.5169,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 505.0814,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 476.3246,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 334.1546,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 382.7874,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 334.3286,
+            "is_bb": false
+          }
+        ],
+        "12633": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 390.3794,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 463.654,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 469.4975,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 297.624,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 470.2868,
+            "is_bb": false
+          }
+        ],
+        "8832": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 379.4296,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 376.9512,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 323.1603,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 329.9907,
+            "is_bb": false
+          }
+        ],
+        "3564": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 375.7195,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 393.2314,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 386.4698,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 337.3315,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 374.7717,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 280.724,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 282.7977,
+            "is_bb": false
+          }
+        ],
+        "179": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 318.4483,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 399.8207,
+            "is_bb": true
+          }
+        ],
+        "572": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 315.5585,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 351.4534,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 359.1698,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 356.3441,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 306.1704,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 303.1476,
+            "is_bb": false
+          }
+        ],
+        "3612": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 302.1293,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 318.4786,
+            "is_bb": true
+          }
+        ],
+        "2": [
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 1144.2927,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 363.0743,
+            "is_bb": true
+          }
+        ],
+        "403": [
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 898.082,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 338.3593,
+            "is_bb": true
+          }
+        ],
+        "11637": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 328.4543,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 494.2331,
+            "is_bb": true
+          }
+        ],
+        "10975": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 307.3789,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 326.7157,
+            "is_bb": true
+          }
+        ],
+        "259": [
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 511.9102,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 926.0359,
+            "is_bb": true
+          }
+        ],
+        "1493": [
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 451.1558,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 385.8942,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 610.0511,
+            "is_bb": false
+          }
+        ]
+      },
+      "composite_features": [
+        2,
+        164,
+        280,
+        403,
+        527,
+        1352,
+        1493,
+        1556,
+        1670,
+        2217,
+        2789,
+        3105,
+        3564,
+        4209,
+        4962,
+        7630,
+        14974,
+        15754
+      ],
+      "composite_multi_text": [
+        2,
+        164,
+        280,
+        403,
+        1493,
+        3105,
+        3564,
+        4962,
+        7630,
+        14974,
+        15754
+      ],
+      "consistent_4plus_bb": {
+        "2096": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "291": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "62": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "10953": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "4033": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "4962": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "12493": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "753": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "67": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "8288": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "14974": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "7630": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "4507": {
+          "bb_text_count": 5,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "164": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "13981": {
+          "bb_text_count": 4,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "280": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "1536": {
+          "bb_text_count": 5,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "3105": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "3564": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "572": {
+          "bb_text_count": 4,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "4897": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "256": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "403": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "1371": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "7544": {
+          "bb_text_count": 4,
+          "on_bay": false,
+          "on_bridge": true
+        }
+      },
+      "ggb_comparison": {
+        "shared_bridge_features": [
+          164,
+          280,
+          572,
+          1493,
+          1536,
+          1968,
+          3105,
+          3564,
+          4507,
+          7630,
+          8832,
+          12633,
+          13981,
+          14974
+        ],
+        "bb_only_bridge_features": [
+          2,
+          179,
+          259,
+          403,
+          3612,
+          10975,
+          11637
+        ],
+        "ggb_only_bridge_features": [
+          225,
+          641,
+          768,
+          853,
+          876,
+          1791,
+          2217,
+          2679,
+          2745,
+          3692,
+          3956,
+          5461,
+          7544,
+          8014,
+          8682,
+          9576,
+          15249,
+          16166
+        ],
+        "bay_features_in_ggb": []
+      }
+    },
+    "22": {
+      "sae_variant": "l0_small",
+      "d_sae": 16384,
+      "bay_multi_3plus": {
+        "6934": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 6285.5112,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1467.7424,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 4580.4512,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 3579.7056,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 5741.0444,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 5631.5132,
+            "is_bb": true
+          }
+        ],
+        "28": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 2340.7864,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1136.2134,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1513.8796,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1924.2312,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1997.9077,
+            "is_bb": true
+          }
+        ],
+        "4314": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1746.9949,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 754.5202,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1652.3118,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1379.2036,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1902.6167,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1820.9465,
+            "is_bb": true
+          }
+        ],
+        "9511": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1112.5669,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 669.2127,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 747.3907,
+            "is_bb": true
+          }
+        ],
+        "5081": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1110.3162,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 643.8983,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1183.5626,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 975.6469,
+            "is_bb": true
+          }
+        ],
+        "676": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 760.9055,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 550.5195,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 921.1443,
+            "is_bb": true
+          }
+        ],
+        "142": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 655.8426,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 520.523,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 604.2898,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 590.5748,
+            "is_bb": true
+          }
+        ],
+        "164": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1678.9858,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 690.8907,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1041.3108,
+            "is_bb": true
+          }
+        ],
+        "2712": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1461.9706,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1001.7011,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 824.7423,
+            "is_bb": true
+          }
+        ],
+        "3581": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1142.4454,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1274.1549,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 2050.0024,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 981.2111,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 669.4969,
+            "is_bb": true
+          }
+        ],
+        "1680": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1100.0957,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 612.8569,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 696.8256,
+            "is_bb": true
+          }
+        ],
+        "496": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 747.7028,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 540.9529,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 648.5919,
+            "is_bb": true
+          }
+        ],
+        "6671": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1250.3627,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 594.4368,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1232.7955,
+            "is_bb": true
+          }
+        ]
+      },
+      "bay_multi_2plus": {
+        "6934": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 6285.5112,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1467.7424,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 4580.4512,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 3579.7056,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 5741.0444,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 5631.5132,
+            "is_bb": true
+          }
+        ],
+        "28": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 2340.7864,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1136.2134,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1513.8796,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1924.2312,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1997.9077,
+            "is_bb": true
+          }
+        ],
+        "4314": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1746.9949,
+            "is_bb": true
+          },
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 754.5202,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1652.3118,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1379.2036,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1902.6167,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1820.9465,
+            "is_bb": true
+          }
+        ],
+        "9511": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1112.5669,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 669.2127,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 747.3907,
+            "is_bb": true
+          }
+        ],
+        "5081": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 1110.3162,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 643.8983,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 1183.5626,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 975.6469,
+            "is_bb": true
+          }
+        ],
+        "480": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 872.4279,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 679.2358,
+            "is_bb": true
+          }
+        ],
+        "676": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 760.9055,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 550.5195,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 921.1443,
+            "is_bb": true
+          }
+        ],
+        "1865": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 758.423,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1145.3154,
+            "is_bb": true
+          }
+        ],
+        "547": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 703.9675,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 510.7636,
+            "is_bb": true
+          }
+        ],
+        "142": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 655.8426,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 520.523,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 604.2898,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 590.5748,
+            "is_bb": true
+          }
+        ],
+        "1553": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 573.9284,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 527.0894,
+            "is_bb": true
+          }
+        ],
+        "3490": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 2,
+            "activation": 402.688,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 399.5693,
+            "is_bb": true
+          }
+        ],
+        "164": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1678.9858,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 690.8907,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1041.3108,
+            "is_bb": true
+          }
+        ],
+        "2712": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1461.9706,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1001.7011,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 824.7423,
+            "is_bb": true
+          }
+        ],
+        "3581": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1142.4454,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1274.1549,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 2050.0024,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 981.2111,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 669.4969,
+            "is_bb": true
+          }
+        ],
+        "1680": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1100.0957,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 612.8569,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 696.8256,
+            "is_bb": true
+          }
+        ],
+        "14748": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 1001.6282,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 568.3896,
+            "is_bb": true
+          }
+        ],
+        "2468": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 942.5393,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 652.8213,
+            "is_bb": true
+          }
+        ],
+        "5062": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 804.3376,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 821.7404,
+            "is_bb": true
+          }
+        ],
+        "496": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 747.7028,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 540.9529,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 648.5919,
+            "is_bb": true
+          }
+        ],
+        "1545": [
+          {
+            "text_idx": 0,
+            "token": " Bay",
+            "position": 13,
+            "activation": 712.7754,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 529.3838,
+            "is_bb": true
+          }
+        ],
+        "6671": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 1250.3627,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 594.4368,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1232.7955,
+            "is_bb": true
+          }
+        ],
+        "5687": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 745.3398,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 1199.7024,
+            "is_bb": true
+          }
+        ],
+        "1082": [
+          {
+            "text_idx": 1,
+            "token": " Bay",
+            "position": 5,
+            "activation": 642.585,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bay",
+            "position": 14,
+            "activation": 588.3226,
+            "is_bb": true
+          }
+        ],
+        "1371": [
+          {
+            "text_idx": 2,
+            "token": " Bay",
+            "position": 7,
+            "activation": 560.6588,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bay",
+            "position": 7,
+            "activation": 818.4225,
+            "is_bb": true
+          }
+        ]
+      },
+      "bridge_multi_3plus": {
+        "5062": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1902.9059,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 1407.2719,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1778.9893,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1472.276,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1816.3618,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1232.1959,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1234.3423,
+            "is_bb": false
+          }
+        ],
+        "60": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1617.3779,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1249.7983,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1289.5403,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1616.4753,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 959.1636,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 1075.6484,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 954.5579,
+            "is_bb": false
+          }
+        ],
+        "6671": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1303.3628,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 1286.6099,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1302.4126,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1651.4365,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1546.556,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1210.7501,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 2549.7532,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1204.2815,
+            "is_bb": false
+          }
+        ],
+        "1545": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1220.4387,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 770.4822,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 858.5786,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 914.1184,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 915.1294,
+            "is_bb": false
+          }
+        ],
+        "487": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1115.2742,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1193.6582,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1449.6826,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1686.2646,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 908.4119,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 895.5195,
+            "is_bb": false
+          }
+        ],
+        "3581": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1019.9419,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 920.2588,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1228.6461,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 790.6101,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 762.8788,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1483.1167,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1514.4603,
+            "is_bb": false
+          }
+        ],
+        "3760": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 888.3723,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1025.3232,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1518.5684,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 941.3741,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 932.7964,
+            "is_bb": false
+          }
+        ],
+        "953": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 756.7476,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 761.7283,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 574.0999,
+            "is_bb": true
+          }
+        ],
+        "3395": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 704.6668,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 745.75,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 600.5244,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 653.6768,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 658.4545,
+            "is_bb": false
+          }
+        ],
+        "4405": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 555.4564,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 596.2841,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 883.7307,
+            "is_bb": true
+          }
+        ],
+        "164": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 513.0857,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 896.8432,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 864.4252,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 842.1067,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 836.3766,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 842.629,
+            "is_bb": false
+          }
+        ],
+        "496": [
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 684.2416,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 572.6136,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 665.6034,
+            "is_bb": true
+          }
+        ],
+        "776": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 465.7005,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 641.7444,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1066.6016,
+            "is_bb": true
+          }
+        ]
+      },
+      "bridge_multi_2plus": {
+        "5062": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1902.9059,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 1407.2719,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1778.9893,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1472.276,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1816.3618,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1232.1959,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1234.3423,
+            "is_bb": false
+          }
+        ],
+        "60": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1617.3779,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1249.7983,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1289.5403,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1616.4753,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 959.1636,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 1075.6484,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 954.5579,
+            "is_bb": false
+          }
+        ],
+        "6671": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1303.3628,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 1286.6099,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1302.4126,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1651.4365,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1546.556,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1210.7501,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 2549.7532,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1204.2815,
+            "is_bb": false
+          }
+        ],
+        "1545": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1220.4387,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 770.4822,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 858.5786,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 914.1184,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 915.1294,
+            "is_bb": false
+          }
+        ],
+        "487": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1115.2742,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1193.6582,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1449.6826,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1686.2646,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 908.4119,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 895.5195,
+            "is_bb": false
+          }
+        ],
+        "3581": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 1019.9419,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 920.2588,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1228.6461,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 790.6101,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 762.8788,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1483.1167,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1514.4603,
+            "is_bb": false
+          }
+        ],
+        "2238": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 895.4995,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 703.2312,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 818.1666,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 810.1922,
+            "is_bb": false
+          }
+        ],
+        "3760": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 888.3723,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1025.3232,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1518.5684,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 941.3741,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 932.7964,
+            "is_bb": false
+          }
+        ],
+        "1481": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 780.0222,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 680.2415,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 599.7584,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 595.8159,
+            "is_bb": false
+          }
+        ],
+        "953": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 756.7476,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 761.7283,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 574.0999,
+            "is_bb": true
+          }
+        ],
+        "5789": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 716.4761,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 672.8314,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 714.7267,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 1000.067,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 703.7017,
+            "is_bb": false
+          }
+        ],
+        "3395": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 704.6668,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 745.75,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 600.5244,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 653.6768,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 658.4545,
+            "is_bb": false
+          }
+        ],
+        "5687": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 588.9962,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 716.0332,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 848.2307,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 877.5038,
+            "is_bb": false
+          }
+        ],
+        "4405": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 555.4564,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 596.2841,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 883.7307,
+            "is_bb": true
+          }
+        ],
+        "36": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 531.1769,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 894.3652,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1168.6914,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 1192.3982,
+            "is_bb": false
+          }
+        ],
+        "164": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 513.0857,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 896.8432,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 864.4252,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 842.1067,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 836.3766,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 842.629,
+            "is_bb": false
+          }
+        ],
+        "15111": [
+          {
+            "text_idx": 0,
+            "token": " Bridge",
+            "position": 3,
+            "activation": 499.6307,
+            "is_bb": true
+          },
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 670.776,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 683.8364,
+            "is_bb": false
+          }
+        ],
+        "496": [
+          {
+            "text_idx": 1,
+            "token": " Bridge",
+            "position": 6,
+            "activation": 684.2416,
+            "is_bb": true
+          },
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 572.6136,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 665.6034,
+            "is_bb": true
+          }
+        ],
+        "776": [
+          {
+            "text_idx": 2,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 465.7005,
+            "is_bb": true
+          },
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 641.7444,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 1066.6016,
+            "is_bb": true
+          }
+        ],
+        "141": [
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1565.0034,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 933.613,
+            "is_bb": true
+          },
+          {
+            "text_idx": 5,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 650.5786,
+            "is_bb": false
+          },
+          {
+            "text_idx": 5,
+            "token": " bridge",
+            "position": 9,
+            "activation": 2532.4541,
+            "is_bb": false
+          },
+          {
+            "text_idx": 6,
+            "token": " Bridge",
+            "position": 4,
+            "activation": 639.15,
+            "is_bb": false
+          }
+        ],
+        "308": [
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1389.1487,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 475.1707,
+            "is_bb": true
+          }
+        ],
+        "6460": [
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 1203.5002,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 899.534,
+            "is_bb": true
+          }
+        ],
+        "729": [
+          {
+            "text_idx": 3,
+            "token": " Bridge",
+            "position": 15,
+            "activation": 954.751,
+            "is_bb": true
+          },
+          {
+            "text_idx": 4,
+            "token": " Bridge",
+            "position": 8,
+            "activation": 512.7546,
+            "is_bb": true
+          }
+        ]
+      },
+      "composite_features": [
+        36,
+        141,
+        164,
+        496,
+        1101,
+        1545,
+        1693,
+        2291,
+        2712,
+        3581,
+        4783,
+        5062,
+        5687,
+        6671,
+        12430,
+        13472
+      ],
+      "composite_multi_text": [
+        36,
+        141,
+        164,
+        496,
+        1545,
+        2712,
+        3581,
+        5062,
+        5687,
+        6671
+      ],
+      "consistent_4plus_bb": {
+        "1765": {
+          "bb_text_count": 4,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "6934": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "28": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "4314": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "9511": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "5081": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "142": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "5062": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "60": {
+          "bb_text_count": 5,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "6671": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "487": {
+          "bb_text_count": 4,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "3581": {
+          "bb_text_count": 5,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "5789": {
+          "bb_text_count": 4,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "5687": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "164": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "1680": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        },
+        "529": {
+          "bb_text_count": 4,
+          "on_bay": false,
+          "on_bridge": true
+        },
+        "496": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "141": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": true
+        },
+        "1838": {
+          "bb_text_count": 4,
+          "on_bay": true,
+          "on_bridge": false
+        }
+      },
+      "ggb_comparison": {
+        "shared_bridge_features": [
+          36,
+          60,
+          141,
+          164,
+          487,
+          1481,
+          1545,
+          2238,
+          3395,
+          3581,
+          3760,
+          5062,
+          5687,
+          5789,
+          6671,
+          15111
+        ],
+        "bb_only_bridge_features": [
+          308,
+          496,
+          729,
+          776,
+          953,
+          4405,
+          6460
+        ],
+        "ggb_only_bridge_features": [
+          384,
+          518,
+          730,
+          784,
+          1049,
+          1159,
+          1397,
+          1506,
+          1687,
+          1693,
+          2217,
+          2291,
+          2776,
+          4525,
+          5160,
+          7940,
+          11406,
+          12507,
+          13187
+        ],
+        "bay_features_in_ggb": []
+      }
+    }
+  }
+}

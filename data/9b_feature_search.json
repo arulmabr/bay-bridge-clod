@@ -1,0 +1,58 @@
+{
+  "experiment": "novel_12_9b_feature_search",
+  "description": "Search for SF/bridge features in Gemma 2 9B via Neuronpedia API. Uses explanation search and topk-by-token inference.",
+  "model": "gemma-2-9b",
+  "source_set": "gemmascope-res-16k",
+  "num_layers": 42,
+  "layers_scanned_topk": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "status": "completed",
+  "explanation_queries": [
+    "Bay Bridge",
+    "Golden Gate Bridge",
+    "San Francisco",
+    "Oakland",
+    "bridge",
+    "Bay Area",
+    "San Francisco Bay",
+    "SF landmarks"
+  ],
+  "topk_texts": [
+    "The Bay Bridge connects San Francisco and Oakland across the Bay.",
+    "The Golden Gate Bridge is an iconic landmark in San Francisco.",
+    "San Francisco is a beautiful city known for its bridges and bay."
+  ],
+  "sf_bridge_tokens": [
+    "bay",
+    "bridge",
+    "francisco",
+    "gate",
+    "golden",
+    "iconic",
+    "landmark",
+    "oakland",
+    "san"
+  ],
+  "analysis": {
+    "total_explanation_features": 0,
+    "total_topk_features": 0,
+    "features_found_by_both_methods": 0,
+    "overlap_features": [],
+    "late_layer_features_count": 0
+  },
+  "explanation_results": [],
+  "topk_results": [],
+  "comparison_note": "In Gemma 2 2B, the primary SF/landmarks feature is 21-gemmascope-res-16k:4183 at ~81% depth (layer 21/26). The analogous depth in 9B (42 layers) would be ~layer 34.",
+  "_metadata": {
+    "timestamp": "2026-04-09T04:25:10.775134+00:00",
+    "keyword_list_version": "v2_canonical_13"
+  }
+}
